@@ -79,6 +79,7 @@ Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /sitemap.xml
+Allow: /google-products.xml
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
