@@ -11990,7 +11990,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹2.55 Cr - ₹3.10 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Harmony at Nanded City located?",
+        "answer": "Harmony at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Harmony at Nanded City?",
+        "answer": "Harmony at Nanded City offers 3.5 BHK, 4.5 BHK residences starting from ₹1.85 Cr with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Harmony at Nanded City?",
+        "answer": "The MahaRERA registration status for Harmony at Nanded City is PR1260002502527."
+      },
+      {
+        "question": "Who is the developer of Harmony at Nanded City?",
+        "answer": "Harmony at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-saajgiri",
@@ -12138,7 +12166,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹1.15 Cr - ₹1.28 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Saajgiri at Nanded City located?",
+        "answer": "Saajgiri at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Saajgiri at Nanded City?",
+        "answer": "Saajgiri at Nanded City offers 2 BHK, 3 BHK residences starting from ₹88.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Saajgiri at Nanded City?",
+        "answer": "The MahaRERA registration status for Saajgiri at Nanded City is PR1260002501621."
+      },
+      {
+        "question": "Who is the developer of Saajgiri at Nanded City?",
+        "answer": "Saajgiri at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-destination-center-2",
@@ -12265,7 +12321,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹65.00 L - ₹1.65 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Destination Center II located?",
+        "answer": "Destination Center II is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Destination Center II?",
+        "answer": "Destination Center II offers Commercial Retail, Showroom, Office residences starting from ₹48.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Destination Center II?",
+        "answer": "The MahaRERA registration status for Destination Center II is P52100079788."
+      },
+      {
+        "question": "Who is the developer of Destination Center II?",
+        "answer": "Destination Center II is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-symphony-it-park",
@@ -12386,7 +12470,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹5.00 Cr - ₹15.00 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Symphony IT Park located?",
+        "answer": "Symphony IT Park is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Symphony IT Park?",
+        "answer": "Symphony IT Park offers Grade-A IT Office, Corporate Suite residences starting from ₹1.25 Cr with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Symphony IT Park?",
+        "answer": "The MahaRERA registration status for Symphony IT Park is P52100000385."
+      },
+      {
+        "question": "Who is the developer of Symphony IT Park?",
+        "answer": "Symphony IT Park is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-aalaap",
@@ -12499,7 +12611,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹1.05 Cr - ₹1.18 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Aalaap I at Nanded City located?",
+        "answer": "Aalaap I at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Aalaap I at Nanded City?",
+        "answer": "Aalaap I at Nanded City offers 2 BHK, 3 BHK residences starting from ₹78.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Aalaap I at Nanded City?",
+        "answer": "The MahaRERA registration status for Aalaap I at Nanded City is P52100055134."
+      },
+      {
+        "question": "Who is the developer of Aalaap I at Nanded City?",
+        "answer": "Aalaap I at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-melody-1",
@@ -12605,7 +12745,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹92.00 L - ₹99.00 L"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Melody I at Nanded City located?",
+        "answer": "Melody I at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Melody I at Nanded City?",
+        "answer": "Melody I at Nanded City offers 2 BHK, 2.5 BHK residences starting from ₹74.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Melody I at Nanded City?",
+        "answer": "The MahaRERA registration status for Melody I at Nanded City is P52100051948."
+      },
+      {
+        "question": "Who is the developer of Melody I at Nanded City?",
+        "answer": "Melody I at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-melody-2",
@@ -12711,7 +12879,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹1.02 Cr - ₹1.15 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Melody II at Nanded City located?",
+        "answer": "Melody II at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Melody II at Nanded City?",
+        "answer": "Melody II at Nanded City offers 2 BHK, 3 BHK residences starting from ₹79.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Melody II at Nanded City?",
+        "answer": "The MahaRERA registration status for Melody II at Nanded City is P52100051867."
+      },
+      {
+        "question": "Who is the developer of Melody II at Nanded City?",
+        "answer": "Melody II at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-sur",
@@ -12818,7 +13014,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹98.00 L - ₹1.10 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Sur at Nanded City located?",
+        "answer": "Sur at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Sur at Nanded City?",
+        "answer": "Sur at Nanded City offers 2 BHK, 3 BHK residences starting from ₹72.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Sur at Nanded City?",
+        "answer": "The MahaRERA registration status for Sur at Nanded City is P52100032686."
+      },
+      {
+        "question": "Who is the developer of Sur at Nanded City?",
+        "answer": "Sur at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-janaranjani",
@@ -12924,7 +13148,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹88.00 L - ₹95.00 L"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Janaranjani D Phase II located?",
+        "answer": "Janaranjani D Phase II is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Janaranjani D Phase II?",
+        "answer": "Janaranjani D Phase II offers 2 BHK, 2.5 BHK residences starting from ₹70.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Janaranjani D Phase II?",
+        "answer": "The MahaRERA registration status for Janaranjani D Phase II is P52100047078."
+      },
+      {
+        "question": "Who is the developer of Janaranjani D Phase II?",
+        "answer": "Janaranjani D Phase II is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-bahaar",
@@ -13031,7 +13283,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹96.00 L - ₹1.08 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Bahaar at Nanded City located?",
+        "answer": "Bahaar at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Bahaar at Nanded City?",
+        "answer": "Bahaar at Nanded City offers 2 BHK, 3 BHK residences starting from ₹75.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Bahaar at Nanded City?",
+        "answer": "The MahaRERA registration status for Bahaar at Nanded City is P52100049984."
+      },
+      {
+        "question": "Who is the developer of Bahaar at Nanded City?",
+        "answer": "Bahaar at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-dhanashree",
@@ -13132,7 +13412,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹65.00 L - ₹72.00 L"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Dhanashree at Nanded City located?",
+        "answer": "Dhanashree at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Dhanashree at Nanded City?",
+        "answer": "Dhanashree at Nanded City offers 2 BHK residences starting from ₹62.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Dhanashree at Nanded City?",
+        "answer": "The MahaRERA registration status for Dhanashree at Nanded City is P52100002425."
+      },
+      {
+        "question": "Who is the developer of Dhanashree at Nanded City?",
+        "answer": "Dhanashree at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-bageshree",
@@ -13232,7 +13540,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹66.00 L - ₹74.00 L"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Bageshree at Nanded City located?",
+        "answer": "Bageshree at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Bageshree at Nanded City?",
+        "answer": "Bageshree at Nanded City offers 2 BHK residences starting from ₹58.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Bageshree at Nanded City?",
+        "answer": "The MahaRERA registration status for Bageshree at Nanded City is P52100021465."
+      },
+      {
+        "question": "Who is the developer of Bageshree at Nanded City?",
+        "answer": "Bageshree at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-kalashree",
@@ -13338,7 +13674,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹85.00 L - ₹92.00 L"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Kalashree at Nanded City located?",
+        "answer": "Kalashree at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kalashree at Nanded City?",
+        "answer": "Kalashree at Nanded City offers 2 BHK, 2.5 BHK residences starting from ₹64.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kalashree at Nanded City?",
+        "answer": "The MahaRERA registration status for Kalashree at Nanded City is P52100021483."
+      },
+      {
+        "question": "Who is the developer of Kalashree at Nanded City?",
+        "answer": "Kalashree at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-pancham",
@@ -13444,7 +13808,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹97.00 L - ₹1.09 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Pancham at Nanded City located?",
+        "answer": "Pancham at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Pancham at Nanded City?",
+        "answer": "Pancham at Nanded City offers 2 BHK, 3 BHK residences starting from ₹68.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Pancham at Nanded City?",
+        "answer": "The MahaRERA registration status for Pancham at Nanded City is P52100000385."
+      },
+      {
+        "question": "Who is the developer of Pancham at Nanded City?",
+        "answer": "Pancham at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-sarang",
@@ -13550,7 +13942,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹96.00 L - ₹1.08 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Sarang at Nanded City located?",
+        "answer": "Sarang at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Sarang at Nanded City?",
+        "answer": "Sarang at Nanded City offers 2 BHK, 3 BHK residences starting from ₹72.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Sarang at Nanded City?",
+        "answer": "The MahaRERA registration status for Sarang at Nanded City is P52100000288."
+      },
+      {
+        "question": "Who is the developer of Sarang at Nanded City?",
+        "answer": "Sarang at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-nanded-city-asawari",
@@ -13657,7 +14077,35 @@ export const PROJECTS: Project[] = [
         "priceRange": "₹1.00 Cr - ₹1.12 Cr"
       }
     ],
-    "city": "Pune"
+    "city": "Pune",
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Asawari at Nanded City located?",
+        "answer": "Asawari at Nanded City is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Asawari at Nanded City?",
+        "answer": "Asawari at Nanded City offers 2 BHK, 3 BHK residences starting from ₹76.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Asawari at Nanded City?",
+        "answer": "The MahaRERA registration status for Asawari at Nanded City is P52100000292."
+      },
+      {
+        "question": "Who is the developer of Asawari at Nanded City?",
+        "answer": "Asawari at Nanded City is developed by Nanded City Development & Construction Co.."
+      }
+    ]
   },
   {
     "id": "p-godrej-hillside-3",
@@ -154319,7 +154767,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kharadi"
     ],
     "metaDescription": "Buy 2 BHK & 3 BHK in Kohinoor Riverdale by Kohinoor Group, Kharadi Pune. Starting ₹75 L. 0% Brokerage. MahaRERA P52100056021. Floor plans & direct builder prici",
-    "website": "https://iamkohinoor.com/residential-projects/kohinoor-riverdale"
+    "website": "https://iamkohinoor.com/residential-projects/kohinoor-riverdale",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Riverdale located?",
+        "answer": "Kohinoor Riverdale is located in Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Riverdale?",
+        "answer": "Kohinoor Riverdale offers 2 BHK, 3 BHK residences starting from ₹75 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Riverdale?",
+        "answer": "The MahaRERA registration status for Kohinoor Riverdale is P52100056021."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Riverdale?",
+        "answer": "Kohinoor Riverdale is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-woodshire",
@@ -154444,7 +154910,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Bhugaon"
     ],
     "metaDescription": "Buy 2 BHK & 3 BHK in Kohinoor Woodshire by Kohinoor Group, Bhugaon Pune. Starting ₹79 L. 0% Brokerage. MahaRERA P52100078709. Floor plans & direct builder prici",
-    "website": "https://iamkohinoor.com/residential-projects/kohinoor-woodshire"
+    "website": "https://iamkohinoor.com/residential-projects/kohinoor-woodshire",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Woodshire located?",
+        "answer": "Kohinoor Woodshire is located in Bhugaon, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Woodshire?",
+        "answer": "Kohinoor Woodshire offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹79 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Woodshire?",
+        "answer": "The MahaRERA registration status for Kohinoor Woodshire is P52100078709."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Woodshire?",
+        "answer": "Kohinoor Woodshire is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-boulevard-towers",
@@ -154575,7 +155059,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Punawale"
     ],
     "metaDescription": "Buy 2 BHK & 2.5 BHK in Kohinoor Boulevard Towers by Kohinoor Group, Punawale Pune. Starting ₹68 L. 0% Brokerage. MahaRERA P52100055120. Floor plans & direct bui",
-    "website": "https://iamkohinoor.com/residential-projects/kohinoor-boulevard-towers---uptown-avenue"
+    "website": "https://iamkohinoor.com/residential-projects/kohinoor-boulevard-towers---uptown-avenue",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Boulevard Towers located?",
+        "answer": "Kohinoor Boulevard Towers is located in Punawale, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Boulevard Towers?",
+        "answer": "Kohinoor Boulevard Towers offers 2 BHK, 2.5 BHK, 3 BHK, 3 BHK Duplex residences starting from ₹68 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Boulevard Towers?",
+        "answer": "The MahaRERA registration status for Kohinoor Boulevard Towers is P52100055120."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Boulevard Towers?",
+        "answer": "Kohinoor Boulevard Towers is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-viva-pixel",
@@ -154696,7 +155198,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Dhanori"
     ],
     "metaDescription": "Buy 2 BHK & 3 BHK in Kohinoor Viva Pixel by Kohinoor Group, Dhanori Pune. Starting ₹62 L. 0% Brokerage. MahaRERA P52100053030. Floor plans & direct builder pric",
-    "website": "https://iamkohinoor.com/residential-projects/kohinoor-viva-pixel---phase-i"
+    "website": "https://iamkohinoor.com/residential-projects/kohinoor-viva-pixel---phase-i",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Viva Pixel located?",
+        "answer": "Kohinoor Viva Pixel is located in Dhanori, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Viva Pixel?",
+        "answer": "Kohinoor Viva Pixel offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹62 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Viva Pixel?",
+        "answer": "The MahaRERA registration status for Kohinoor Viva Pixel is P52100053030."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Viva Pixel?",
+        "answer": "Kohinoor Viva Pixel is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-regalia-towers",
@@ -154807,7 +155327,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Wakad"
     ],
     "metaDescription": "Buy 2 BHK & 3 BHK in Kohinoor Regalia Towers by Kohinoor Group, Wakad Pune. Starting ₹78 L. 0% Brokerage. MahaRERA P52100078271. Floor plans & direct builder pr",
-    "website": "https://iamkohinoor.com/residential-projects/regalia-towers"
+    "website": "https://iamkohinoor.com/residential-projects/regalia-towers",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Regalia Towers located?",
+        "answer": "Kohinoor Regalia Towers is located in Wakad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Regalia Towers?",
+        "answer": "Kohinoor Regalia Towers offers 2 BHK, 3 BHK residences starting from ₹78 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Regalia Towers?",
+        "answer": "The MahaRERA registration status for Kohinoor Regalia Towers is P52100078271."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Regalia Towers?",
+        "answer": "Kohinoor Regalia Towers is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-avantara",
@@ -154919,7 +155457,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Wakad"
     ],
     "metaDescription": "Buy 2 BHK & 3 BHK in Kohinoor Avantara by Kohinoor Group, Wakad Pune. Starting ₹79 L. 0% Brokerage. MahaRERA P52100061984. Floor plans & direct builder pricing.",
-    "website": "https://iamkohinoor.com/residential-projects/kohinoor-avantara"
+    "website": "https://iamkohinoor.com/residential-projects/kohinoor-avantara",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Avantara located?",
+        "answer": "Kohinoor Avantara is located in Wakad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Avantara?",
+        "answer": "Kohinoor Avantara offers 2 BHK, 3 BHK residences starting from ₹79 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Avantara?",
+        "answer": "The MahaRERA registration status for Kohinoor Avantara is P52100061984."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Avantara?",
+        "answer": "Kohinoor Avantara is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-business-tower-mundhwa",
@@ -155034,7 +155590,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Mundhwa"
     ],
     "metaDescription": "Buy Commercial Offices & Retail Spaces in Kohinoor Business Tower by Kohinoor Group, Mundhwa Pune. Starting ₹65 L. 0% Brokerage. MahaRERA P52100049202. Floor pl",
-    "website": "https://iamkohinoor.com/commercial-project/kohinoor-business-tower"
+    "website": "https://iamkohinoor.com/commercial-project/kohinoor-business-tower",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Business Tower located?",
+        "answer": "Kohinoor Business Tower is located in Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Business Tower?",
+        "answer": "Kohinoor Business Tower offers Commercial Offices, Retail Spaces residences starting from ₹65 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Business Tower?",
+        "answer": "The MahaRERA registration status for Kohinoor Business Tower is P52100049202."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Business Tower?",
+        "answer": "Kohinoor Business Tower is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-business-tower-baner",
@@ -155150,7 +155724,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Baner"
     ],
     "metaDescription": "Buy Commercial Offices & IT/ITES Spaces in Kohinoor Business Tower Baner by Kohinoor Group, Baner Pune. Starting ₹95 L. 0% Brokerage. MahaRERA P52100079205. Flo",
-    "website": "https://iamkohinoor.com/commercial-project/kohinoor-business-tower---baner"
+    "website": "https://iamkohinoor.com/commercial-project/kohinoor-business-tower---baner",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Business Tower Baner located?",
+        "answer": "Kohinoor Business Tower Baner is located in Baner, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Business Tower Baner?",
+        "answer": "Kohinoor Business Tower Baner offers Commercial Offices, IT/ITES Spaces residences starting from ₹95 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Business Tower Baner?",
+        "answer": "The MahaRERA registration status for Kohinoor Business Tower Baner is P52100079205."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Business Tower Baner?",
+        "answer": "Kohinoor Business Tower Baner is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-world-tower-pimpri",
@@ -155264,7 +155856,25 @@ export const PROJECTS: Project[] = [
       "MahaRERA verified Pimpri Chinchwad Pune"
     ],
     "metaDescription": "Buy Commercial Offices & Retail High-Street in Kohinoor World Tower by Kohinoor Group, Pimpri Chinchwad Pune. Starting ₹75 L. 0% Brokerage. MahaRERA P5210002879",
-    "website": "https://iamkohinoor.com/commercial-project/kohinoor-world-tower"
+    "website": "https://iamkohinoor.com/commercial-project/kohinoor-world-tower",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor World Tower located?",
+        "answer": "Kohinoor World Tower is located in Pimpri Chinchwad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor World Tower?",
+        "answer": "Kohinoor World Tower offers Commercial Offices, Retail High-Street residences starting from ₹75 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor World Tower?",
+        "answer": "The MahaRERA registration status for Kohinoor World Tower is P52100028796."
+      },
+      {
+        "question": "Who is the developer of Kohinoor World Tower?",
+        "answer": "Kohinoor World Tower is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-kohinoor-world-tower-phase-2",
@@ -155373,7 +155983,25 @@ export const PROJECTS: Project[] = [
       "MahaRERA verified Pimpri Chinchwad Pune"
     ],
     "metaDescription": "Buy Commercial Offices & IT Park Campuses in Kohinoor World Tower Phase 2 by Kohinoor Group, Pimpri Chinchwad Pune. Starting ₹1.20 Cr. 0% Brokerage. MahaRERA P5",
-    "website": "https://iamkohinoor.com/commercial-project/kohinoor-world-tower-phase-2"
+    "website": "https://iamkohinoor.com/commercial-project/kohinoor-world-tower-phase-2",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor World Tower Phase 2 located?",
+        "answer": "Kohinoor World Tower Phase 2 is located in Pimpri Chinchwad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor World Tower Phase 2?",
+        "answer": "Kohinoor World Tower Phase 2 offers Commercial Offices, IT Park Campuses residences starting from ₹1.20 Cr with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor World Tower Phase 2?",
+        "answer": "The MahaRERA registration status for Kohinoor World Tower Phase 2 is P52100066551."
+      },
+      {
+        "question": "Who is the developer of Kohinoor World Tower Phase 2?",
+        "answer": "Kohinoor World Tower Phase 2 is developed by Kohinoor Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-7-mahalaxmi",
@@ -155480,7 +156108,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Mahalaxmi",
       "MahaRERA verified Mahalaxmi Mumbai"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in 7 Mahalaxmi by Runwal by Runwal Group, Mahalaxmi Mumbai. Starting ₹4,85,00,000. 0% Brokerage. MahaRERA P51900079270. Floor plans & direct b"
+    "metaDescription": "Buy 2 BHK & 3 BHK in 7 Mahalaxmi by Runwal by Runwal Group, Mahalaxmi Mumbai. Starting ₹4,85,00,000. 0% Brokerage. MahaRERA P51900079270. Floor plans & direct b",
+    "faqs": [
+      {
+        "question": "Where is 7 Mahalaxmi by Runwal located?",
+        "answer": "7 Mahalaxmi by Runwal is located in Mahalaxmi, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at 7 Mahalaxmi by Runwal?",
+        "answer": "7 Mahalaxmi by Runwal offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹4,85,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of 7 Mahalaxmi by Runwal?",
+        "answer": "The MahaRERA registration status for 7 Mahalaxmi by Runwal is P51900079270."
+      },
+      {
+        "question": "Who is the developer of 7 Mahalaxmi by Runwal?",
+        "answer": "7 Mahalaxmi by Runwal is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-parkside-kanjurmarg",
@@ -155586,7 +156232,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kanjurmarg East",
       "MahaRERA verified Kanjurmarg East Mumbai"
     ],
-    "metaDescription": "Buy 1.5 BHK & 2 BHK in Runwal Parkside by Runwal Group, Kanjurmarg East Mumbai. Starting ₹1,25,00,000. 0% Brokerage. MahaRERA P51800050459. Floor plans & direct"
+    "metaDescription": "Buy 1.5 BHK & 2 BHK in Runwal Parkside by Runwal Group, Kanjurmarg East Mumbai. Starting ₹1,25,00,000. 0% Brokerage. MahaRERA P51800050459. Floor plans & direct",
+    "faqs": [
+      {
+        "question": "Where is Runwal Parkside located?",
+        "answer": "Runwal Parkside is located in Kanjurmarg East, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Parkside?",
+        "answer": "Runwal Parkside offers 1.5 BHK, 2 BHK, 3 BHK residences starting from ₹1,25,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Parkside?",
+        "answer": "The MahaRERA registration status for Runwal Parkside is P51800050459."
+      },
+      {
+        "question": "Who is the developer of Runwal Parkside?",
+        "answer": "Runwal Parkside is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-woods-chembur",
@@ -155694,7 +156358,25 @@ export const PROJECTS: Project[] = [
       "flats near Sindhi Society",
       "buy directly from builder Chembur"
     ],
-    "metaDescription": "Buy 2 BHK & 2.5 BHK in Runwal Woods by Runwal Group, Chembur Mumbai. Starting ₹1,85,00,000. 0% Brokerage. MahaRERA P51800053733. Floor plans & direct builder pr"
+    "metaDescription": "Buy 2 BHK & 2.5 BHK in Runwal Woods by Runwal Group, Chembur Mumbai. Starting ₹1,85,00,000. 0% Brokerage. MahaRERA P51800053733. Floor plans & direct builder pr",
+    "faqs": [
+      {
+        "question": "Where is Runwal Woods located?",
+        "answer": "Runwal Woods is located in Chembur, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Woods?",
+        "answer": "Runwal Woods offers 2 BHK, 2.5 BHK, 3 BHK residences starting from ₹1,85,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Woods?",
+        "answer": "The MahaRERA registration status for Runwal Woods is P51800053733."
+      },
+      {
+        "question": "Who is the developer of Runwal Woods?",
+        "answer": "Runwal Woods is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-meadows-kanjurmarg",
@@ -155800,7 +156482,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kanjurmarg East",
       "MahaRERA verified Kanjurmarg East Mumbai"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Meadows by Runwal Group, Kanjurmarg East Mumbai. Starting ₹1,95,00,000. 0% Brokerage. MahaRERA P51800000854. Floor plans & direct bu"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Meadows by Runwal Group, Kanjurmarg East Mumbai. Starting ₹1,95,00,000. 0% Brokerage. MahaRERA P51800000854. Floor plans & direct bu",
+    "faqs": [
+      {
+        "question": "Where is Runwal Meadows located?",
+        "answer": "Runwal Meadows is located in Kanjurmarg East, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Meadows?",
+        "answer": "Runwal Meadows offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹1,95,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Meadows?",
+        "answer": "The MahaRERA registration status for Runwal Meadows is P51800000854."
+      },
+      {
+        "question": "Who is the developer of Runwal Meadows?",
+        "answer": "Runwal Meadows is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-ivory-mulund",
@@ -155901,7 +156601,25 @@ export const PROJECTS: Project[] = [
       "flats near R Mall",
       "buy directly from builder Mulund West"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in Runwal Ivory by Runwal Group, Mulund West Mumbai. Starting ₹2,65,00,000. 0% Brokerage. MahaRERA P51800034608. Floor plans & direct builder"
+    "metaDescription": "Buy 3 BHK & 4 BHK in Runwal Ivory by Runwal Group, Mulund West Mumbai. Starting ₹2,65,00,000. 0% Brokerage. MahaRERA P51800034608. Floor plans & direct builder",
+    "faqs": [
+      {
+        "question": "Where is Runwal Ivory located?",
+        "answer": "Runwal Ivory is located in Mulund West, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Ivory?",
+        "answer": "Runwal Ivory offers 3 BHK, 4 BHK residences starting from ₹2,65,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Ivory?",
+        "answer": "The MahaRERA registration status for Runwal Ivory is P51800034608."
+      },
+      {
+        "question": "Who is the developer of Runwal Ivory?",
+        "answer": "Runwal Ivory is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-bkc-commercial",
@@ -156007,7 +156725,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Bandra Kurla Complex",
       "MahaRERA verified Bandra Kurla Complex Mumbai"
     ],
-    "metaDescription": "Buy Boutique Offices & Corporate Headquarters in Runwal BKC by Runwal Group, Bandra Kurla Complex Mumbai. Starting ₹3,50,00,000. 0% Brokerage. MahaRERA P5180002"
+    "metaDescription": "Buy Boutique Offices & Corporate Headquarters in Runwal BKC by Runwal Group, Bandra Kurla Complex Mumbai. Starting ₹3,50,00,000. 0% Brokerage. MahaRERA P5180002",
+    "faqs": [
+      {
+        "question": "Where is Runwal BKC located?",
+        "answer": "Runwal BKC is located in Bandra Kurla Complex, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal BKC?",
+        "answer": "Runwal BKC offers Boutique Offices, Corporate Headquarters, Commercial Suites residences starting from ₹3,50,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal BKC?",
+        "answer": "The MahaRERA registration status for Runwal BKC is P51800026194."
+      },
+      {
+        "question": "Who is the developer of Runwal BKC?",
+        "answer": "Runwal BKC is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-commerz-kanjurmarg",
@@ -156112,7 +156848,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kanjurmarg West",
       "MahaRERA verified Kanjurmarg West Mumbai"
     ],
-    "metaDescription": "Buy Commercial Offices & Doctor Clinics in Runwal Commerz by Runwal Group, Kanjurmarg West Mumbai. Starting ₹1,10,00,000. 0% Brokerage. MahaRERA P51800027693. F"
+    "metaDescription": "Buy Commercial Offices & Doctor Clinics in Runwal Commerz by Runwal Group, Kanjurmarg West Mumbai. Starting ₹1,10,00,000. 0% Brokerage. MahaRERA P51800027693. F",
+    "faqs": [
+      {
+        "question": "Where is Runwal Commerz located?",
+        "answer": "Runwal Commerz is located in Kanjurmarg West, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Commerz?",
+        "answer": "Runwal Commerz offers Commercial Offices, Doctor Clinics, Consulting Suites residences starting from ₹1,10,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Commerz?",
+        "answer": "The MahaRERA registration status for Runwal Commerz is P51800027693."
+      },
+      {
+        "question": "Who is the developer of Runwal Commerz?",
+        "answer": "Runwal Commerz is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-greens-mulund",
@@ -156220,7 +156974,25 @@ export const PROJECTS: Project[] = [
       "flats near R Mall",
       "buy directly from builder Mulund West"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Greens by Runwal Group, Mulund West Mumbai. Starting ₹2,20,00,000. 0% Brokerage. MahaRERA P51800000175. Floor plans & direct builder"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Greens by Runwal Group, Mulund West Mumbai. Starting ₹2,20,00,000. 0% Brokerage. MahaRERA P51800000175. Floor plans & direct builder",
+    "faqs": [
+      {
+        "question": "Where is Runwal Greens located?",
+        "answer": "Runwal Greens is located in Mulund West, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Greens?",
+        "answer": "Runwal Greens offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹2,20,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Greens?",
+        "answer": "The MahaRERA registration status for Runwal Greens is P51800000175."
+      },
+      {
+        "question": "Who is the developer of Runwal Greens?",
+        "answer": "Runwal Greens is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-reserve-worli",
@@ -156328,7 +157100,25 @@ export const PROJECTS: Project[] = [
       "flats near Mumbai Coastal Road",
       "buy directly from builder Worli"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in Runwal Reserve by Runwal Group, Worli Mumbai. Starting ₹7,50,00,000. 0% Brokerage. MahaRERA P51900000318. Floor plans & direct builder pric"
+    "metaDescription": "Buy 3 BHK & 4 BHK in Runwal Reserve by Runwal Group, Worli Mumbai. Starting ₹7,50,00,000. 0% Brokerage. MahaRERA P51900000318. Floor plans & direct builder pric",
+    "faqs": [
+      {
+        "question": "Where is Runwal Reserve located?",
+        "answer": "Runwal Reserve is located in Worli, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Reserve?",
+        "answer": "Runwal Reserve offers 3 BHK, 4 BHK, 5 BHK Duplex residences starting from ₹7,50,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Reserve?",
+        "answer": "The MahaRERA registration status for Runwal Reserve is P51900000318."
+      },
+      {
+        "question": "Who is the developer of Runwal Reserve?",
+        "answer": "Runwal Reserve is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-r-mall-mulund",
@@ -156435,7 +157225,25 @@ export const PROJECTS: Project[] = [
       "flats near R Mall",
       "buy directly from builder Mulund West"
     ],
-    "metaDescription": "Buy Retail Shops & F&B Anchor Stores in R Mall by Runwal by Runwal Group, Mulund West Mumbai. Starting ₹1,50,00,000. 0% Brokerage. MahaRERA P51800000624. Floor"
+    "metaDescription": "Buy Retail Shops & F&B Anchor Stores in R Mall by Runwal by Runwal Group, Mulund West Mumbai. Starting ₹1,50,00,000. 0% Brokerage. MahaRERA P51800000624. Floor",
+    "faqs": [
+      {
+        "question": "Where is R Mall by Runwal located?",
+        "answer": "R Mall by Runwal is located in Mulund West, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at R Mall by Runwal?",
+        "answer": "R Mall by Runwal offers Retail Shops, F&B Anchor Stores, Showrooms residences starting from ₹1,50,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of R Mall by Runwal?",
+        "answer": "The MahaRERA registration status for R Mall by Runwal is P51800000624."
+      },
+      {
+        "question": "Who is the developer of R Mall by Runwal?",
+        "answer": "R Mall by Runwal is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-malabar-hill",
@@ -156541,7 +157349,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Malabar Hill",
       "MahaRERA verified Malabar Hill Mumbai"
     ],
-    "metaDescription": "Buy 4 BHK & 5 BHK in Runwal Malabar by Runwal Group, Malabar Hill Mumbai. Starting ₹18,00,00,000. 0% Brokerage. MahaRERA P51900035190. Floor plans & direct buil"
+    "metaDescription": "Buy 4 BHK & 5 BHK in Runwal Malabar by Runwal Group, Malabar Hill Mumbai. Starting ₹18,00,00,000. 0% Brokerage. MahaRERA P51900035190. Floor plans & direct buil",
+    "faqs": [
+      {
+        "question": "Where is Runwal Malabar located?",
+        "answer": "Runwal Malabar is located in Malabar Hill, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Malabar?",
+        "answer": "Runwal Malabar offers 4 BHK, 5 BHK, Signature Penthouse residences starting from ₹18,00,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Malabar?",
+        "answer": "The MahaRERA registration status for Runwal Malabar is P51900035190."
+      },
+      {
+        "question": "Who is the developer of Runwal Malabar?",
+        "answer": "Runwal Malabar is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-raaya-worli",
@@ -156649,7 +157475,25 @@ export const PROJECTS: Project[] = [
       "flats near Mumbai Coastal Road",
       "buy directly from builder Worli"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in Runwal Raaya by Runwal Group, Worli Mumbai. Starting ₹8,90,00,000. 0% Brokerage. MahaRERA P51900080218. Floor plans & direct builder pricin"
+    "metaDescription": "Buy 3 BHK & 4 BHK in Runwal Raaya by Runwal Group, Worli Mumbai. Starting ₹8,90,00,000. 0% Brokerage. MahaRERA P51900080218. Floor plans & direct builder pricin",
+    "faqs": [
+      {
+        "question": "Where is Runwal Raaya located?",
+        "answer": "Runwal Raaya is located in Worli, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Raaya?",
+        "answer": "Runwal Raaya offers 3 BHK, 4 BHK, 5 BHK residences starting from ₹8,90,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Raaya?",
+        "answer": "The MahaRERA registration status for Runwal Raaya is P51900080218."
+      },
+      {
+        "question": "Who is the developer of Runwal Raaya?",
+        "answer": "Runwal Raaya is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-rare-andheri",
@@ -156755,7 +157599,25 @@ export const PROJECTS: Project[] = [
       "flats near Oshiwara",
       "buy directly from builder Andheri West"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Rare by Runwal Group, Andheri West Mumbai. Starting ₹2,45,00,000. 0% Brokerage. MahaRERA P51800034594. Floor plans & direct builder"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Rare by Runwal Group, Andheri West Mumbai. Starting ₹2,45,00,000. 0% Brokerage. MahaRERA P51800034594. Floor plans & direct builder",
+    "faqs": [
+      {
+        "question": "Where is Runwal Rare located?",
+        "answer": "Runwal Rare is located in Andheri West, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Rare?",
+        "answer": "Runwal Rare offers 2 BHK, 3 BHK residences starting from ₹2,45,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Rare?",
+        "answer": "The MahaRERA registration status for Runwal Rare is P51800034594."
+      },
+      {
+        "question": "Who is the developer of Runwal Rare?",
+        "answer": "Runwal Rare is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-auris-chembur",
@@ -156863,7 +157725,25 @@ export const PROJECTS: Project[] = [
       "flats near Sindhi Society",
       "buy directly from builder Chembur"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Runwal Auris by Runwal Group, Chembur Mumbai. Starting ₹1,65,00,000. 0% Brokerage. MahaRERA P51800055792. Floor plans & direct builder pric"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Runwal Auris by Runwal Group, Chembur Mumbai. Starting ₹1,65,00,000. 0% Brokerage. MahaRERA P51800055792. Floor plans & direct builder pric",
+    "faqs": [
+      {
+        "question": "Where is Runwal Auris located?",
+        "answer": "Runwal Auris is located in Chembur, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Auris?",
+        "answer": "Runwal Auris offers 1 BHK, 2 BHK, 3 BHK residences starting from ₹1,65,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Auris?",
+        "answer": "The MahaRERA registration status for Runwal Auris is P51800055792."
+      },
+      {
+        "question": "Who is the developer of Runwal Auris?",
+        "answer": "Runwal Auris is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-zenith-thane",
@@ -156967,7 +157847,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Balkum",
       "MahaRERA verified Balkum Thane"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Zenith by Runwal Group, Balkum Thane. Starting ₹88,00,000. 0% Brokerage. MahaRERA P51700046734. Floor plans & direct builder pricing"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Zenith by Runwal Group, Balkum Thane. Starting ₹88,00,000. 0% Brokerage. MahaRERA P51700046734. Floor plans & direct builder pricing",
+    "faqs": [
+      {
+        "question": "Where is Runwal Zenith located?",
+        "answer": "Runwal Zenith is located in Balkum, Thane, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Zenith?",
+        "answer": "Runwal Zenith offers 2 BHK, 3 BHK residences starting from ₹88,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Zenith?",
+        "answer": "The MahaRERA registration status for Runwal Zenith is P51700046734."
+      },
+      {
+        "question": "Who is the developer of Runwal Zenith?",
+        "answer": "Runwal Zenith is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-lands-end-thane",
@@ -157073,7 +157971,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kolshet",
       "MahaRERA verified Kolshet Thane"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Runwal Lands End by Runwal Group, Kolshet Thane. Starting ₹75,00,000. 0% Brokerage. MahaRERA P51700033799. Floor plans & direct builder pri"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Runwal Lands End by Runwal Group, Kolshet Thane. Starting ₹75,00,000. 0% Brokerage. MahaRERA P51700033799. Floor plans & direct builder pri",
+    "faqs": [
+      {
+        "question": "Where is Runwal Lands End located?",
+        "answer": "Runwal Lands End is located in Kolshet, Thane, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Lands End?",
+        "answer": "Runwal Lands End offers 1 BHK, 2 BHK, 3 BHK residences starting from ₹75,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Lands End?",
+        "answer": "The MahaRERA registration status for Runwal Lands End is P51700033799."
+      },
+      {
+        "question": "Who is the developer of Runwal Lands End?",
+        "answer": "Runwal Lands End is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-one-thane",
@@ -157179,7 +158095,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Majiwada",
       "MahaRERA verified Majiwada Thane"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal One by Runwal Group, Majiwada Thane. Starting ₹1,35,00,000. 0% Brokerage. MahaRERA P51700053696. Floor plans & direct builder pricin"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal One by Runwal Group, Majiwada Thane. Starting ₹1,35,00,000. 0% Brokerage. MahaRERA P51700053696. Floor plans & direct builder pricin",
+    "faqs": [
+      {
+        "question": "Where is Runwal One located?",
+        "answer": "Runwal One is located in Majiwada, Thane, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal One?",
+        "answer": "Runwal One offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹1,35,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal One?",
+        "answer": "The MahaRERA registration status for Runwal One is P51700053696."
+      },
+      {
+        "question": "Who is the developer of Runwal One?",
+        "answer": "Runwal One is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-r-square-mulund",
@@ -157286,7 +158220,25 @@ export const PROJECTS: Project[] = [
       "flats near R Mall",
       "buy directly from builder Mulund West"
     ],
-    "metaDescription": "Buy Boutique Offices & Corporate Suites in R Square Mulund by Runwal Group, Mulund West Mumbai. Starting ₹95,00,000. 0% Brokerage. MahaRERA P51800022180. Floor"
+    "metaDescription": "Buy Boutique Offices & Corporate Suites in R Square Mulund by Runwal Group, Mulund West Mumbai. Starting ₹95,00,000. 0% Brokerage. MahaRERA P51800022180. Floor",
+    "faqs": [
+      {
+        "question": "Where is R Square Mulund located?",
+        "answer": "R Square Mulund is located in Mulund West, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at R Square Mulund?",
+        "answer": "R Square Mulund offers Boutique Offices, Corporate Suites, Retail Showrooms residences starting from ₹95,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of R Square Mulund?",
+        "answer": "The MahaRERA registration status for R Square Mulund is P51800022180."
+      },
+      {
+        "question": "Who is the developer of R Square Mulund?",
+        "answer": "R Square Mulund is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-r-square-andheri",
@@ -157391,7 +158343,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Andheri East",
       "MahaRERA verified Andheri East Mumbai"
     ],
-    "metaDescription": "Buy Grade-A Offices & IT Workspaces in R Square Andheri by Runwal Group, Andheri East Mumbai. Starting ₹1,45,00,000. 0% Brokerage. MahaRERA P51800023190. Floor"
+    "metaDescription": "Buy Grade-A Offices & IT Workspaces in R Square Andheri by Runwal Group, Andheri East Mumbai. Starting ₹1,45,00,000. 0% Brokerage. MahaRERA P51800023190. Floor",
+    "faqs": [
+      {
+        "question": "Where is R Square Andheri located?",
+        "answer": "R Square Andheri is located in Andheri East, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at R Square Andheri?",
+        "answer": "R Square Andheri offers Grade-A Offices, IT Workspaces, Corporate Suites residences starting from ₹1,45,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of R Square Andheri?",
+        "answer": "The MahaRERA registration status for R Square Andheri is P51800023190."
+      },
+      {
+        "question": "Who is the developer of R Square Andheri?",
+        "answer": "R Square Andheri is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-the-residence-napean-sea",
@@ -157490,7 +158460,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Napean Sea Road",
       "MahaRERA verified Napean Sea Road Mumbai"
     ],
-    "metaDescription": "Buy 4 BHK & 5 BHK Duplex in The Residence by Runwal by Runwal Group, Napean Sea Road Mumbai. Starting ₹25,00,000. 0% Brokerage. MahaRERA P51900000192. Floor pla"
+    "metaDescription": "Buy 4 BHK & 5 BHK Duplex in The Residence by Runwal by Runwal Group, Napean Sea Road Mumbai. Starting ₹25,00,000. 0% Brokerage. MahaRERA P51900000192. Floor pla",
+    "faqs": [
+      {
+        "question": "Where is The Residence by Runwal located?",
+        "answer": "The Residence by Runwal is located in Napean Sea Road, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at The Residence by Runwal?",
+        "answer": "The Residence by Runwal offers 4 BHK, 5 BHK Duplex residences starting from ₹25,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of The Residence by Runwal?",
+        "answer": "The MahaRERA registration status for The Residence by Runwal is P51900000192."
+      },
+      {
+        "question": "Who is the developer of The Residence by Runwal?",
+        "answer": "The Residence by Runwal is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-elina-sakinaka",
@@ -157589,7 +158577,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Andheri East",
       "MahaRERA verified Andheri East Mumbai"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Elina by Runwal Group, Andheri East Mumbai. Starting ₹1,40,00,000. 0% Brokerage. MahaRERA P51800002143. Floor plans & direct builder"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Elina by Runwal Group, Andheri East Mumbai. Starting ₹1,40,00,000. 0% Brokerage. MahaRERA P51800002143. Floor plans & direct builder",
+    "faqs": [
+      {
+        "question": "Where is Runwal Elina located?",
+        "answer": "Runwal Elina is located in Andheri East, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Elina?",
+        "answer": "Runwal Elina offers 2 BHK, 3 BHK residences starting from ₹1,40,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Elina?",
+        "answer": "The MahaRERA registration status for Runwal Elina is P51800002143."
+      },
+      {
+        "question": "Who is the developer of Runwal Elina?",
+        "answer": "Runwal Elina is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-orchard-residency-ghatkopar",
@@ -157688,7 +158694,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Ghatkopar West",
       "MahaRERA verified Ghatkopar West Mumbai"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Orchard Residency by Runwal Group, Ghatkopar West Mumbai. Starting ₹1,55,00,000. 0% Brokerage. MahaRERA P51800000215. Floor plans &"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal Orchard Residency by Runwal Group, Ghatkopar West Mumbai. Starting ₹1,55,00,000. 0% Brokerage. MahaRERA P51800000215. Floor plans &",
+    "faqs": [
+      {
+        "question": "Where is Runwal Orchard Residency located?",
+        "answer": "Runwal Orchard Residency is located in Ghatkopar West, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Orchard Residency?",
+        "answer": "Runwal Orchard Residency offers 2 BHK, 3 BHK residences starting from ₹1,55,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Orchard Residency?",
+        "answer": "The MahaRERA registration status for Runwal Orchard Residency is P51800000215."
+      },
+      {
+        "question": "Who is the developer of Runwal Orchard Residency?",
+        "answer": "Runwal Orchard Residency is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-eirene-thane",
@@ -157794,7 +158818,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Balkum",
       "MahaRERA verified Balkum Thane"
     ],
-    "metaDescription": "Buy 2 BHK & 2.5 BHK in Runwal Eirene by Runwal Group, Balkum Thane. Starting ₹82,00,000. 0% Brokerage. MahaRERA P51700004515. Floor plans & direct builder prici"
+    "metaDescription": "Buy 2 BHK & 2.5 BHK in Runwal Eirene by Runwal Group, Balkum Thane. Starting ₹82,00,000. 0% Brokerage. MahaRERA P51700004515. Floor plans & direct builder prici",
+    "faqs": [
+      {
+        "question": "Where is Runwal Eirene located?",
+        "answer": "Runwal Eirene is located in Balkum, Thane, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal Eirene?",
+        "answer": "Runwal Eirene offers 2 BHK, 2.5 BHK, 3 BHK residences starting from ₹82,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal Eirene?",
+        "answer": "The MahaRERA registration status for Runwal Eirene is P51700004515."
+      },
+      {
+        "question": "Who is the developer of Runwal Eirene?",
+        "answer": "Runwal Eirene is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "p-runwal-the-central-park-pune",
@@ -157900,7 +158942,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Pimpri-Chinchwad",
       "MahaRERA verified Pimpri-Chinchwad Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal The Central Park by Runwal Group, Pimpri-Chinchwad Pune. Starting ₹72,00,000. 0% Brokerage. MahaRERA P52100032101. Floor plans & dir"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Runwal The Central Park by Runwal Group, Pimpri-Chinchwad Pune. Starting ₹72,00,000. 0% Brokerage. MahaRERA P52100032101. Floor plans & dir",
+    "faqs": [
+      {
+        "question": "Where is Runwal The Central Park located?",
+        "answer": "Runwal The Central Park is located in Pimpri-Chinchwad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Runwal The Central Park?",
+        "answer": "Runwal The Central Park offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹72,00,000 with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Runwal The Central Park?",
+        "answer": "The MahaRERA registration status for Runwal The Central Park is P52100032101."
+      },
+      {
+        "question": "Who is the developer of Runwal The Central Park?",
+        "answer": "Runwal The Central Park is developed by Runwal Group."
+      }
+    ]
   },
   {
     "id": "mantra-mirari-mundhwa",
@@ -158006,7 +159066,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Upper Koregaon Park, Mundhwa",
       "MahaRERA verified Upper Koregaon Park, Mundhwa Pune"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in Mantra Mirari by Mantra Properties, Upper Koregaon Park, Mundhwa Pune. Starting ₹1.65 Cr - ₹2.85 Cr (Final All-Inclusive). 0% Brokerage. Ma"
+    "metaDescription": "Buy 3 BHK & 4 BHK in Mantra Mirari by Mantra Properties, Upper Koregaon Park, Mundhwa Pune. Starting ₹1.65 Cr - ₹2.85 Cr (Final All-Inclusive). 0% Brokerage. Ma",
+    "faqs": [
+      {
+        "question": "Where is Mantra Mirari located?",
+        "answer": "Mantra Mirari is located in Upper Koregaon Park, Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Mirari?",
+        "answer": "Mantra Mirari offers 3 BHK, 4 BHK, 4.5 BHK residences starting from ₹1.65 Cr - ₹2.85 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Mirari?",
+        "answer": "The MahaRERA registration status for Mantra Mirari is P52100030037."
+      },
+      {
+        "question": "Who is the developer of Mantra Mirari?",
+        "answer": "Mantra Mirari is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-meridian-balewadi",
@@ -158109,7 +159187,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Balewadi High Street, Balewadi",
       "MahaRERA verified Balewadi High Street, Balewadi Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Meridian by Mantra Properties, Balewadi High Street, Balewadi Pune. Starting ₹98 L - ₹1.75 Cr (Final All-Inclusive). 0% Brokerage. M"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Meridian by Mantra Properties, Balewadi High Street, Balewadi Pune. Starting ₹98 L - ₹1.75 Cr (Final All-Inclusive). 0% Brokerage. M",
+    "faqs": [
+      {
+        "question": "Where is Mantra Meridian located?",
+        "answer": "Mantra Meridian is located in Balewadi High Street, Balewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Meridian?",
+        "answer": "Mantra Meridian offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹98 L - ₹1.75 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Meridian?",
+        "answer": "The MahaRERA registration status for Mantra Meridian is P52100045688."
+      },
+      {
+        "question": "Who is the developer of Mantra Meridian?",
+        "answer": "Mantra Meridian is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-marquis-jogeshwari",
@@ -158215,7 +159311,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Sarvodaya Nagar, Jogeshwari East",
       "MahaRERA verified Sarvodaya Nagar, Jogeshwari East Mumbai"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Marquis by Mantra Properties, Sarvodaya Nagar, Jogeshwari East Mumbai. Starting ₹2.10 Cr - ₹3.65 Cr (Final All-Inclusive). 0% Broker"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Marquis by Mantra Properties, Sarvodaya Nagar, Jogeshwari East Mumbai. Starting ₹2.10 Cr - ₹3.65 Cr (Final All-Inclusive). 0% Broker",
+    "faqs": [
+      {
+        "question": "Where is Mantra Marquis located?",
+        "answer": "Mantra Marquis is located in Sarvodaya Nagar, Jogeshwari East, Mumbai, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Marquis?",
+        "answer": "Mantra Marquis offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹2.10 Cr - ₹3.65 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Marquis?",
+        "answer": "The MahaRERA registration status for Mantra Marquis is P51800001690."
+      },
+      {
+        "question": "Who is the developer of Mantra Marquis?",
+        "answer": "Mantra Marquis is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-magnus-keshav-nagar",
@@ -158321,7 +159435,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Keshav Nagar, Mundhwa",
       "MahaRERA verified Keshav Nagar, Mundhwa Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Magnus by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹85 L - ₹1.55 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Magnus by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹85 L - ₹1.55 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52",
+    "faqs": [
+      {
+        "question": "Where is Mantra Magnus located?",
+        "answer": "Mantra Magnus is located in Keshav Nagar, Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Magnus?",
+        "answer": "Mantra Magnus offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹85 L - ₹1.55 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Magnus?",
+        "answer": "The MahaRERA registration status for Mantra Magnus is P52100054231."
+      },
+      {
+        "question": "Who is the developer of Mantra Magnus?",
+        "answer": "Mantra Magnus is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-magnus-elite-keshav-nagar",
@@ -158421,7 +159553,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Keshav Nagar, Mundhwa",
       "MahaRERA verified Keshav Nagar, Mundhwa Pune"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in Mantra Magnus Elite by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹1.25 Cr - ₹1.95 Cr (Final All-Inclusive). 0% Brokerage. Mah"
+    "metaDescription": "Buy 3 BHK & 4 BHK in Mantra Magnus Elite by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹1.25 Cr - ₹1.95 Cr (Final All-Inclusive). 0% Brokerage. Mah",
+    "faqs": [
+      {
+        "question": "Where is Mantra Magnus Elite located?",
+        "answer": "Mantra Magnus Elite is located in Keshav Nagar, Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Magnus Elite?",
+        "answer": "Mantra Magnus Elite offers 3 BHK, 4 BHK residences starting from ₹1.25 Cr - ₹1.95 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Magnus Elite?",
+        "answer": "The MahaRERA registration status for Mantra Magnus Elite is P52100055623."
+      },
+      {
+        "question": "Who is the developer of Mantra Magnus Elite?",
+        "answer": "Mantra Magnus Elite is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-mesmer-keshav-nagar",
@@ -158526,7 +159676,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Keshav Nagar, Mundhwa",
       "MahaRERA verified Keshav Nagar, Mundhwa Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Mesmer by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹72 L - ₹1.28 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Mesmer by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹72 L - ₹1.28 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52",
+    "faqs": [
+      {
+        "question": "Where is Mantra Mesmer located?",
+        "answer": "Mantra Mesmer is located in Keshav Nagar, Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Mesmer?",
+        "answer": "Mantra Mesmer offers 2 BHK, 3 BHK residences starting from ₹72 L - ₹1.28 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Mesmer?",
+        "answer": "The MahaRERA registration status for Mantra Mesmer is P52100030387."
+      },
+      {
+        "question": "Who is the developer of Mantra Mesmer?",
+        "answer": "Mantra Mesmer is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-meraki-akurdi",
@@ -158638,7 +159806,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Akurdi, PCMC",
       "MahaRERA verified Akurdi, PCMC Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Meraki by Mantra Properties, Akurdi, PCMC Pune. Starting ₹89 L - ₹1.98 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52100030518"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Meraki by Mantra Properties, Akurdi, PCMC Pune. Starting ₹89 L - ₹1.98 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52100030518",
+    "faqs": [
+      {
+        "question": "Where is Mantra Meraki located?",
+        "answer": "Mantra Meraki is located in Akurdi, PCMC, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Meraki?",
+        "answer": "Mantra Meraki offers 2 BHK, 3 BHK, 4 BHK, 4.5 BHK residences starting from ₹89 L - ₹1.98 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Meraki?",
+        "answer": "The MahaRERA registration status for Mantra Meraki is P52100030518."
+      },
+      {
+        "question": "Who is the developer of Mantra Meraki?",
+        "answer": "Mantra Meraki is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-monarch-balewadi",
@@ -158740,7 +159926,25 @@ export const PROJECTS: Project[] = [
       "flats near Mula Riverfront",
       "buy directly from builder Balewadi"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Monarch by Mantra Properties, Balewadi Pune. Starting ₹95 L - ₹1.45 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52100023453. F"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Monarch by Mantra Properties, Balewadi Pune. Starting ₹95 L - ₹1.45 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52100023453. F",
+    "faqs": [
+      {
+        "question": "Where is Mantra Monarch located?",
+        "answer": "Mantra Monarch is located in Balewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Monarch?",
+        "answer": "Mantra Monarch offers 2 BHK, 3 BHK residences starting from ₹95 L - ₹1.45 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Monarch?",
+        "answer": "The MahaRERA registration status for Mantra Monarch is P52100023453."
+      },
+      {
+        "question": "Who is the developer of Mantra Monarch?",
+        "answer": "Mantra Monarch is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-melange-sopan-baug",
@@ -158840,7 +160044,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder BT Kawade Road, Sopan Baug Annexe",
       "MahaRERA verified BT Kawade Road, Sopan Baug Annexe Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Melange by Mantra Properties, BT Kawade Road, Sopan Baug Annexe Pune. Starting ₹92 L - ₹1.58 Cr (Final All-Inclusive). 0% Brokerage."
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Melange by Mantra Properties, BT Kawade Road, Sopan Baug Annexe Pune. Starting ₹92 L - ₹1.58 Cr (Final All-Inclusive). 0% Brokerage.",
+    "faqs": [
+      {
+        "question": "Where is Mantra Melange located?",
+        "answer": "Mantra Melange is located in BT Kawade Road, Sopan Baug Annexe, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Melange?",
+        "answer": "Mantra Melange offers 2 BHK, 3 BHK residences starting from ₹92 L - ₹1.58 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Melange?",
+        "answer": "The MahaRERA registration status for Mantra Melange is P52100079582."
+      },
+      {
+        "question": "Who is the developer of Mantra Melange?",
+        "answer": "Mantra Melange is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-mistara-wagholi",
@@ -158940,7 +160162,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kharadi Annexe, Wagholi",
       "MahaRERA verified Kharadi Annexe, Wagholi Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Mistara by Mantra Properties, Kharadi Annexe, Wagholi Pune. Starting ₹58 L - ₹95 L (Final All-Inclusive). 0% Brokerage. MahaRERA PR1"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Mistara by Mantra Properties, Kharadi Annexe, Wagholi Pune. Starting ₹58 L - ₹95 L (Final All-Inclusive). 0% Brokerage. MahaRERA PR1",
+    "faqs": [
+      {
+        "question": "Where is Mantra Mistara located?",
+        "answer": "Mantra Mistara is located in Kharadi Annexe, Wagholi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Mistara?",
+        "answer": "Mantra Mistara offers 2 BHK, 3 BHK residences starting from ₹58 L - ₹95 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Mistara?",
+        "answer": "The MahaRERA registration status for Mantra Mistara is PR1261012600816."
+      },
+      {
+        "question": "Who is the developer of Mantra Mistara?",
+        "answer": "Mantra Mistara is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-insignia-keshav-nagar",
@@ -159040,7 +160280,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Keshav Nagar, Mundhwa",
       "MahaRERA verified Keshav Nagar, Mundhwa Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Insignia by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹78 L - ₹1.18 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Insignia by Mantra Properties, Keshav Nagar, Mundhwa Pune. Starting ₹78 L - ₹1.18 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P",
+    "faqs": [
+      {
+        "question": "Where is Mantra Insignia located?",
+        "answer": "Mantra Insignia is located in Keshav Nagar, Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Insignia?",
+        "answer": "Mantra Insignia offers 2 BHK, 3 BHK residences starting from ₹78 L - ₹1.18 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Insignia?",
+        "answer": "The MahaRERA registration status for Mantra Insignia is P52100026580."
+      },
+      {
+        "question": "Who is the developer of Mantra Insignia?",
+        "answer": "Mantra Insignia is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-montana-dhanori",
@@ -159142,7 +160400,25 @@ export const PROJECTS: Project[] = [
       "flats near Jakat Naka",
       "buy directly from builder Dhanori"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Montana by Mantra Properties, Dhanori Pune. Starting ₹62 L - ₹98 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100019684. Floor"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Montana by Mantra Properties, Dhanori Pune. Starting ₹62 L - ₹98 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100019684. Floor",
+    "faqs": [
+      {
+        "question": "Where is Mantra Montana located?",
+        "answer": "Mantra Montana is located in Dhanori, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Montana?",
+        "answer": "Mantra Montana offers 2 BHK, 3 BHK residences starting from ₹62 L - ₹98 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Montana?",
+        "answer": "The MahaRERA registration status for Mantra Montana is P52100019684."
+      },
+      {
+        "question": "Who is the developer of Mantra Montana?",
+        "answer": "Mantra Montana is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-99-riverfront-baner",
@@ -159243,7 +160519,25 @@ export const PROJECTS: Project[] = [
       "flats near Veerbhadra Nagar",
       "buy directly from builder Baner"
     ],
-    "metaDescription": "Buy 3 BHK in Mantra 99 Riverfront by Mantra Properties, Baner Pune. Starting ₹1.45 Cr - ₹1.95 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52100019974. Flo"
+    "metaDescription": "Buy 3 BHK in Mantra 99 Riverfront by Mantra Properties, Baner Pune. Starting ₹1.45 Cr - ₹1.95 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52100019974. Flo",
+    "faqs": [
+      {
+        "question": "Where is Mantra 99 Riverfront located?",
+        "answer": "Mantra 99 Riverfront is located in Baner, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra 99 Riverfront?",
+        "answer": "Mantra 99 Riverfront offers 3 BHK residences starting from ₹1.45 Cr - ₹1.95 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra 99 Riverfront?",
+        "answer": "The MahaRERA registration status for Mantra 99 Riverfront is P52100019974."
+      },
+      {
+        "question": "Who is the developer of Mantra 99 Riverfront?",
+        "answer": "Mantra 99 Riverfront is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-29-gold-coast-tingre-nagar",
@@ -159343,7 +160637,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Tingre Nagar / Dhanori",
       "MahaRERA verified Tingre Nagar / Dhanori Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra 29 Gold Coast by Mantra Properties, Tingre Nagar / Dhanori Pune. Starting ₹65 L - ₹1.08 Cr (Final All-Inclusive). 0% Brokerage. Maha"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra 29 Gold Coast by Mantra Properties, Tingre Nagar / Dhanori Pune. Starting ₹65 L - ₹1.08 Cr (Final All-Inclusive). 0% Brokerage. Maha",
+    "faqs": [
+      {
+        "question": "Where is Mantra 29 Gold Coast located?",
+        "answer": "Mantra 29 Gold Coast is located in Tingre Nagar / Dhanori, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra 29 Gold Coast?",
+        "answer": "Mantra 29 Gold Coast offers 2 BHK, 3 BHK residences starting from ₹65 L - ₹1.08 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra 29 Gold Coast?",
+        "answer": "The MahaRERA registration status for Mantra 29 Gold Coast is P52100002674."
+      },
+      {
+        "question": "Who is the developer of Mantra 29 Gold Coast?",
+        "answer": "Mantra 29 Gold Coast is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-24-west-gahunje",
@@ -159443,7 +160755,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Gahunje, Hinjewadi Extension",
       "MahaRERA verified Gahunje, Hinjewadi Extension Pune"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra 24 West by Mantra Properties, Gahunje, Hinjewadi Extension Pune. Starting ₹42 L - ₹68 L (Final All-Inclusive). 0% Brokerage. MahaRER"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra 24 West by Mantra Properties, Gahunje, Hinjewadi Extension Pune. Starting ₹42 L - ₹68 L (Final All-Inclusive). 0% Brokerage. MahaRER",
+    "faqs": [
+      {
+        "question": "Where is Mantra 24 West located?",
+        "answer": "Mantra 24 West is located in Gahunje, Hinjewadi Extension, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra 24 West?",
+        "answer": "Mantra 24 West offers 1 BHK, 2 BHK residences starting from ₹42 L - ₹68 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra 24 West?",
+        "answer": "The MahaRERA registration status for Mantra 24 West is P52100001260."
+      },
+      {
+        "question": "Who is the developer of Mantra 24 West?",
+        "answer": "Mantra 24 West is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-parkview-dhayari",
@@ -159543,7 +160873,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Dhayari, Sinhagad Road",
       "MahaRERA verified Dhayari, Sinhagad Road Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Parkview by Mantra Properties, Dhayari, Sinhagad Road Pune. Starting ₹55 L - ₹88 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Parkview by Mantra Properties, Dhayari, Sinhagad Road Pune. Starting ₹55 L - ₹88 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52",
+    "faqs": [
+      {
+        "question": "Where is Mantra Parkview located?",
+        "answer": "Mantra Parkview is located in Dhayari, Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Parkview?",
+        "answer": "Mantra Parkview offers 2 BHK, 3 BHK residences starting from ₹55 L - ₹88 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Parkview?",
+        "answer": "The MahaRERA registration status for Mantra Parkview is P52100016922."
+      },
+      {
+        "question": "Who is the developer of Mantra Parkview?",
+        "answer": "Mantra Parkview is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-grandstand-trinity-kothrud",
@@ -159639,7 +160987,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kothrud Annexe",
       "MahaRERA verified Kothrud Annexe Pune"
     ],
-    "metaDescription": "Buy 3 BHK in Mantra Grandstand Trinity by Mantra Properties, Kothrud Annexe Pune. Starting ₹1.35 Cr - ₹1.85 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52"
+    "metaDescription": "Buy 3 BHK in Mantra Grandstand Trinity by Mantra Properties, Kothrud Annexe Pune. Starting ₹1.35 Cr - ₹1.85 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P52",
+    "faqs": [
+      {
+        "question": "Where is Mantra Grandstand Trinity located?",
+        "answer": "Mantra Grandstand Trinity is located in Kothrud Annexe, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Grandstand Trinity?",
+        "answer": "Mantra Grandstand Trinity offers 3 BHK residences starting from ₹1.35 Cr - ₹1.85 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Grandstand Trinity?",
+        "answer": "The MahaRERA registration status for Mantra Grandstand Trinity is P52100020513."
+      },
+      {
+        "question": "Who is the developer of Mantra Grandstand Trinity?",
+        "answer": "Mantra Grandstand Trinity is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-moments-moshi",
@@ -159739,7 +161105,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Moshi, PCMC",
       "MahaRERA verified Moshi, PCMC Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Moments by Mantra Properties, Moshi, PCMC Pune. Starting ₹52 L - ₹78 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100000094. F"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Moments by Mantra Properties, Moshi, PCMC Pune. Starting ₹52 L - ₹78 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100000094. F",
+    "faqs": [
+      {
+        "question": "Where is Mantra Moments located?",
+        "answer": "Mantra Moments is located in Moshi, PCMC, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Moments?",
+        "answer": "Mantra Moments offers 2 BHK, 3 BHK residences starting from ₹52 L - ₹78 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Moments?",
+        "answer": "The MahaRERA registration status for Mantra Moments is P52100000094."
+      },
+      {
+        "question": "Who is the developer of Mantra Moments?",
+        "answer": "Mantra Moments is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-magic-chikhali",
@@ -159836,7 +161220,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Chikhali / Moshi, PCMC",
       "MahaRERA verified Chikhali / Moshi, PCMC Pune"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra Magic by Mantra Properties, Chikhali / Moshi, PCMC Pune. Starting ₹38 L - ₹58 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra Magic by Mantra Properties, Chikhali / Moshi, PCMC Pune. Starting ₹38 L - ₹58 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100",
+    "faqs": [
+      {
+        "question": "Where is Mantra Magic located?",
+        "answer": "Mantra Magic is located in Chikhali / Moshi, PCMC, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Magic?",
+        "answer": "Mantra Magic offers 1 BHK, 2 BHK residences starting from ₹38 L - ₹58 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Magic?",
+        "answer": "The MahaRERA registration status for Mantra Magic is P52100000137."
+      },
+      {
+        "question": "Who is the developer of Mantra Magic?",
+        "answer": "Mantra Magic is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-city-360-talegaon",
@@ -159936,7 +161338,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Talegaon Dabhade",
       "MahaRERA verified Talegaon Dabhade Pune"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra City 360 by Mantra Properties, Talegaon Dabhade Pune. Starting ₹32 L - ₹52 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100001"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra City 360 by Mantra Properties, Talegaon Dabhade Pune. Starting ₹32 L - ₹52 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100001",
+    "faqs": [
+      {
+        "question": "Where is Mantra City 360 located?",
+        "answer": "Mantra City 360 is located in Talegaon Dabhade, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra City 360?",
+        "answer": "Mantra City 360 offers 1 BHK, 2 BHK residences starting from ₹32 L - ₹52 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra City 360?",
+        "answer": "The MahaRERA registration status for Mantra City 360 is P52100001846."
+      },
+      {
+        "question": "Who is the developer of Mantra City 360?",
+        "answer": "Mantra City 360 is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-divine-dongargaon",
@@ -160033,7 +161453,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Wagholi Annexe / Dongargaon",
       "MahaRERA verified Wagholi Annexe / Dongargaon Pune"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra Divine by Mantra Properties, Wagholi Annexe / Dongargaon Pune. Starting ₹36 L - ₹56 L (Final All-Inclusive). 0% Brokerage. MahaRERA"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra Divine by Mantra Properties, Wagholi Annexe / Dongargaon Pune. Starting ₹36 L - ₹56 L (Final All-Inclusive). 0% Brokerage. MahaRERA",
+    "faqs": [
+      {
+        "question": "Where is Mantra Divine located?",
+        "answer": "Mantra Divine is located in Wagholi Annexe / Dongargaon, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Divine?",
+        "answer": "Mantra Divine offers 1 BHK, 2 BHK residences starting from ₹36 L - ₹56 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Divine?",
+        "answer": "The MahaRERA registration status for Mantra Divine is P52100004781."
+      },
+      {
+        "question": "Who is the developer of Mantra Divine?",
+        "answer": "Mantra Divine is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-7-hills-kirkatwadi",
@@ -160136,7 +161574,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Kirkatwadi, Sinhagad Road",
       "MahaRERA verified Kirkatwadi, Sinhagad Road Pune"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra 7 Hills by Mantra Properties, Kirkatwadi, Sinhagad Road Pune. Starting ₹35 L - ₹68 L (Final All-Inclusive). 0% Brokerage. MahaRERA P"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra 7 Hills by Mantra Properties, Kirkatwadi, Sinhagad Road Pune. Starting ₹35 L - ₹68 L (Final All-Inclusive). 0% Brokerage. MahaRERA P",
+    "faqs": [
+      {
+        "question": "Where is Mantra 7 Hills located?",
+        "answer": "Mantra 7 Hills is located in Kirkatwadi, Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra 7 Hills?",
+        "answer": "Mantra 7 Hills offers 1 BHK, 2 BHK, 3 BHK residences starting from ₹35 L - ₹68 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra 7 Hills?",
+        "answer": "The MahaRERA registration status for Mantra 7 Hills is P52100001182."
+      },
+      {
+        "question": "Who is the developer of Mantra 7 Hills?",
+        "answer": "Mantra 7 Hills is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-residency-chakan",
@@ -160239,7 +161695,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Nighoje, Chakan Corridor",
       "MahaRERA verified Nighoje, Chakan Corridor Pune"
     ],
-    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra Residency by Mantra Properties, Nighoje, Chakan Corridor Pune. Starting ₹31 L - ₹62 L (Final All-Inclusive). 0% Brokerage. MahaRERA"
+    "metaDescription": "Buy 1 BHK & 2 BHK in Mantra Residency by Mantra Properties, Nighoje, Chakan Corridor Pune. Starting ₹31 L - ₹62 L (Final All-Inclusive). 0% Brokerage. MahaRERA",
+    "faqs": [
+      {
+        "question": "Where is Mantra Residency located?",
+        "answer": "Mantra Residency is located in Nighoje, Chakan Corridor, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Residency?",
+        "answer": "Mantra Residency offers 1 BHK, 2 BHK, 3 BHK residences starting from ₹31 L - ₹62 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Residency?",
+        "answer": "The MahaRERA registration status for Mantra Residency is P52100001165."
+      },
+      {
+        "question": "Who is the developer of Mantra Residency?",
+        "answer": "Mantra Residency is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-essence-undri",
@@ -160339,7 +161813,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Undri, South Pune",
       "MahaRERA verified Undri, South Pune Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Essence by Mantra Properties, Undri, South Pune Pune. Starting ₹56 L - ₹89 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100001"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Mantra Essence by Mantra Properties, Undri, South Pune Pune. Starting ₹56 L - ₹89 L (Final All-Inclusive). 0% Brokerage. MahaRERA P52100001",
+    "faqs": [
+      {
+        "question": "Where is Mantra Essence located?",
+        "answer": "Mantra Essence is located in Undri, South Pune, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Essence?",
+        "answer": "Mantra Essence offers 2 BHK, 3 BHK residences starting from ₹56 L - ₹89 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Essence?",
+        "answer": "The MahaRERA registration status for Mantra Essence is P52100001157."
+      },
+      {
+        "question": "Who is the developer of Mantra Essence?",
+        "answer": "Mantra Essence is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-essence-plots-undri",
@@ -160440,7 +161932,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Undri, South Pune",
       "MahaRERA verified Undri, South Pune Pune"
     ],
-    "metaDescription": "Buy Villa Plots in Mantra Essence Plots by Mantra Properties, Undri, South Pune Pune. Starting ₹48 L - ₹1.15 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P5"
+    "metaDescription": "Buy Villa Plots in Mantra Essence Plots by Mantra Properties, Undri, South Pune Pune. Starting ₹48 L - ₹1.15 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P5",
+    "faqs": [
+      {
+        "question": "Where is Mantra Essence Plots located?",
+        "answer": "Mantra Essence Plots is located in Undri, South Pune, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Essence Plots?",
+        "answer": "Mantra Essence Plots offers Villa Plots residences starting from ₹48 L - ₹1.15 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Essence Plots?",
+        "answer": "The MahaRERA registration status for Mantra Essence Plots is P52100001796."
+      },
+      {
+        "question": "Who is the developer of Mantra Essence Plots?",
+        "answer": "Mantra Essence Plots is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "one-residences-burgundy-magarpatta",
@@ -160546,7 +162056,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Magarpatta / Keshav Nagar",
       "MahaRERA verified Magarpatta / Keshav Nagar Pune"
     ],
-    "metaDescription": "Buy 3.5 BHK & 4 BHK in One Residences by Burgundy by Mantra Properties, Magarpatta / Keshav Nagar Pune. Starting ₹2.40 Cr - ₹4.10 Cr (Final All-Inclusive). 0% B"
+    "metaDescription": "Buy 3.5 BHK & 4 BHK in One Residences by Burgundy by Mantra Properties, Magarpatta / Keshav Nagar Pune. Starting ₹2.40 Cr - ₹4.10 Cr (Final All-Inclusive). 0% B",
+    "faqs": [
+      {
+        "question": "Where is One Residences by Burgundy located?",
+        "answer": "One Residences by Burgundy is located in Magarpatta / Keshav Nagar, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at One Residences by Burgundy?",
+        "answer": "One Residences by Burgundy offers 3.5 BHK, 4 BHK, 4.5 BHK residences starting from ₹2.40 Cr - ₹4.10 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of One Residences by Burgundy?",
+        "answer": "The MahaRERA registration status for One Residences by Burgundy is P52100066482."
+      },
+      {
+        "question": "Who is the developer of One Residences by Burgundy?",
+        "answer": "One Residences by Burgundy is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mayfair-river-residences-burgundy-mundhwa",
@@ -160646,7 +162174,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Mundhwa Riverside / Kharadi",
       "MahaRERA verified Mundhwa Riverside / Kharadi Pune"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in Mayfair River Residences by Burgundy by Mantra Properties, Mundhwa Riverside / Kharadi Pune. Starting ₹1.95 Cr - ₹3.40 Cr (Final All-Inclus"
+    "metaDescription": "Buy 3 BHK & 4 BHK in Mayfair River Residences by Burgundy by Mantra Properties, Mundhwa Riverside / Kharadi Pune. Starting ₹1.95 Cr - ₹3.40 Cr (Final All-Inclus",
+    "faqs": [
+      {
+        "question": "Where is Mayfair River Residences by Burgundy located?",
+        "answer": "Mayfair River Residences by Burgundy is located in Mundhwa Riverside / Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mayfair River Residences by Burgundy?",
+        "answer": "Mayfair River Residences by Burgundy offers 3 BHK, 4 BHK residences starting from ₹1.95 Cr - ₹3.40 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mayfair River Residences by Burgundy?",
+        "answer": "The MahaRERA registration status for Mayfair River Residences by Burgundy is P52100079077."
+      },
+      {
+        "question": "Who is the developer of Mayfair River Residences by Burgundy?",
+        "answer": "Mayfair River Residences by Burgundy is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mansion-by-burgundy-keshav-nagar",
@@ -160746,7 +162292,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Keshav Nagar / Magarpatta",
       "MahaRERA verified Keshav Nagar / Magarpatta Pune"
     ],
-    "metaDescription": "Buy 4 BHK & 5 BHK in Mansion by Burgundy by Mantra Properties, Keshav Nagar / Magarpatta Pune. Starting ₹3.20 Cr - ₹5.50 Cr (Final All-Inclusive). 0% Brokerage."
+    "metaDescription": "Buy 4 BHK & 5 BHK in Mansion by Burgundy by Mantra Properties, Keshav Nagar / Magarpatta Pune. Starting ₹3.20 Cr - ₹5.50 Cr (Final All-Inclusive). 0% Brokerage.",
+    "faqs": [
+      {
+        "question": "Where is Mansion by Burgundy located?",
+        "answer": "Mansion by Burgundy is located in Keshav Nagar / Magarpatta, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mansion by Burgundy?",
+        "answer": "Mansion by Burgundy offers 4 BHK, 5 BHK residences starting from ₹3.20 Cr - ₹5.50 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mansion by Burgundy?",
+        "answer": "The MahaRERA registration status for Mansion by Burgundy is PM1260002601823."
+      },
+      {
+        "question": "Who is the developer of Mansion by Burgundy?",
+        "answer": "Mansion by Burgundy is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "marvilla-by-burgundy-wagholi",
@@ -160846,7 +162410,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Wagholi / Keshav Nagar",
       "MahaRERA verified Wagholi / Keshav Nagar Pune"
     ],
-    "metaDescription": "Buy 4 BHK & 5 BHK in Marvilla by Burgundy by Mantra Properties, Wagholi / Keshav Nagar Pune. Starting ₹3.80 Cr - ₹6.50 Cr (Final All-Inclusive). 0% Brokerage. M"
+    "metaDescription": "Buy 4 BHK & 5 BHK in Marvilla by Burgundy by Mantra Properties, Wagholi / Keshav Nagar Pune. Starting ₹3.80 Cr - ₹6.50 Cr (Final All-Inclusive). 0% Brokerage. M",
+    "faqs": [
+      {
+        "question": "Where is Marvilla by Burgundy located?",
+        "answer": "Marvilla by Burgundy is located in Wagholi / Keshav Nagar, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Marvilla by Burgundy?",
+        "answer": "Marvilla by Burgundy offers 4 BHK, 5 BHK residences starting from ₹3.80 Cr - ₹6.50 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Marvilla by Burgundy?",
+        "answer": "The MahaRERA registration status for Marvilla by Burgundy is P52100054742."
+      },
+      {
+        "question": "Who is the developer of Marvilla by Burgundy?",
+        "answer": "Marvilla by Burgundy is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "mantra-business-centre-mundhwa",
@@ -160951,7 +162533,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Upper Koregaon Park, Mundhwa",
       "MahaRERA verified Upper Koregaon Park, Mundhwa Pune"
     ],
-    "metaDescription": "Buy Boutique Offices & Retail Showrooms in Mantra Business Centre (MBC) by Mantra Properties, Upper Koregaon Park, Mundhwa Pune. Starting ₹68 L - ₹3.50 Cr (Fina"
+    "metaDescription": "Buy Boutique Offices & Retail Showrooms in Mantra Business Centre (MBC) by Mantra Properties, Upper Koregaon Park, Mundhwa Pune. Starting ₹68 L - ₹3.50 Cr (Fina",
+    "faqs": [
+      {
+        "question": "Where is Mantra Business Centre (MBC) located?",
+        "answer": "Mantra Business Centre (MBC) is located in Upper Koregaon Park, Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Mantra Business Centre (MBC)?",
+        "answer": "Mantra Business Centre (MBC) offers Boutique Offices, Retail Showrooms residences starting from ₹68 L - ₹3.50 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Mantra Business Centre (MBC)?",
+        "answer": "The MahaRERA registration status for Mantra Business Centre (MBC) is P52100030995."
+      },
+      {
+        "question": "Who is the developer of Mantra Business Centre (MBC)?",
+        "answer": "Mantra Business Centre (MBC) is developed by Mantra Properties."
+      }
+    ]
   },
   {
     "id": "the-crown-majestique-gultekdi",
@@ -161047,7 +162647,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Near 7 Loves Chowk, Gultekdi / Market Yard",
       "MahaRERA verified Near 7 Loves Chowk, Gultekdi / Market Yard Pune"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in The Crown by Majestique by Majestique Landmarks, Near 7 Loves Chowk, Gultekdi / Market Yard Pune. Starting ₹1.95 Cr - ₹3.40 Cr (Final All-I"
+    "metaDescription": "Buy 3 BHK & 4 BHK in The Crown by Majestique by Majestique Landmarks, Near 7 Loves Chowk, Gultekdi / Market Yard Pune. Starting ₹1.95 Cr - ₹3.40 Cr (Final All-I",
+    "faqs": [
+      {
+        "question": "Where is The Crown by Majestique located?",
+        "answer": "The Crown by Majestique is located in Near 7 Loves Chowk, Gultekdi / Market Yard, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at The Crown by Majestique?",
+        "answer": "The Crown by Majestique offers 3 BHK, 4 BHK residences starting from ₹1.95 Cr - ₹3.40 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of The Crown by Majestique?",
+        "answer": "The MahaRERA registration status for The Crown by Majestique is P52100054379."
+      },
+      {
+        "question": "Who is the developer of The Crown by Majestique?",
+        "answer": "The Crown by Majestique is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-signature-towers-balewadi",
@@ -161141,7 +162759,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Balewadi High Street, Balewadi",
       "MahaRERA verified Balewadi High Street, Balewadi Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Signature Towers by Majestique Landmarks, Balewadi High Street, Balewadi Pune. Starting ₹1.05 Cr - ₹1.68 Cr (Final All-Inclusive"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Signature Towers by Majestique Landmarks, Balewadi High Street, Balewadi Pune. Starting ₹1.05 Cr - ₹1.68 Cr (Final All-Inclusive",
+    "faqs": [
+      {
+        "question": "Where is Majestique Signature Towers located?",
+        "answer": "Majestique Signature Towers is located in Balewadi High Street, Balewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Signature Towers?",
+        "answer": "Majestique Signature Towers offers 2 BHK, 3 BHK residences starting from ₹1.05 Cr - ₹1.68 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Signature Towers?",
+        "answer": "The MahaRERA registration status for Majestique Signature Towers is P52100046445."
+      },
+      {
+        "question": "Who is the developer of Majestique Signature Towers?",
+        "answer": "Majestique Signature Towers is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "27-grand-residences-balewadi",
@@ -161234,7 +162870,25 @@ export const PROJECTS: Project[] = [
       "flats near Mula Riverfront",
       "buy directly from builder Balewadi"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in 27 Grand Residences by Majestique by Majestique Landmarks, Balewadi Pune. Starting ₹98 L - ₹1.58 Cr (Final All-Inclusive). 0% Brokerage. Ma"
+    "metaDescription": "Buy 2 BHK & 3 BHK in 27 Grand Residences by Majestique by Majestique Landmarks, Balewadi Pune. Starting ₹98 L - ₹1.58 Cr (Final All-Inclusive). 0% Brokerage. Ma",
+    "faqs": [
+      {
+        "question": "Where is 27 Grand Residences by Majestique located?",
+        "answer": "27 Grand Residences by Majestique is located in Balewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at 27 Grand Residences by Majestique?",
+        "answer": "27 Grand Residences by Majestique offers 2 BHK, 3 BHK residences starting from ₹98 L - ₹1.58 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of 27 Grand Residences by Majestique?",
+        "answer": "The MahaRERA registration status for 27 Grand Residences by Majestique is P52100047314."
+      },
+      {
+        "question": "Who is the developer of 27 Grand Residences by Majestique?",
+        "answer": "27 Grand Residences by Majestique is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-evolvus-central-kharadi",
@@ -161335,7 +162989,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Central Kharadi",
       "MahaRERA verified Central Kharadi Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Evolvus by Majestique Landmarks, Central Kharadi Pune. Starting ₹92 L - ₹2.10 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Evolvus by Majestique Landmarks, Central Kharadi Pune. Starting ₹92 L - ₹2.10 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA P",
+    "faqs": [
+      {
+        "question": "Where is Majestique Evolvus located?",
+        "answer": "Majestique Evolvus is located in Central Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Evolvus?",
+        "answer": "Majestique Evolvus offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹92 L - ₹2.10 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Evolvus?",
+        "answer": "The MahaRERA registration status for Majestique Evolvus is P52100054253."
+      },
+      {
+        "question": "Who is the developer of Majestique Evolvus?",
+        "answer": "Majestique Evolvus is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-towers-kharadi",
@@ -161428,7 +163100,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Near EON IT Park & WTC, Kharadi",
       "MahaRERA verified Near EON IT Park & WTC, Kharadi Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Towers 2.0 by Majestique Landmarks, Near EON IT Park & WTC, Kharadi Pune. Starting ₹86 L - ₹1.45 Cr (Final All-Inclusive). 0% Br"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Towers 2.0 by Majestique Landmarks, Near EON IT Park & WTC, Kharadi Pune. Starting ₹86 L - ₹1.45 Cr (Final All-Inclusive). 0% Br",
+    "faqs": [
+      {
+        "question": "Where is Majestique Towers 2.0 located?",
+        "answer": "Majestique Towers 2.0 is located in Near EON IT Park & WTC, Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Towers 2.0?",
+        "answer": "Majestique Towers 2.0 offers 2 BHK, 3 BHK residences starting from ₹86 L - ₹1.45 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Towers 2.0?",
+        "answer": "The MahaRERA registration status for Majestique Towers 2.0 is P52100053786."
+      },
+      {
+        "question": "Who is the developer of Majestique Towers 2.0?",
+        "answer": "Majestique Towers 2.0 is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-marbella-kharadi",
@@ -161519,7 +163209,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Central Kharadi",
       "MahaRERA verified Central Kharadi Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Marbella by Majestique Landmarks, Central Kharadi Pune. Starting ₹82 L - ₹1.35 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Marbella by Majestique Landmarks, Central Kharadi Pune. Starting ₹82 L - ₹1.35 Cr (Final All-Inclusive). 0% Brokerage. MahaRERA",
+    "faqs": [
+      {
+        "question": "Where is Majestique Marbella located?",
+        "answer": "Majestique Marbella is located in Central Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Marbella?",
+        "answer": "Majestique Marbella offers 2 BHK, 3 BHK residences starting from ₹82 L - ₹1.35 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Marbella?",
+        "answer": "The MahaRERA registration status for Majestique Marbella is P52100032450."
+      },
+      {
+        "question": "Who is the developer of Majestique Marbella?",
+        "answer": "Majestique Marbella is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-aravali-warje-kothrud-nxt",
@@ -161610,7 +163318,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Warje, Kothrud NXT",
       "MahaRERA verified Warje, Kothrud NXT Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Aravali by Majestique Landmarks, Warje, Kothrud NXT Pune. Starting ₹79 L - ₹1.28 Cr (Final All-Inclusive). 0% Brokerage. MahaRER"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Aravali by Majestique Landmarks, Warje, Kothrud NXT Pune. Starting ₹79 L - ₹1.28 Cr (Final All-Inclusive). 0% Brokerage. MahaRER",
+    "faqs": [
+      {
+        "question": "Where is Majestique Aravali located?",
+        "answer": "Majestique Aravali is located in Warje, Kothrud NXT, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Aravali?",
+        "answer": "Majestique Aravali offers 2 BHK, 3 BHK residences starting from ₹79 L - ₹1.28 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Aravali?",
+        "answer": "The MahaRERA registration status for Majestique Aravali is P52100055877."
+      },
+      {
+        "question": "Who is the developer of Majestique Aravali?",
+        "answer": "Majestique Aravali is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-rhythm-county-handewadi-hadapsar",
@@ -161701,7 +163427,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Hadapsar-Handewadi Road",
       "MahaRERA verified Hadapsar-Handewadi Road Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Rhythm County by Majestique Landmarks, Hadapsar-Handewadi Road Pune. Starting ₹58 L - ₹95 L (Final All-Inclusive). 0% Brokerage."
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Rhythm County by Majestique Landmarks, Hadapsar-Handewadi Road Pune. Starting ₹58 L - ₹95 L (Final All-Inclusive). 0% Brokerage.",
+    "faqs": [
+      {
+        "question": "Where is Majestique Rhythm County located?",
+        "answer": "Majestique Rhythm County is located in Hadapsar-Handewadi Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Rhythm County?",
+        "answer": "Majestique Rhythm County offers 2 BHK, 3 BHK residences starting from ₹58 L - ₹95 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Rhythm County?",
+        "answer": "The MahaRERA registration status for Majestique Rhythm County is P52100054338."
+      },
+      {
+        "question": "Who is the developer of Majestique Rhythm County?",
+        "answer": "Majestique Rhythm County is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-ephelia-nibm-annexe",
@@ -161799,7 +163543,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Central NIBM Annexe",
       "MahaRERA verified Central NIBM Annexe Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Ephelia by Majestique Landmarks, Central NIBM Annexe Pune. Starting ₹78 L - ₹1.65 Cr (Final All-Inclusive). 0% Brokerage. MahaRE"
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique Ephelia by Majestique Landmarks, Central NIBM Annexe Pune. Starting ₹78 L - ₹1.65 Cr (Final All-Inclusive). 0% Brokerage. MahaRE",
+    "faqs": [
+      {
+        "question": "Where is Majestique Ephelia located?",
+        "answer": "Majestique Ephelia is located in Central NIBM Annexe, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Ephelia?",
+        "answer": "Majestique Ephelia offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹78 L - ₹1.65 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Ephelia?",
+        "answer": "The MahaRERA registration status for Majestique Ephelia is P52100051801."
+      },
+      {
+        "question": "Who is the developer of Majestique Ephelia?",
+        "answer": "Majestique Ephelia is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-krutarth-bibwewadi",
@@ -161889,7 +163651,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Bibwewadi / Market Yard",
       "MahaRERA verified Bibwewadi / Market Yard Pune"
     ],
-    "metaDescription": "Buy 3 BHK & 4 BHK in Majestique Krutarth by Majestique Landmarks, Bibwewadi / Market Yard Pune. Starting ₹1.55 Cr - ₹2.65 Cr (Final All-Inclusive). 0% Brokerage"
+    "metaDescription": "Buy 3 BHK & 4 BHK in Majestique Krutarth by Majestique Landmarks, Bibwewadi / Market Yard Pune. Starting ₹1.55 Cr - ₹2.65 Cr (Final All-Inclusive). 0% Brokerage",
+    "faqs": [
+      {
+        "question": "Where is Majestique Krutarth located?",
+        "answer": "Majestique Krutarth is located in Bibwewadi / Market Yard, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Krutarth?",
+        "answer": "Majestique Krutarth offers 3 BHK, 4 BHK residences starting from ₹1.55 Cr - ₹2.65 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Krutarth?",
+        "answer": "The MahaRERA registration status for Majestique Krutarth is PR1260002500803."
+      },
+      {
+        "question": "Who is the developer of Majestique Krutarth?",
+        "answer": "Majestique Krutarth is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "38-park-majestique-undri",
@@ -161979,7 +163759,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Undri, South Pune",
       "MahaRERA verified Undri, South Pune Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in 38 Park Majestique by Majestique Landmarks, Undri, South Pune Pune. Starting ₹55 L - ₹92 L (Final All-Inclusive). 0% Brokerage. MahaRERA P5"
+    "metaDescription": "Buy 2 BHK & 3 BHK in 38 Park Majestique by Majestique Landmarks, Undri, South Pune Pune. Starting ₹55 L - ₹92 L (Final All-Inclusive). 0% Brokerage. MahaRERA P5",
+    "faqs": [
+      {
+        "question": "Where is 38 Park Majestique located?",
+        "answer": "38 Park Majestique is located in Undri, South Pune, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at 38 Park Majestique?",
+        "answer": "38 Park Majestique offers 2 BHK, 3 BHK residences starting from ₹55 L - ₹92 L (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of 38 Park Majestique?",
+        "answer": "The MahaRERA registration status for 38 Park Majestique is P52100046281."
+      },
+      {
+        "question": "Who is the developer of 38 Park Majestique?",
+        "answer": "38 Park Majestique is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-new-friends-kothrud",
@@ -162077,7 +163875,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Vanaz Corner, Paud Road, Kothrud",
       "MahaRERA verified Vanaz Corner, Paud Road, Kothrud Pune"
     ],
-    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique New Friends by Majestique Landmarks, Vanaz Corner, Paud Road, Kothrud Pune. Starting ₹1.35 Cr - ₹2.85 Cr (Final All-Inclusive)."
+    "metaDescription": "Buy 2 BHK & 3 BHK in Majestique New Friends by Majestique Landmarks, Vanaz Corner, Paud Road, Kothrud Pune. Starting ₹1.35 Cr - ₹2.85 Cr (Final All-Inclusive).",
+    "faqs": [
+      {
+        "question": "Where is Majestique New Friends located?",
+        "answer": "Majestique New Friends is located in Vanaz Corner, Paud Road, Kothrud, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique New Friends?",
+        "answer": "Majestique New Friends offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹1.35 Cr - ₹2.85 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique New Friends?",
+        "answer": "The MahaRERA registration status for Majestique New Friends is P52100055935."
+      },
+      {
+        "question": "Who is the developer of Majestique New Friends?",
+        "answer": "Majestique New Friends is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "kothrud-central-mall-paud-road",
@@ -162174,7 +163990,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Vanaz Metro Station, Paud Road, Kothrud",
       "MahaRERA verified Vanaz Metro Station, Paud Road, Kothrud Pune"
     ],
-    "metaDescription": "Buy Retail Showrooms & Anchor Stores in Kothrud Central Mall (KCM) by Majestique Landmarks, Vanaz Metro Station, Paud Road, Kothrud Pune. Starting ₹75 L - ₹6.50"
+    "metaDescription": "Buy Retail Showrooms & Anchor Stores in Kothrud Central Mall (KCM) by Majestique Landmarks, Vanaz Metro Station, Paud Road, Kothrud Pune. Starting ₹75 L - ₹6.50",
+    "faqs": [
+      {
+        "question": "Where is Kothrud Central Mall (KCM) located?",
+        "answer": "Kothrud Central Mall (KCM) is located in Vanaz Metro Station, Paud Road, Kothrud, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kothrud Central Mall (KCM)?",
+        "answer": "Kothrud Central Mall (KCM) offers Retail Showrooms, Anchor Stores, Multiplex & Food Courts residences starting from ₹75 L - ₹6.50 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kothrud Central Mall (KCM)?",
+        "answer": "The MahaRERA registration status for Kothrud Central Mall (KCM) is P52100055935."
+      },
+      {
+        "question": "Who is the developer of Kothrud Central Mall (KCM)?",
+        "answer": "Kothrud Central Mall (KCM) is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-evolvus-commercial-kharadi",
@@ -162269,7 +164103,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Central Kharadi IT Corridor",
       "MahaRERA verified Central Kharadi IT Corridor Pune"
     ],
-    "metaDescription": "Buy Boutique IT Offices & High-Street Retail Stores in Majestique Evolvus Business & Retail Plaza by Majestique Landmarks, Central Kharadi IT Corridor Pune. Sta"
+    "metaDescription": "Buy Boutique IT Offices & High-Street Retail Stores in Majestique Evolvus Business & Retail Plaza by Majestique Landmarks, Central Kharadi IT Corridor Pune. Sta",
+    "faqs": [
+      {
+        "question": "Where is Majestique Evolvus Business & Retail Plaza located?",
+        "answer": "Majestique Evolvus Business & Retail Plaza is located in Central Kharadi IT Corridor, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Evolvus Business & Retail Plaza?",
+        "answer": "Majestique Evolvus Business & Retail Plaza offers Boutique IT Offices, High-Street Retail Stores residences starting from ₹65 L - ₹3.80 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Evolvus Business & Retail Plaza?",
+        "answer": "The MahaRERA registration status for Majestique Evolvus Business & Retail Plaza is P52100054253."
+      },
+      {
+        "question": "Who is the developer of Majestique Evolvus Business & Retail Plaza?",
+        "answer": "Majestique Evolvus Business & Retail Plaza is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-towers-commercial-kharadi",
@@ -162364,7 +164216,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Near EON Free Zone, Kharadi",
       "MahaRERA verified Near EON Free Zone, Kharadi Pune"
     ],
-    "metaDescription": "Buy High-Street Retail & Executive Workspaces in Majestique Towers High-Street Commercial by Majestique Landmarks, Near EON Free Zone, Kharadi Pune. Starting ₹5"
+    "metaDescription": "Buy High-Street Retail & Executive Workspaces in Majestique Towers High-Street Commercial by Majestique Landmarks, Near EON Free Zone, Kharadi Pune. Starting ₹5",
+    "faqs": [
+      {
+        "question": "Where is Majestique Towers High-Street Commercial located?",
+        "answer": "Majestique Towers High-Street Commercial is located in Near EON Free Zone, Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Towers High-Street Commercial?",
+        "answer": "Majestique Towers High-Street Commercial offers High-Street Retail, Executive Workspaces residences starting from ₹58 L - ₹3.20 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Towers High-Street Commercial?",
+        "answer": "The MahaRERA registration status for Majestique Towers High-Street Commercial is P52100053786."
+      },
+      {
+        "question": "Who is the developer of Majestique Towers High-Street Commercial?",
+        "answer": "Majestique Towers High-Street Commercial is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "majestique-signature-commercial-balewadi",
@@ -162459,7 +164329,25 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Balewadi High Street, Balewadi",
       "MahaRERA verified Balewadi High Street, Balewadi Pune"
     ],
-    "metaDescription": "Buy Boutique Offices & Flagship Retail Stores in Majestique Signature Commercial Hub by Majestique Landmarks, Balewadi High Street, Balewadi Pune. Starting ₹72"
+    "metaDescription": "Buy Boutique Offices & Flagship Retail Stores in Majestique Signature Commercial Hub by Majestique Landmarks, Balewadi High Street, Balewadi Pune. Starting ₹72",
+    "faqs": [
+      {
+        "question": "Where is Majestique Signature Commercial Hub located?",
+        "answer": "Majestique Signature Commercial Hub is located in Balewadi High Street, Balewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Majestique Signature Commercial Hub?",
+        "answer": "Majestique Signature Commercial Hub offers Boutique Offices, Flagship Retail Stores residences starting from ₹72 L - ₹4.50 Cr (Final All-Inclusive) with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Majestique Signature Commercial Hub?",
+        "answer": "The MahaRERA registration status for Majestique Signature Commercial Hub is P52100046445."
+      },
+      {
+        "question": "Who is the developer of Majestique Signature Commercial Hub?",
+        "answer": "Majestique Signature Commercial Hub is developed by Majestique Landmarks."
+      }
+    ]
   },
   {
     "id": "p-palladio-presidential-towers-hadapsar",
@@ -162517,7 +164405,54 @@ export const PROJECTS: Project[] = [
       "Vilas Javdekar",
       "Hadapsar Central"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/QQmMk6MksfNeJOsNyWH7z6Sry9x5MXzEGBPiWPLv.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/QQmMk6MksfNeJOsNyWH7z6Sry9x5MXzEGBPiWPLv.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹1.45 Cr"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.45 Cr"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹1.45 Cr"
+      }
+    ],
+    "lat": 18.5137,
+    "lng": 73.9211,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Palladio Presidential Towers Hadapsar located?",
+        "answer": "Palladio Presidential Towers Hadapsar is located in Hadapsar, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Palladio Presidential Towers Hadapsar?",
+        "answer": "Palladio Presidential Towers Hadapsar offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹1.45 Cr with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Palladio Presidential Towers Hadapsar?",
+        "answer": "The MahaRERA registration status for Palladio Presidential Towers Hadapsar is PM1260002602526."
+      },
+      {
+        "question": "Who is the developer of Palladio Presidential Towers Hadapsar?",
+        "answer": "Palladio Presidential Towers Hadapsar is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-palladio-presidential-suites-balewadi",
@@ -162573,7 +164508,49 @@ export const PROJECTS: Project[] = [
       "Balewadi",
       "Vilas Javdekar"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
+    "configurationDetails": [
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.85 Cr"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹1.85 Cr"
+      }
+    ],
+    "lat": 18.5832,
+    "lng": 73.7655,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Palladio Presidential Suites Balewadi located?",
+        "answer": "Palladio Presidential Suites Balewadi is located in Balewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Palladio Presidential Suites Balewadi?",
+        "answer": "Palladio Presidential Suites Balewadi offers 3 BHK, 4 BHK residences starting from ₹1.85 Cr with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Palladio Presidential Suites Balewadi?",
+        "answer": "The MahaRERA registration status for Palladio Presidential Suites Balewadi is PR1260002502961."
+      },
+      {
+        "question": "Who is the developer of Palladio Presidential Suites Balewadi?",
+        "answer": "Palladio Presidential Suites Balewadi is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-palladio-kothrud-central",
@@ -162629,7 +164606,54 @@ export const PROJECTS: Project[] = [
       "Kothrud",
       "Vilas Javdekar"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹1.75 Cr"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.75 Cr"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹1.75 Cr"
+      }
+    ],
+    "lat": 18.5014,
+    "lng": 73.8137,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Palladio Kothrud Central located?",
+        "answer": "Palladio Kothrud Central is located in Kothrud, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Palladio Kothrud Central?",
+        "answer": "Palladio Kothrud Central offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹1.75 Cr with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Palladio Kothrud Central?",
+        "answer": "The MahaRERA registration status for Palladio Kothrud Central is PR1260002501660."
+      },
+      {
+        "question": "Who is the developer of Palladio Kothrud Central?",
+        "answer": "Palladio Kothrud Central is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-yashwin-urbo-centro-wakad",
@@ -162685,7 +164709,54 @@ export const PROJECTS: Project[] = [
       "Wakad",
       "Vilas Javdekar"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      }
+    ],
+    "lat": 18.5939,
+    "lng": 73.7732,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Yashwin Urbo Centro Wakad located?",
+        "answer": "Yashwin Urbo Centro Wakad is located in Wakad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Yashwin Urbo Centro Wakad?",
+        "answer": "Yashwin Urbo Centro Wakad offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹88 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Yashwin Urbo Centro Wakad?",
+        "answer": "The MahaRERA registration status for Yashwin Urbo Centro Wakad is P52100053194."
+      },
+      {
+        "question": "Who is the developer of Yashwin Urbo Centro Wakad?",
+        "answer": "Yashwin Urbo Centro Wakad is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-palladio-kharadi-central-2",
@@ -162740,7 +164811,49 @@ export const PROJECTS: Project[] = [
       "Kharadi",
       "Vilas Javdekar"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹1.20 Cr"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.20 Cr"
+      }
+    ],
+    "lat": 18.5478,
+    "lng": 73.9385,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Palladio Kharadi Central II located?",
+        "answer": "Palladio Kharadi Central II is located in Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Palladio Kharadi Central II?",
+        "answer": "Palladio Kharadi Central II offers 2 BHK, 3 BHK residences starting from ₹1.20 Cr with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Palladio Kharadi Central II?",
+        "answer": "The MahaRERA registration status for Palladio Kharadi Central II is P52100050357."
+      },
+      {
+        "question": "Who is the developer of Palladio Kharadi Central II?",
+        "answer": "Palladio Kharadi Central II is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-yashwin-2-0-sus",
@@ -162795,7 +164908,49 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.5566,
+    "lng": 73.7892,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Yashwin 2.0 Baner Sus located?",
+        "answer": "Yashwin 2.0 Baner Sus is located in Baner, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Yashwin 2.0 Baner Sus?",
+        "answer": "Yashwin 2.0 Baner Sus offers 2 BHK, 3 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Yashwin 2.0 Baner Sus?",
+        "answer": "The MahaRERA registration status for Yashwin 2.0 Baner Sus is P52100017306."
+      },
+      {
+        "question": "Who is the developer of Yashwin 2.0 Baner Sus?",
+        "answer": "Yashwin 2.0 Baner Sus is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-yashwin-1-0-sus",
@@ -162848,7 +165003,44 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.5578,
+    "lng": 73.788,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Yashwin 1.0 Baner Sus located?",
+        "answer": "Yashwin 1.0 Baner Sus is located in Baner, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Yashwin 1.0 Baner Sus?",
+        "answer": "Yashwin 1.0 Baner Sus offers 2 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Yashwin 1.0 Baner Sus?",
+        "answer": "The MahaRERA registration status for Yashwin 1.0 Baner Sus is P52100017306."
+      },
+      {
+        "question": "Who is the developer of Yashwin 1.0 Baner Sus?",
+        "answer": "Yashwin 1.0 Baner Sus is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-yashwin-royal-sinhagad",
@@ -162902,7 +165094,49 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.4682,
+    "lng": 73.7915,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Yashwin Royal Sinhagad Road located?",
+        "answer": "Yashwin Royal Sinhagad Road is located in Sinhagad Road, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Yashwin Royal Sinhagad Road?",
+        "answer": "Yashwin Royal Sinhagad Road offers 2 BHK, 3 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Yashwin Royal Sinhagad Road?",
+        "answer": "The MahaRERA registration status for Yashwin Royal Sinhagad Road is P52100000011."
+      },
+      {
+        "question": "Who is the developer of Yashwin Royal Sinhagad Road?",
+        "answer": "Yashwin Royal Sinhagad Road is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-yashwin-jeevan-sus",
@@ -162955,7 +165189,44 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.5602,
+    "lng": 73.7856,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Yashwin Jeevan Sus located?",
+        "answer": "Yashwin Jeevan Sus is located in Baner, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Yashwin Jeevan Sus?",
+        "answer": "Yashwin Jeevan Sus offers 2 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Yashwin Jeevan Sus?",
+        "answer": "The MahaRERA registration status for Yashwin Jeevan Sus is P52100000011."
+      },
+      {
+        "question": "Who is the developer of Yashwin Jeevan Sus?",
+        "answer": "Yashwin Jeevan Sus is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-prudentia-towers-wakad",
@@ -163009,7 +165280,49 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.6011,
+    "lng": 73.766,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Prudentia Towers Wakad located?",
+        "answer": "Prudentia Towers Wakad is located in Wakad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Prudentia Towers Wakad?",
+        "answer": "Prudentia Towers Wakad offers 2 BHK, 3 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Prudentia Towers Wakad?",
+        "answer": "The MahaRERA registration status for Prudentia Towers Wakad is P52100017756."
+      },
+      {
+        "question": "Who is the developer of Prudentia Towers Wakad?",
+        "answer": "Prudentia Towers Wakad is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-palash-boulevard-pirangut",
@@ -163061,7 +165374,49 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.524,
+    "lng": 73.8531,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Palash Boulevard Pirangut located?",
+        "answer": "Palash Boulevard Pirangut is located in Pirangut, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Palash Boulevard Pirangut?",
+        "answer": "Palash Boulevard Pirangut offers 1 BHK, 2 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Palash Boulevard Pirangut?",
+        "answer": "The MahaRERA registration status for Palash Boulevard Pirangut is P52100014585."
+      },
+      {
+        "question": "Who is the developer of Palash Boulevard Pirangut?",
+        "answer": "Palash Boulevard Pirangut is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-palash-centro-wakad",
@@ -163115,7 +165470,49 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.6035,
+    "lng": 73.7636,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Palash Centro Wakad located?",
+        "answer": "Palash Centro Wakad is located in Wakad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Palash Centro Wakad?",
+        "answer": "Palash Centro Wakad offers 2 BHK, 3 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Palash Centro Wakad?",
+        "answer": "The MahaRERA registration status for Palash Centro Wakad is P52100014585."
+      },
+      {
+        "question": "Who is the developer of Palash Centro Wakad?",
+        "answer": "Palash Centro Wakad is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-prime-panache-baner",
@@ -163168,7 +165565,49 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.565,
+    "lng": 73.7808,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Prime Panache Baner Road located?",
+        "answer": "Prime Panache Baner Road is located in Baner, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Prime Panache Baner Road?",
+        "answer": "Prime Panache Baner Road offers 2 BHK, 3 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Prime Panache Baner Road?",
+        "answer": "The MahaRERA registration status for Prime Panache Baner Road is P52100017306."
+      },
+      {
+        "question": "Who is the developer of Prime Panache Baner Road?",
+        "answer": "Prime Panache Baner Road is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-prime-heights-pashan",
@@ -163220,7 +165659,44 @@ export const PROJECTS: Project[] = [
       "Completed Landmark",
       "Vilas Javdekar Delivered"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
+    "lat": 18.5352,
+    "lng": 73.7985,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Prime Heights Pashan Sus located?",
+        "answer": "Prime Heights Pashan Sus is located in Pashan, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Prime Heights Pashan Sus?",
+        "answer": "Prime Heights Pashan Sus offers 2 BHK residences starting from Sold Out with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Prime Heights Pashan Sus?",
+        "answer": "The MahaRERA registration status for Prime Heights Pashan Sus is P52100017306."
+      },
+      {
+        "question": "Who is the developer of Prime Heights Pashan Sus?",
+        "answer": "Prime Heights Pashan Sus is developed by Vilas Javdekar Developers."
+      }
+    ]
   },
   {
     "id": "p-krisala-41-west-world",
@@ -163275,7 +165751,49 @@ export const PROJECTS: Project[] = [
       "Balewadi",
       "Krisala Developers"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹39 Lakhs"
+      },
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "₹39 Lakhs"
+      }
+    ],
+    "lat": 18.5724,
+    "lng": 73.7763,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Krisala 41 West World located?",
+        "answer": "Krisala 41 West World is located in Balewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Krisala 41 West World?",
+        "answer": "Krisala 41 West World offers Studio, 1 BHK residences starting from ₹39 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Krisala 41 West World?",
+        "answer": "The MahaRERA registration status for Krisala 41 West World is P52100032049."
+      },
+      {
+        "question": "Who is the developer of Krisala 41 West World?",
+        "answer": "Krisala 41 West World is developed by Krisala Developers."
+      }
+    ]
   },
   {
     "id": "p-krisala-41-shakai",
@@ -163329,7 +165847,44 @@ export const PROJECTS: Project[] = [
       "Tathawade",
       "Krisala Developers"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹32 Lakhs"
+      }
+    ],
+    "lat": 18.615,
+    "lng": 73.7569,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Krisala 41 Shakai located?",
+        "answer": "Krisala 41 Shakai is located in Tathawade, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Krisala 41 Shakai?",
+        "answer": "Krisala 41 Shakai offers Studio residences starting from ₹32 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Krisala 41 Shakai?",
+        "answer": "The MahaRERA registration status for Krisala 41 Shakai is P52100034604."
+      },
+      {
+        "question": "Who is the developer of Krisala 41 Shakai?",
+        "answer": "Krisala 41 Shakai is developed by Krisala Developers."
+      }
+    ]
   },
   {
     "id": "p-bramhacorp-smart-studios",
@@ -163383,7 +165938,44 @@ export const PROJECTS: Project[] = [
       "Kalyani Nagar",
       "BramhaCorp"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹36 Lakhs"
+      }
+    ],
+    "lat": 18.546,
+    "lng": 73.9049,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is BramhaCorp Smart Studios located?",
+        "answer": "BramhaCorp Smart Studios is located in Kalyani Nagar, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at BramhaCorp Smart Studios?",
+        "answer": "BramhaCorp Smart Studios offers Studio residences starting from ₹36 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of BramhaCorp Smart Studios?",
+        "answer": "The MahaRERA registration status for BramhaCorp Smart Studios is P52100021644."
+      },
+      {
+        "question": "Who is the developer of BramhaCorp Smart Studios?",
+        "answer": "BramhaCorp Smart Studios is developed by BramhaCorp."
+      }
+    ]
   },
   {
     "id": "p-bramhacorp-f-residences-studios",
@@ -163438,7 +166030,44 @@ export const PROJECTS: Project[] = [
       "Kalyani Nagar",
       "BramhaCorp"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹42 Lakhs"
+      }
+    ],
+    "lat": 18.5472,
+    "lng": 73.9037,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is BramhaCorp F-Residences Smart Studios located?",
+        "answer": "BramhaCorp F-Residences Smart Studios is located in Kalyani Nagar, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at BramhaCorp F-Residences Smart Studios?",
+        "answer": "BramhaCorp F-Residences Smart Studios offers Studio residences starting from ₹42 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of BramhaCorp F-Residences Smart Studios?",
+        "answer": "The MahaRERA registration status for BramhaCorp F-Residences Smart Studios is P52100001089."
+      },
+      {
+        "question": "Who is the developer of BramhaCorp F-Residences Smart Studios?",
+        "answer": "BramhaCorp F-Residences Smart Studios is developed by BramhaCorp."
+      }
+    ]
   },
   {
     "id": "p-ag-landmark-studios-wakad",
@@ -163493,7 +166122,44 @@ export const PROJECTS: Project[] = [
       "Budget Studio",
       "AG Landmarks"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹23 Lakhs"
+      }
+    ],
+    "lat": 18.5987,
+    "lng": 73.7684,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is AG Landmark Studios Wakad located?",
+        "answer": "AG Landmark Studios Wakad is located in Wakad, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at AG Landmark Studios Wakad?",
+        "answer": "AG Landmark Studios Wakad offers Studio residences starting from ₹23 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of AG Landmark Studios Wakad?",
+        "answer": "The MahaRERA registration status for AG Landmark Studios Wakad is P52100051063."
+      },
+      {
+        "question": "Who is the developer of AG Landmark Studios Wakad?",
+        "answer": "AG Landmark Studios Wakad is developed by AG Landmarks."
+      }
+    ]
   },
   {
     "id": "p-ag-highgrove-studios-punawale",
@@ -163546,7 +166212,44 @@ export const PROJECTS: Project[] = [
       "Punawale",
       "AG Landmarks"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹25 Lakhs"
+      }
+    ],
+    "lat": 18.625,
+    "lng": 73.7382,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is AG Highgrove Studios Punawale located?",
+        "answer": "AG Highgrove Studios Punawale is located in Punawale, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at AG Highgrove Studios Punawale?",
+        "answer": "AG Highgrove Studios Punawale offers Studio residences starting from ₹25 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of AG Highgrove Studios Punawale?",
+        "answer": "The MahaRERA registration status for AG Highgrove Studios Punawale is P52100052184."
+      },
+      {
+        "question": "Who is the developer of AG Highgrove Studios Punawale?",
+        "answer": "AG Highgrove Studios Punawale is developed by AG Landmarks."
+      }
+    ]
   },
   {
     "id": "p-trio-sync-codename-air",
@@ -163602,7 +166305,44 @@ export const PROJECTS: Project[] = [
       "Serviced Studios",
       "Trio Spaces"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/leqFS0kMhJDAQ6ZdwEOxnajHj4VcaKZHhxS1hVk1.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/leqFS0kMhJDAQ6ZdwEOxnajHj4VcaKZHhxS1hVk1.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹31 Lakhs"
+      }
+    ],
+    "lat": 18.621,
+    "lng": 73.7509,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Trio Sync / Codename AIR Tathawade located?",
+        "answer": "Trio Sync / Codename AIR Tathawade is located in Tathawade, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Trio Sync / Codename AIR Tathawade?",
+        "answer": "Trio Sync / Codename AIR Tathawade offers Studio residences starting from ₹31 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Trio Sync / Codename AIR Tathawade?",
+        "answer": "The MahaRERA registration status for Trio Sync / Codename AIR Tathawade is PM1260002502951."
+      },
+      {
+        "question": "Who is the developer of Trio Sync / Codename AIR Tathawade?",
+        "answer": "Trio Sync / Codename AIR Tathawade is developed by Trio Spaces."
+      }
+    ]
   },
   {
     "id": "p-trio-kaya-tathawade",
@@ -163656,7 +166396,44 @@ export const PROJECTS: Project[] = [
       "Tathawade",
       "Trio Spaces"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/leqFS0kMhJDAQ6ZdwEOxnajHj4VcaKZHhxS1hVk1.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/leqFS0kMhJDAQ6ZdwEOxnajHj4VcaKZHhxS1hVk1.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹28 Lakhs"
+      }
+    ],
+    "lat": 18.6222,
+    "lng": 73.7497,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Trio Kaya Tathawade located?",
+        "answer": "Trio Kaya Tathawade is located in Tathawade, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Trio Kaya Tathawade?",
+        "answer": "Trio Kaya Tathawade offers Studio residences starting from ₹28 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Trio Kaya Tathawade?",
+        "answer": "The MahaRERA registration status for Trio Kaya Tathawade is P52100049812."
+      },
+      {
+        "question": "Who is the developer of Trio Kaya Tathawade?",
+        "answer": "Trio Kaya Tathawade is developed by Trio Spaces."
+      }
+    ]
   },
   {
     "id": "p-menlo-nest-studio-hinjewadi",
@@ -163711,7 +166488,44 @@ export const PROJECTS: Project[] = [
       "Menlo Realty",
       "High Rental Yield"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹24.14 Lakhs"
+      }
+    ],
+    "lat": 18.5961,
+    "lng": 73.7341,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Nest Studio Hinjewadi located?",
+        "answer": "Menlo Nest Studio Hinjewadi is located in Hinjewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Nest Studio Hinjewadi?",
+        "answer": "Menlo Nest Studio Hinjewadi offers Studio residences starting from ₹24.14 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Nest Studio Hinjewadi?",
+        "answer": "The MahaRERA registration status for Menlo Nest Studio Hinjewadi is P52100077996."
+      },
+      {
+        "question": "Who is the developer of Menlo Nest Studio Hinjewadi?",
+        "answer": "Menlo Nest Studio Hinjewadi is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-menlo-sky-suites-ravet",
@@ -163765,7 +166579,44 @@ export const PROJECTS: Project[] = [
       "Ravet",
       "Menlo Realty"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹29.90 Lakhs"
+      }
+    ],
+    "lat": 18.6556,
+    "lng": 73.7381,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Sky Suites Ravet located?",
+        "answer": "Menlo Sky Suites Ravet is located in Ravet, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Sky Suites Ravet?",
+        "answer": "Menlo Sky Suites Ravet offers Studio residences starting from ₹29.90 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Sky Suites Ravet?",
+        "answer": "The MahaRERA registration status for Menlo Sky Suites Ravet is PR1260002602755."
+      },
+      {
+        "question": "Who is the developer of Menlo Sky Suites Ravet?",
+        "answer": "Menlo Sky Suites Ravet is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-one-suites-kharadi",
@@ -163819,7 +166670,44 @@ export const PROJECTS: Project[] = [
       "Kharadi",
       "High Rental Yield"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹45 Lakhs"
+      }
+    ],
+    "lat": 18.5454,
+    "lng": 73.9409,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is One Suites Kharadi located?",
+        "answer": "One Suites Kharadi is located in Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at One Suites Kharadi?",
+        "answer": "One Suites Kharadi offers Studio residences starting from ₹45 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of One Suites Kharadi?",
+        "answer": "The MahaRERA registration status for One Suites Kharadi is P52100031890."
+      },
+      {
+        "question": "Who is the developer of One Suites Kharadi?",
+        "answer": "One Suites Kharadi is developed by One Suites."
+      }
+    ]
   },
   {
     "id": "p-meridian-studios-hinjewadi",
@@ -163872,7 +166760,44 @@ export const PROJECTS: Project[] = [
       "Hinjewadi",
       "High Rental Yield"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹26 Lakhs"
+      }
+    ],
+    "lat": 18.5865,
+    "lng": 73.7437,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Meridian Studios Hinjewadi located?",
+        "answer": "Meridian Studios Hinjewadi is located in Hinjewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Meridian Studios Hinjewadi?",
+        "answer": "Meridian Studios Hinjewadi offers Studio residences starting from ₹26 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Meridian Studios Hinjewadi?",
+        "answer": "The MahaRERA registration status for Meridian Studios Hinjewadi is P52100030512."
+      },
+      {
+        "question": "Who is the developer of Meridian Studios Hinjewadi?",
+        "answer": "Meridian Studios Hinjewadi is developed by Amegh Realty."
+      }
+    ]
   },
   {
     "id": "p-unite-runal-studios-ravet",
@@ -163925,7 +166850,44 @@ export const PROJECTS: Project[] = [
       "Ravet",
       "Runal Developers"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/dVV2cx7KeQONobjzrxtwJm7Z6viFIsjkYb5lBMOc.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹28 Lakhs"
+      }
+    ],
+    "lat": 18.646,
+    "lng": 73.7477,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Unite Runal Studios Ravet located?",
+        "answer": "Unite Runal Studios Ravet is located in Ravet, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Unite Runal Studios Ravet?",
+        "answer": "Unite Runal Studios Ravet offers Studio residences starting from ₹28 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Unite Runal Studios Ravet?",
+        "answer": "The MahaRERA registration status for Unite Runal Studios Ravet is P52100029841."
+      },
+      {
+        "question": "Who is the developer of Unite Runal Studios Ravet?",
+        "answer": "Unite Runal Studios Ravet is developed by Runal Developers."
+      }
+    ]
   },
   {
     "id": "p-ambrosia-studios-bavdhan",
@@ -163978,7 +166940,44 @@ export const PROJECTS: Project[] = [
       "Bavdhan",
       "Nature Living"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹32 Lakhs"
+      }
+    ],
+    "lat": 18.5111,
+    "lng": 73.7723,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Ambrosia Studios Bavdhan located?",
+        "answer": "Ambrosia Studios Bavdhan is located in Bavdhan, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Ambrosia Studios Bavdhan?",
+        "answer": "Ambrosia Studios Bavdhan offers Studio residences starting from ₹32 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Ambrosia Studios Bavdhan?",
+        "answer": "The MahaRERA registration status for Ambrosia Studios Bavdhan is P52100025410."
+      },
+      {
+        "question": "Who is the developer of Ambrosia Studios Bavdhan?",
+        "answer": "Ambrosia Studios Bavdhan is developed by Ambrosia Group."
+      }
+    ]
   },
   {
     "id": "p-menlo-homes-hinjewadi",
@@ -164033,7 +167032,49 @@ export const PROJECTS: Project[] = [
       "Hinjewadi",
       "Menlo Realty"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "₹42 Lakhs"
+      },
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹42 Lakhs"
+      }
+    ],
+    "lat": 18.5901,
+    "lng": 73.7401,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Homes Hinjewadi located?",
+        "answer": "Menlo Homes Hinjewadi is located in Hinjewadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Homes Hinjewadi?",
+        "answer": "Menlo Homes Hinjewadi offers 1 BHK, 2 BHK residences starting from ₹42 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Homes Hinjewadi?",
+        "answer": "The MahaRERA registration status for Menlo Homes Hinjewadi is P52100026785."
+      },
+      {
+        "question": "Who is the developer of Menlo Homes Hinjewadi?",
+        "answer": "Menlo Homes Hinjewadi is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-menlo-joywood-bavdhan",
@@ -164088,7 +167129,49 @@ export const PROJECTS: Project[] = [
       "Bavdhan",
       "Menlo Realty"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹75 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹75 Lakhs"
+      }
+    ],
+    "lat": 18.5135,
+    "lng": 73.7699,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Joywood Bavdhan located?",
+        "answer": "Menlo Joywood Bavdhan is located in Bavdhan, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Joywood Bavdhan?",
+        "answer": "Menlo Joywood Bavdhan offers 2 BHK, 3 BHK residences starting from ₹75 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Joywood Bavdhan?",
+        "answer": "The MahaRERA registration status for Menlo Joywood Bavdhan is P52100048120."
+      },
+      {
+        "question": "Who is the developer of Menlo Joywood Bavdhan?",
+        "answer": "Menlo Joywood Bavdhan is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-menlo-skyora-bavdhan",
@@ -164143,7 +167226,49 @@ export const PROJECTS: Project[] = [
       "Bavdhan",
       "Menlo Realty"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹78 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹78 Lakhs"
+      }
+    ],
+    "lat": 18.5147,
+    "lng": 73.7687,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Skyora Bavdhan located?",
+        "answer": "Menlo Skyora Bavdhan is located in Bavdhan, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Skyora Bavdhan?",
+        "answer": "Menlo Skyora Bavdhan offers 2 BHK, 3 BHK residences starting from ₹78 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Skyora Bavdhan?",
+        "answer": "The MahaRERA registration status for Menlo Skyora Bavdhan is P52100049112."
+      },
+      {
+        "question": "Who is the developer of Menlo Skyora Bavdhan?",
+        "answer": "Menlo Skyora Bavdhan is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-menlo-tathastu-chakan",
@@ -164197,7 +167322,49 @@ export const PROJECTS: Project[] = [
       "Menlo Realty",
       "Affordable Housing"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "₹21 Lakhs"
+      },
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹21 Lakhs"
+      }
+    ],
+    "lat": 18.5228,
+    "lng": 73.8543,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Tathastu Chakan located?",
+        "answer": "Menlo Tathastu Chakan is located in Chakan, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Tathastu Chakan?",
+        "answer": "Menlo Tathastu Chakan offers 1 BHK, 2 BHK residences starting from ₹21 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Tathastu Chakan?",
+        "answer": "The MahaRERA registration status for Menlo Tathastu Chakan is P52100030219."
+      },
+      {
+        "question": "Who is the developer of Menlo Tathastu Chakan?",
+        "answer": "Menlo Tathastu Chakan is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-menlo-delicia-mundhwa",
@@ -164253,7 +167420,49 @@ export const PROJECTS: Project[] = [
       "Koregaon Park Annexe",
       "Menlo Realty"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      }
+    ],
+    "lat": 18.5399,
+    "lng": 73.918,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Delicia Mundhwa located?",
+        "answer": "Menlo Delicia Mundhwa is located in Mundhwa, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Delicia Mundhwa?",
+        "answer": "Menlo Delicia Mundhwa offers 2 BHK, 3 BHK residences starting from ₹88 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Delicia Mundhwa?",
+        "answer": "The MahaRERA registration status for Menlo Delicia Mundhwa is P52100045190."
+      },
+      {
+        "question": "Who is the developer of Menlo Delicia Mundhwa?",
+        "answer": "Menlo Delicia Mundhwa is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-menlo-homes-kharadi-next",
@@ -164307,7 +167516,49 @@ export const PROJECTS: Project[] = [
       "Kharadi",
       "Menlo Realty"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹68 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹68 Lakhs"
+      }
+    ],
+    "lat": 18.5562,
+    "lng": 73.9301,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Homes Kharadi Next located?",
+        "answer": "Menlo Homes Kharadi Next is located in Kharadi, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Homes Kharadi Next?",
+        "answer": "Menlo Homes Kharadi Next offers 2 BHK, 3 BHK residences starting from ₹68 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Homes Kharadi Next?",
+        "answer": "The MahaRERA registration status for Menlo Homes Kharadi Next is P52100031890."
+      },
+      {
+        "question": "Who is the developer of Menlo Homes Kharadi Next?",
+        "answer": "Menlo Homes Kharadi Next is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-menlo-zircon-lohegaon",
@@ -164363,7 +167614,49 @@ export const PROJECTS: Project[] = [
       "Viman Nagar",
       "Menlo Realty"
     ],
-    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp"
+    "heroImage": "https://keystoneliv.com/public/uploads/property/0Vsyqe88cPZjVUnBiv7Nt4UYX36M8iZOkg8saGJ7.webp",
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹58 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹58 Lakhs"
+      }
+    ],
+    "lat": 18.5264,
+    "lng": 73.8507,
+    "amenities": [
+      "Clubhouse",
+      "Gymnasium",
+      "Landscaped Gardens",
+      "Children's Play Area",
+      "24x7 CCTV Security",
+      "Power Backup",
+      "Covered Car Parking",
+      "Rainwater Harvesting"
+    ],
+    "faqs": [
+      {
+        "question": "Where is Menlo Zircon Lohegaon located?",
+        "answer": "Menlo Zircon Lohegaon is located in Lohegaon, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Menlo Zircon Lohegaon?",
+        "answer": "Menlo Zircon Lohegaon offers 2 BHK, 3 BHK residences starting from ₹58 Lakhs with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Menlo Zircon Lohegaon?",
+        "answer": "The MahaRERA registration status for Menlo Zircon Lohegaon is P52100022145."
+      },
+      {
+        "question": "Who is the developer of Menlo Zircon Lohegaon?",
+        "answer": "Menlo Zircon Lohegaon is developed by Menlo Realty."
+      }
+    ]
   },
   {
     "id": "p-kasturi-lords-estate",
@@ -164715,6 +168008,24 @@ export const PROJECTS: Project[] = [
       "buy directly from builder Dhanori",
       "MahaRERA verified Dhanori Pune"
     ],
-    "metaDescription": "Buy 2, 3 & 4 BHK in Kohinoor Viva Pixel Phase II, Dhanori Pune by Kohinoor Group. Starting ₹72.00 L. 0% Brokerage. MahaRERA P52100053030."
+    "metaDescription": "Buy 2, 3 & 4 BHK in Kohinoor Viva Pixel Phase II, Dhanori Pune by Kohinoor Group. Starting ₹72.00 L. 0% Brokerage. MahaRERA P52100053030.",
+    "faqs": [
+      {
+        "question": "Where is Kohinoor Viva Pixel Phase II located?",
+        "answer": "Kohinoor Viva Pixel Phase II is located in Dhanori, Pune, with direct connectivity to major employment hubs and social infrastructure."
+      },
+      {
+        "question": "What are the available configurations and prices at Kohinoor Viva Pixel Phase II?",
+        "answer": "Kohinoor Viva Pixel Phase II offers 2 BHK, 3 BHK, 4 BHK residences starting from ₹72.00 L with 0% brokerage via PROPSMART REALTY."
+      },
+      {
+        "question": "What is the MahaRERA registration number of Kohinoor Viva Pixel Phase II?",
+        "answer": "The MahaRERA registration status for Kohinoor Viva Pixel Phase II is P52100053030."
+      },
+      {
+        "question": "Who is the developer of Kohinoor Viva Pixel Phase II?",
+        "answer": "Kohinoor Viva Pixel Phase II is developed by Kohinoor Group."
+      }
+    ]
   }
 ];

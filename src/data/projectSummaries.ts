@@ -44002,7 +44002,23 @@ export const PROJECT_SUMMARIES: Project[] = [
       "3 BHK",
       "4 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹1.45 Cr"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.45 Cr"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹1.45 Cr"
+      }
+    ],
     "status": "New Launch",
     "type": "Residential",
     "possessionDate": "December 2028",
@@ -44019,8 +44035,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Clubhouse"
     ],
     "description": "Palladio Presidential Towers by Vilas Javdekar in Hadapsar Central features iconic 39-storey high-rise luxury towers with home automation, triple-height clubhouses, and direct connectivity to Magarpatta Cybercity, SP Infocity, and Amanora.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5137,
+    "lng": 73.9211
   },
   {
     "id": "p-palladio-presidential-suites-balewadi",
@@ -44036,7 +44052,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "3 BHK",
       "4 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.85 Cr"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹1.85 Cr"
+      }
+    ],
     "status": "New Launch",
     "type": "Residential",
     "possessionDate": "June 2028",
@@ -44053,8 +44080,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Covered Parking"
     ],
     "description": "Palladio Presidential Suites by Vilas Javdekar on Balewadi Riverfront offers ultra-luxury river-view 3 & 4 BHK residences with expansive deck balconies, world-class amenities, and immediate access to Balewadi High Street.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5832,
+    "lng": 73.7655
   },
   {
     "id": "p-palladio-kothrud-central",
@@ -44071,7 +44098,23 @@ export const PROJECT_SUMMARIES: Project[] = [
       "3 BHK",
       "4 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹1.75 Cr"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.75 Cr"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹1.75 Cr"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2027",
@@ -44088,8 +44131,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Banquet Hall"
     ],
     "description": "Palladio Kothrud Central by Vilas Javdekar is a prestigious residential tower situated in central Kothrud, offering direct connectivity to Pune Metro, Paud Road, and Karve Road with luxury amenities.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5014,
+    "lng": 73.8137
   },
   {
     "id": "p-yashwin-urbo-centro-wakad",
@@ -44106,7 +44149,23 @@ export const PROJECT_SUMMARIES: Project[] = [
       "3 BHK",
       "4 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      },
+      {
+        "type": "4 BHK",
+        "carpetArea": "1,650 - 2,250 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "June 2027",
@@ -44123,8 +44182,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Clubhouse"
     ],
     "description": "Yashwin Urbo Centro by Vilas Javdekar in Wakad brings urban terrace residences and 2, 3, 4 BHK homes right near Datta Mandir Road and Hinjewadi IT Park access.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5939,
+    "lng": 73.7732
   },
   {
     "id": "p-palladio-kharadi-central-2",
@@ -44140,7 +44199,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹1.20 Cr"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹1.20 Cr"
+      }
+    ],
     "status": "New Launch",
     "type": "Residential",
     "possessionDate": "December 2028",
@@ -44157,8 +44227,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "EV Charging"
     ],
     "description": "Palladio Kharadi Central Phase II by Vilas Javdekar brings expansive 2 & 3 BHK high-rise homes right in the heart of Kharadi near EON IT Park and World Trade Center.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5478,
+    "lng": 73.9385
   },
   {
     "id": "p-yashwin-2-0-sus",
@@ -44174,7 +44244,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44191,8 +44272,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "24x7 Security"
     ],
     "description": "Yashwin 2.0 at Baner-Sus by Vilas Javdekar is a benchmark delivered residential community. Fully handed over to happy homeowners and 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5566,
+    "lng": 73.7892
   },
   {
     "id": "p-yashwin-1-0-sus",
@@ -44207,7 +44288,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "2 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44223,8 +44310,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Security"
     ],
     "description": "Yashwin 1.0 at Baner-Sus by Vilas Javdekar is a pioneer community living development in West Pune, delivered ahead of schedule and 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5578,
+    "lng": 73.788
   },
   {
     "id": "p-yashwin-royal-sinhagad",
@@ -44240,7 +44327,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44256,8 +44354,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Security"
     ],
     "description": "Yashwin Royal on Sinhagad Road is an established delivered residential complex by Vilas Javdekar, offering serene river and hill views, 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.4682,
+    "lng": 73.7915
   },
   {
     "id": "p-yashwin-jeevan-sus",
@@ -44272,7 +44370,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "2 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44288,8 +44392,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Security"
     ],
     "description": "Yashwin Jeevan at Sus-Pashan Link Road by Vilas Javdekar is a completed, delivered community known for its high-grade construction, 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5602,
+    "lng": 73.7856
   },
   {
     "id": "p-prudentia-towers-wakad",
@@ -44305,7 +44409,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44321,8 +44436,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Clubhouse"
     ],
     "description": "Prudentia Towers by Vilas Javdekar in Wakad near Bhumkar Chowk is an iconic delivered landmark with twin high-rise towers, 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.6011,
+    "lng": 73.766
   },
   {
     "id": "p-palash-boulevard-pirangut",
@@ -44338,7 +44453,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "1 BHK",
       "2 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44354,8 +44480,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Community Hall"
     ],
     "description": "Palash Boulevard by Vilas Javdekar in Pirangut is an eco-centric residential township enclave, delivered and 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.524,
+    "lng": 73.8531
   },
   {
     "id": "p-palash-centro-wakad",
@@ -44371,7 +44497,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44387,8 +44524,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Parking"
     ],
     "description": "Palash Centro in Wakad by Vilas Javdekar offers delivered residential homes right off the Mumbai-Bangalore highway, 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.6035,
+    "lng": 73.7636
   },
   {
     "id": "p-prime-panache-baner",
@@ -44404,7 +44541,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44419,8 +44567,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Prime Location"
     ],
     "description": "Prime Panache on main Baner Road is a boutique delivered residence by Vilas Javdekar, fully occupied and 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.565,
+    "lng": 73.7808
   },
   {
     "id": "p-prime-heights-pashan",
@@ -44435,7 +44583,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "2 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "Sold Out"
+      }
+    ],
     "status": "Sold Out",
     "type": "Residential",
     "possessionDate": "Completed & Delivered",
@@ -44450,8 +44604,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Scenic Views"
     ],
     "description": "Prime Heights on Pashan-Sus Road is a peaceful delivered residential enclave by Vilas Javdekar, 100% Sold Out.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5352,
+    "lng": 73.7985
   },
   {
     "id": "p-krisala-41-west-world",
@@ -44467,7 +44621,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Studio",
       "1 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹39 Lakhs"
+      },
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "₹39 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "March 2027",
@@ -44484,8 +44649,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "24x7 Security"
     ],
     "description": "Krisala 41 West World at Balewadi offers smart studio suites and 1 BHK compact homes (217 - 391 sq.ft.) just 2 minutes from Balewadi High Street, ideal for working professionals and single millennial home seekers.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5724,
+    "lng": 73.7763
   },
   {
     "id": "p-krisala-41-shakai",
@@ -44500,7 +44665,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹32 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2027",
@@ -44517,8 +44688,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Gymnasium"
     ],
     "description": "Krisala 41 Shakai in Tathawade features Japanese-inspired zen studio apartments (210 - 320 sq.ft.) with minimalist design, smart space utilization, landscaped zen gardens, and swift connectivity to Hinjewadi Phase 1.",
-    "lat": null,
-    "lng": null
+    "lat": 18.615,
+    "lng": 73.7569
   },
   {
     "id": "p-bramhacorp-smart-studios",
@@ -44533,7 +44704,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹36 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -44550,8 +44727,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "High Rental Yield"
     ],
     "description": "BramhaCorp Smart Studios at New Kalyani Nagar / Wadgaon Sheri delivers tech-enabled automated studio suites (215 - 340 sq.ft.) minutes from Koregaon Park and Kharadi Cyber City.",
-    "lat": null,
-    "lng": null
+    "lat": 18.546,
+    "lng": 73.9049
   },
   {
     "id": "p-bramhacorp-f-residences-studios",
@@ -44566,7 +44743,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹42 Lakhs"
+      }
+    ],
     "status": "Ready to Move",
     "type": "Residential",
     "possessionDate": "Ready to Move",
@@ -44583,8 +44766,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Gymnasium"
     ],
     "description": "BramhaCorp F-Residences Smart Studios in Kalyani Nagar offers branded designer studio living (250 - 410 sq.ft.) curated for executives and investors seeking immediate rental income in East Pune.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5472,
+    "lng": 73.9037
   },
   {
     "id": "p-ag-landmark-studios-wakad",
@@ -44599,7 +44782,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹23 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -44616,8 +44805,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "24x7 Security"
     ],
     "description": "AG Landmark Studios at Bhujbal Chowk, Wakad is an 18-storey boutique high-rise dedicated to smart studio suites (141 - 189 sq.ft.) at an accessible budget starting just ₹23 Lakhs with verified high rental demand.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5987,
+    "lng": 73.7684
   },
   {
     "id": "p-ag-highgrove-studios-punawale",
@@ -44632,7 +44821,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹25 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "March 2027",
@@ -44648,8 +44843,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Security"
     ],
     "description": "AG Highgrove Studios in Punawale offers compact investment studios (165 - 220 sq.ft.) right on the expressway corridor, connecting quickly to Hinjewadi Phase 2 and Wakad.",
-    "lat": null,
-    "lng": null
+    "lat": 18.625,
+    "lng": 73.7382
   },
   {
     "id": "p-trio-sync-codename-air",
@@ -44664,7 +44859,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹31 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -44681,8 +44882,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Gaming Zone"
     ],
     "description": "Trio Sync (Codename AIR) in Tathawade offers fully serviced studio suites (167 - 219 sq.ft.) managed with Youthville student and tech co-living leases. Provides guaranteed pre-leased income with 0% vacancy worry.",
-    "lat": null,
-    "lng": null
+    "lat": 18.621,
+    "lng": 73.7509
   },
   {
     "id": "p-trio-kaya-tathawade",
@@ -44697,7 +44898,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹28 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "June 2027",
@@ -44714,8 +44921,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Security"
     ],
     "description": "Trio Kaya in Tathawade / Hinjewadi border is designed for young professionals seeking compact independent living (180 - 240 sq.ft.) with fitness, co-working, and fast transit connectivity.",
-    "lat": null,
-    "lng": null
+    "lat": 18.6222,
+    "lng": 73.7497
   },
   {
     "id": "p-menlo-nest-studio-hinjewadi",
@@ -44730,7 +44937,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹24.14 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -44747,8 +44960,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Automated Security"
     ],
     "description": "Menlo Nest Studio (Hashtag Studios) in Hinjewadi Phase 1 provides fully furnished, automated studio suites (179 - 195 sq.ft.) situated walking distance from major IT employers. High ROI of 6.5%-7.5% with managed leasing.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5961,
+    "lng": 73.7341
   },
   {
     "id": "p-menlo-sky-suites-ravet",
@@ -44763,7 +44976,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹29.90 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "June 2027",
@@ -44780,8 +44999,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "24x7 Security"
     ],
     "description": "Menlo Sky Suites in Ravet offers modern compact studios (195 - 224 sq.ft.) tailored for working professionals and students with panoramic skyline views and immediate highway access.",
-    "lat": null,
-    "lng": null
+    "lat": 18.6556,
+    "lng": 73.7381
   },
   {
     "id": "p-one-suites-kharadi",
@@ -44796,7 +45015,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹45 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "March 2027",
@@ -44813,8 +45038,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Gym"
     ],
     "description": "One Suites Kharadi is East Pune's premier managed luxury studio development (230 - 310 sq.ft.) located near EON Free Zone and World Trade Center with professional asset management and high corporate rental yield.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5454,
+    "lng": 73.9409
   },
   {
     "id": "p-meridian-studios-hinjewadi",
@@ -44829,7 +45054,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹26 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -44845,8 +45076,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Security"
     ],
     "description": "Meridian Studios in Hinjewadi Phase 2 is an investor-favorite compact residential project (190 - 240 sq.ft.) offering low acquisition cost, assured rental demand, and plug-and-play lifestyle.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5865,
+    "lng": 73.7437
   },
   {
     "id": "p-unite-runal-studios-ravet",
@@ -44861,7 +45092,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹28 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "June 2027",
@@ -44877,8 +45114,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Expressway Access"
     ],
     "description": "Unite Runal Studios in Ravet combines integrated co-working infrastructure with compact studio residences (210 - 290 sq.ft.) for freelancers, entrepreneurs, and IT professionals.",
-    "lat": null,
-    "lng": null
+    "lat": 18.646,
+    "lng": 73.7477
   },
   {
     "id": "p-ambrosia-studios-bavdhan",
@@ -44893,7 +45130,13 @@ export const PROJECT_SUMMARIES: Project[] = [
     "configurations": [
       "Studio"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "Studio",
+        "carpetArea": "350 - 450 sq.ft.",
+        "priceRange": "₹32 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -44909,8 +45152,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Gymnasium"
     ],
     "description": "Ambrosia Studios in Bavdhan offers tranquil nature hillside studio suites (240 - 340 sq.ft.) overlooking the NDA green reserve while staying minutes from Chandani Chowk and Kothrud.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5111,
+    "lng": 73.7723
   },
   {
     "id": "p-menlo-homes-hinjewadi",
@@ -44926,7 +45169,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "1 BHK",
       "2 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "₹42 Lakhs"
+      },
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹42 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -44943,8 +45197,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Landscaped Gardens"
     ],
     "description": "Menlo Homes at Maan, Hinjewadi Phase 1 features smartly designed 1 & 2 BHK residences (450 - 680 sq.ft.) offering effortless commute to top tech campuses and high lifestyle comfort.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5901,
+    "lng": 73.7401
   },
   {
     "id": "p-menlo-joywood-bavdhan",
@@ -44960,7 +45214,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹75 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹75 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "March 2027",
@@ -44977,8 +45242,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Yoga Lawn"
     ],
     "description": "Menlo Joywood in Bavdhan offers premium 2 & 3 BHK nature residences (720 - 1050 sq.ft.) nestled amidst scenic hills with seamless connectivity to Kothrud and Chandani Chowk.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5135,
+    "lng": 73.7699
   },
   {
     "id": "p-menlo-skyora-bavdhan",
@@ -44994,7 +45259,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹78 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹78 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "June 2027",
@@ -45011,8 +45287,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Banquet"
     ],
     "description": "Menlo Skyora in Bavdhan features high-rise 2 & 3 BHK panoramic view residences (750 - 1100 sq.ft.) offering sky lounge amenities, fitness center, and serene surroundings.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5147,
+    "lng": 73.7687
   },
   {
     "id": "p-menlo-tathastu-chakan",
@@ -45028,7 +45304,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "1 BHK",
       "2 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "1 BHK",
+        "carpetArea": "480 - 580 sq.ft.",
+        "priceRange": "₹21 Lakhs"
+      },
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹21 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -45045,8 +45332,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "24x7 Water"
     ],
     "description": "Menlo Tathastu in Chakan is a masterplanned community of 1 & 2 BHK value apartments (380 - 590 sq.ft.) serving the Chakan and Talegaon automobile and industrial corridors.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5228,
+    "lng": 73.8543
   },
   {
     "id": "p-menlo-delicia-mundhwa",
@@ -45062,7 +45349,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹88 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "March 2027",
@@ -45079,8 +45377,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Security"
     ],
     "description": "Menlo Delicia at Koregaon Park Annexe / Mundhwa features premium 2 & 3 BHK urban residences (780 - 1150 sq.ft.) located 5 minutes from Koregaon Park and Magarpatta City.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5399,
+    "lng": 73.918
   },
   {
     "id": "p-menlo-homes-kharadi-next",
@@ -45096,7 +45394,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹68 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹68 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "June 2027",
@@ -45112,8 +45421,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "EON IT Park Connectivity"
     ],
     "description": "Menlo Homes Kharadi Next brings contemporary 2 & 3 BHK apartments (690 - 1020 sq.ft.) with rapid connectivity to EON IT Park, WTC, and Pune Airport.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5562,
+    "lng": 73.9301
   },
   {
     "id": "p-menlo-zircon-lohegaon",
@@ -45129,7 +45438,18 @@ export const PROJECT_SUMMARIES: Project[] = [
       "2 BHK",
       "3 BHK"
     ],
-    "configurationDetails": [],
+    "configurationDetails": [
+      {
+        "type": "2 BHK",
+        "carpetArea": "720 - 860 sq.ft.",
+        "priceRange": "₹58 Lakhs"
+      },
+      {
+        "type": "3 BHK",
+        "carpetArea": "1,050 - 1,280 sq.ft.",
+        "priceRange": "₹58 Lakhs"
+      }
+    ],
     "status": "Under Construction",
     "type": "Residential",
     "possessionDate": "December 2026",
@@ -45146,8 +45466,8 @@ export const PROJECT_SUMMARIES: Project[] = [
       "Gym"
     ],
     "description": "Menlo Zircon in Lohegaon / Viman Nagar Extension offers well-ventilated 2 & 3 BHK family residences (650 - 980 sq.ft.) just 10 minutes from Pune Airport and Phoenix Marketcity.",
-    "lat": null,
-    "lng": null
+    "lat": 18.5264,
+    "lng": 73.8507
   },
   {
     "id": "p-kasturi-lords-estate",
