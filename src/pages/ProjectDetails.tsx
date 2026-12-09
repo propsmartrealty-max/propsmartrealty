@@ -555,8 +555,15 @@ const ProjectDetails = () => {
                 jsonLd={[
                     {
                         "@context": "https://schema.org",
-                        "@type": ["ApartmentComplex", "RealEstateListing"],
+                        "@type": ["ApartmentComplex", "RealEstateListing", "Product"],
                         "name": project.title,
+                        "sku": project.id,
+                        "mpn": project.reraId || project.id,
+                        "category": `Real Estate > ${project.type || 'Residential'} > ${project.city || 'Pune'} > ${project.location}`,
+                        "brand": {
+                            "@type": "Brand",
+                            "name": builder?.name || "PROPSMART REALTY"
+                        },
                         "alternateName": [
                             `${project.title} ${project.location}`,
                             `${project.title} ${cityName}`,
@@ -621,13 +628,13 @@ const ProjectDetails = () => {
                                 "@type": "ListItem",
                                 "position": 2,
                                 "name": project.city || "Pune",
-                                "item": "https://propsmart.co.in/" + encodeURIComponent((project.city || "pune").toLowerCase().trim())
+                                "item": "https://propsmart.co.in/" + encodeURIComponent((project.city || "pune").toLowerCase().trim().replace(/\s+/g, '-'))
                             },
                             {
                                 "@type": "ListItem",
                                 "position": 3,
                                 "name": project.location,
-                                "item": "https://propsmart.co.in/flats-in-" + encodeURIComponent(project.location.toLowerCase().trim().replace(/\s+/g, '-'))
+                                "item": "https://propsmart.co.in/flats-in-" + encodeURIComponent(project.location.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''))
                             },
                             {
                                 "@type": "ListItem",

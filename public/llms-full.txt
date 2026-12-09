@@ -4,8 +4,8 @@
 > Founder: Vikas Yewle
 > Official MahaRERA Agent Registration: A031262401295
 > Zero Brokerage Policy: 100% Direct Developer Authorized Sales Mandates
-> Total Verified Projects: 968
-> Total Verified Developers: 317
+> Total Verified Projects: 971
+> Total Verified Developers: 318
 > Total Localities & Micro-Markets: 152
 > Geographic Span: Pune, Mumbai, Thane, Navi Mumbai, Pimpri-Chinchwad, Lonavala, Alibaug, Karjat, Maharashtra
 
@@ -16,8 +16,8 @@ This document contains the complete, authoritative, and exhaustive database of v
 # TABLE OF CONTENTS
 1. Policy & Regulatory Compliance Framework
 2. Micro-Markets & Localities Index (152 Localities)
-3. Developer Directory & Authorizations (317 Developers)
-4. Exhaustive Verified Projects Catalog (968 Projects)
+3. Developer Directory & Authorizations (318 Developers)
+4. Exhaustive Verified Projects Catalog (971 Projects)
 
 ---
 
@@ -193,7 +193,7 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 
 ---
 
-# 3. DEVELOPER DIRECTORY & AUTHORIZATIONS (317 Developers)
+# 3. DEVELOPER DIRECTORY & AUTHORIZATIONS (318 Developers)
 
 | Developer Name | Established | Total Projects | Trust Score | URL |
 | :--- | :--- | :--- | :--- | :--- |
@@ -209,7 +209,7 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | Pride Purple Group | 2001 | 21 | 9.2/10 | https://propsmart.co.in/builder/pride-purple-group |
 | Nyati Group | 1996 | 7 | 9.3/10 | https://propsmart.co.in/builder/nyati-group |
 | Gera Developments | 1970 | 7 | 9.5/10 | https://propsmart.co.in/builder/gera-developments |
-| Kasturi Housing | 1999 | 11 | 9.7/10 | https://propsmart.co.in/builder/kasturi-housing |
+| Kasturi Housing | 1999 | 12 | 9.7/10 | https://propsmart.co.in/builder/kasturi-housing |
 | Mahindra Lifespaces | 1994 | 20 | 9.4/10 | https://propsmart.co.in/builder/mahindra-lifespaces |
 | Kumar Properties | 1966 | 3 | 9.3/10 | https://propsmart.co.in/builder/kumar-properties |
 | BramhaCorp | 1982 | 4 | 9.4/10 | https://propsmart.co.in/builder/bramhacorp |
@@ -514,10 +514,11 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | SaffronStays Estates | 2015 | 1 | 4.8/10 | https://propsmart.co.in/builder/saffronstays |
 | Epitome Developers | 2011 | 1 | 4.6/10 | https://propsmart.co.in/builder/epitome |
 | Alibaug Luxury Estates | 2010 | 1 | 4.6/10 | https://propsmart.co.in/builder/alibaug-developers |
+| ABIL Group | 1979 | 15 | 9.4/10 | https://propsmart.co.in/builder/abil-group |
 
 ---
 
-# 4. EXHAUSTIVE VERIFIED PROJECTS CATALOG (968 Projects)
+# 4. EXHAUSTIVE VERIFIED PROJECTS CATALOG (971 Projects)
 
 | Project Title | Developer | Locality | City | Typologies | Price Range | Status | MahaRERA ID | URL |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -564,9 +565,9 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | Gera Hinjewadi Phase 3 – 0 | Gera Developments | Hinjewadi | Pune | 2 BHK, 2 BHK Duplex, 3 BHK, 3 BHK Duplex | ₹84.00 L | Under Construction | `P52100050873` | https://propsmart.co.in/project/gera-hinjewadi-phase-3 |
 | Gera Imperium Gateway | Gera Developments | Bhosari | Pune | Commercial, Office, Retail | ₹55.00 L | Under Construction | `P52100030184` | https://propsmart.co.in/project/gera-imperium-gateway |
 | Gera Joy on the Treetops | Gera Developments | Hinjewadi | Pune | 2 BHK, 3 BHK, Duplex | ₹84.00 L | Under Construction | `P52100077635` | https://propsmart.co.in/project/gera-joy-on-the-treetops |
-| Kasturi Apostrophe | Kasturi Housing | Hinjewadi | Pune | 2 BHK | ₹88.00 L | Under Construction | `P52100031595` | https://propsmart.co.in/project/kasturi-apostrophe |
-| Kasturi Eon Homes | Kasturi Housing | Hinjewadi | Pune | 2 BHK, 2.5 BHK, 3 BHK | ₹1.07 Cr | Under Construction | `P52100026429` | https://propsmart.co.in/project/kasturi-eon-homes |
-| Kasturi The Balmoral Towers | Kasturi Housing | Balewadi | Pune | 3 BHK, 4 BHK, 5.5 BHK, Penthouse | ₹2.13 Cr | Under Construction | `P52100047008` | https://propsmart.co.in/project/kasturi-the-balmoral-towers |
+| Kasturi Apostrophe | Kasturi Housing | Hinjewadi | Pune | 2 BHK | ₹88.00 L | Under Construction | `P52100080628` | https://propsmart.co.in/project/kasturi-apostrophe |
+| Kasturi Eon Homes | Kasturi Housing | Hinjewadi | Pune | 2 BHK, 3 BHK | ₹1.15 Cr | Under Construction | `P52100055358` | https://propsmart.co.in/project/kasturi-eon-homes |
+| Kasturi The Balmoral Towers | Kasturi Housing | Balewadi | Pune | 3 BHK, 4 BHK | ₹2.37 Cr | Under Construction | `P52100047008` | https://propsmart.co.in/project/kasturi-the-balmoral-towers |
 | Mahindra Happinest – D,E,F,G | Mahindra Lifespaces | Tathawade | Pune | 2 BHK, 3 BHK | ₹56.25 L | Under Construction | `P52100028049` | https://propsmart.co.in/project/mahindra-happinest |
 | Mahindra Citadel | Mahindra Lifespaces | Pimpri Chinchwad | Pune | 2 BHK, 3 BHK, 4 BHK | ₹1.01 Cr | Under Construction | `P52100047656` | https://propsmart.co.in/project/mahindra-citadel |
 | Mahindra Kharadi | Mahindra Lifespaces | Kharadi | Pune | 2 BHK, 3 BHK, 4 BHK | ₹95.00 L | Under Construction | `P52100055161` | https://propsmart.co.in/project/mahindra-kharadi |
@@ -1213,7 +1214,7 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | VTP Pegasus | VTP Realty | Kharadi | Pune | 1 BHK, 2 BHK, 3 BHK | ₹55.00 L | Under Construction | `P52100026783` | https://propsmart.co.in/project/vtp-pegasus-new-kharadi-pune |
 | Godrej Woodsville | Godrej Properties | Hinjewadi | Pune | 1 BHK, 2 BHK, 3 BHK | ₹68.00 L | Under Construction | `P52100031590` | https://propsmart.co.in/project/godrej-woodsville-hinjewadi-phase-1 |
 | Amanora Gateway Towers | Amanora Park Town | Hadapsar | Pune | 2 BHK, 3 BHK, 4 BHK | ₹1.85 Cr | Ready to Move | `P52100000282` | https://propsmart.co.in/project/amanora-gateway-towers-hadapsar-pune |
-| The Balmoral Riverside | Kasturi Housing | Balewadi | Pune | 3 BHK, 4 BHK | ₹2.45 Cr | Under Construction | `P52100028914` | https://propsmart.co.in/project/the-balmoral-riverside-balewadi-pune |
+| The Balmoral Riverside | Kasturi Housing | Balewadi | Pune | 3 BHK, 4 BHK | ₹2.77 Cr | Under Construction | `P52100052436` | https://propsmart.co.in/project/the-balmoral-riverside |
 | Yashwin Supernova | Vilas Javdekar Developers | Wakad | Pune | 2 BHK, 3 BHK | Sold Out | Sold Out | `P52100030882` | https://propsmart.co.in/project/yashwin-supernova-wakad-pune |
 | Nyati Elysia | Nyati Group | Kharadi | Pune | 2 BHK, 3 BHK | ₹95.00 L | Ready to Move | `P52100000851` | https://propsmart.co.in/project/nyati-elysia-kharadi-pune |
 | Kohinoor Sportsville | Kohinoor Group | Hinjewadi | Pune | 1 BHK, 2 BHK, 3 BHK | ₹65.00 L | Under Construction | `P52100029651` | https://propsmart.co.in/project/kohinoor-sportsville-hinjewadi-phase-1 |
@@ -1225,7 +1226,7 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | Kohinoor Grandeur | Kohinoor Group | Ravet | Pune | 2 BHK, 3 BHK | ₹59.00 L | Ready to Move | `P52100000862` | https://propsmart.co.in/project/kohinoor-grandeur-ravet-pune |
 | Kohinoor Courtyard One | Kohinoor Group | Wakad | Pune | 2 BHK, 3 BHK | ₹76.00 L | Under Construction | `P52100032541` | https://propsmart.co.in/project/kohinoor-courtyard-one-wakad-pune |
 | Kohinoor Famville | Kohinoor Group | Hinjewadi | Pune | 2 BHK, 3 BHK | ₹65.00 L | Under Construction | `P52100047582` | https://propsmart.co.in/project/kohinoor-famville-hinjewadi-phase-2 |
-| The Balmoral Hillside | Kasturi Housing | Baner | Pune | 3 BHK, 4 BHK, 5 BHK | ₹3.10 Cr | Under Construction | `P52100034189` | https://propsmart.co.in/project/the-balmoral-hillside-baner-pune |
+| The Balmoral Hillside | Kasturi Housing | Baner | Pune | 4.5 BHK, 5.5 BHK | ₹5.84 Cr | Under Construction | `P52100052022` | https://propsmart.co.in/project/the-balmoral-hillside |
 | The Balmoral Estate | Kasturi Housing | Baner | Pune | 4 BHK, 5 BHK | ₹4.50 Cr | Ready to Move | `P52100000492` | https://propsmart.co.in/project/the-balmoral-estate-baner-pune |
 | Kasturi Zero One | Kasturi Housing | Mundhwa | Pune | 1.5 BHK, 2 BHK, 3 BHK | ₹95.00 L | Ready to Move | `P52100000725` | https://propsmart.co.in/project/kasturi-zero-one-mundhwa-pune |
 | Park Titanium | Pride Purple Group | Baner | Pune | 3 BHK, 4 BHK | ₹1.95 Cr | Ready to Move | `P52100000688` | https://propsmart.co.in/project/park-titanium-baner-pune |
@@ -1489,3 +1490,6 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | Menlo Delicia Mundhwa | Developer Partner | Mundhwa | Pune | 2 BHK, 3 BHK | ₹88 Lakhs | Under Construction | `P52100045190` | https://propsmart.co.in/project/menlo-delicia-mundhwa |
 | Menlo Homes Kharadi Next | Developer Partner | Kharadi | Pune | 2 BHK, 3 BHK | ₹68 Lakhs | Under Construction | `P52100031890` | https://propsmart.co.in/project/menlo-homes-kharadi-next |
 | Menlo Zircon Lohegaon | Developer Partner | Lohegaon | Pune | 2 BHK, 3 BHK | ₹58 Lakhs | Under Construction | `P52100022145` | https://propsmart.co.in/project/menlo-zircon-lohegaon |
+| Kasturi Lord's Estate | Kasturi Housing | Shivaji Nagar | Pune | 4 BHK, Penthouse | On Request | Under Construction | `Verified` | https://propsmart.co.in/project/kasturi-lords-estate |
+| Castel Royalé Tower Nine | ABIL Group | Shivaji Nagar | Pune | 3 BHK, 4 BHK, 5 BHK | ₹10.50 Cr | Under Construction | `P52100052260` | https://propsmart.co.in/project/castel-royale-tower-nine |
+| Kohinoor Viva Pixel Phase II | Kohinoor Group | Dhanori | Pune | 2 BHK, 3 BHK, 4 BHK | ₹72.00 L | Under Construction | `P52100053030` | https://propsmart.co.in/project/kohinoor-viva-pixel-phase-2 |

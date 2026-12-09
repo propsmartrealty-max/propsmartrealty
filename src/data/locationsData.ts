@@ -1,4 +1,4 @@
-import { Locality, Builder, Project } from '../types';
+import { Locality } from '../types';
 
 export const LOCATIONS: Locality[] = [
   {
@@ -15,7 +15,39 @@ export const LOCATIONS: Locality[] = [
     "count": 57,
     "image": "/images/localities/hinjewadi.svg",
     "price": "₹7.8k/sq.ft",
-    "description": "Prime Hinjewadi corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation."
+    "description": "Prime Hinjewadi corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation.",
+    "microMarkets": [
+      "Hinjewadi Phase 1",
+      "Hinjewadi Phase 2",
+      "Hinjewadi Phase 3",
+      "Rajiv Gandhi Infotech Park",
+      "Maan-Hinjewadi",
+      "Pune Metro Line 3"
+    ],
+    "seoKeywords": [
+      "flats in Hinjewadi",
+      "flats in Hinjewadi Pune",
+      "apartments in Hinjewadi Pune",
+      "properties in Hinjewadi Pune",
+      "new launch projects in Hinjewadi",
+      "ready to move flats in Hinjewadi",
+      "under construction projects in Hinjewadi",
+      "1 BHK flats in Hinjewadi",
+      "2 BHK flats in Hinjewadi Pune",
+      "3 BHK flats in Hinjewadi Pune",
+      "4 BHK luxury flats in Hinjewadi",
+      "Hinjewadi real estate price per sq ft",
+      "best residential projects in Hinjewadi",
+      "MahaRERA verified projects in Hinjewadi",
+      "buy directly from builder Hinjewadi",
+      "0% brokerage flats in Hinjewadi",
+      "West Pune real estate Hinjewadi",
+      "flats near Hinjewadi Phase 1",
+      "Hinjewadi Phase 1 Pune properties",
+      "flats near Hinjewadi Phase 2",
+      "Hinjewadi Phase 2 Pune properties",
+      "flats near Hinjewadi Phase 3"
+    ]
   },
   {
     "id": "baner",
@@ -31,7 +63,38 @@ export const LOCATIONS: Locality[] = [
     "count": 39,
     "image": "/images/localities/baner.svg",
     "price": "₹10.5k/sq.ft",
-    "description": "Prime Baner corridor in Pune featuring verified residential towers, high rental yields, and 9.2% annual capital appreciation."
+    "description": "Prime Baner corridor in Pune featuring verified residential towers, high rental yields, and 9.2% annual capital appreciation.",
+    "microMarkets": [
+      "Baner-Pashan Link Road",
+      "Pancard Club Road",
+      "Veerbhadra Nagar",
+      "Balewadi High Street",
+      "Mumbai-Bangalore Highway NH48"
+    ],
+    "seoKeywords": [
+      "flats in Baner",
+      "flats in Baner Pune",
+      "apartments in Baner Pune",
+      "properties in Baner Pune",
+      "new launch projects in Baner",
+      "ready to move flats in Baner",
+      "under construction projects in Baner",
+      "1 BHK flats in Baner",
+      "2 BHK flats in Baner Pune",
+      "3 BHK flats in Baner Pune",
+      "4 BHK luxury flats in Baner",
+      "Baner real estate price per sq ft",
+      "best residential projects in Baner",
+      "MahaRERA verified projects in Baner",
+      "buy directly from builder Baner",
+      "0% brokerage flats in Baner",
+      "West Pune real estate Baner",
+      "flats near Baner-Pashan Link Road",
+      "Baner-Pashan Link Road Pune properties",
+      "flats near Pancard Club Road",
+      "Pancard Club Road Pune properties",
+      "flats near Veerbhadra Nagar"
+    ]
   },
   {
     "id": "balewadi",
@@ -47,7 +110,37 @@ export const LOCATIONS: Locality[] = [
     "count": 31,
     "image": "/images/localities/balewadi.svg",
     "price": "₹9.8k/sq.ft",
-    "description": "Prime Balewadi corridor in Pune featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation."
+    "description": "Prime Balewadi corridor in Pune featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation.",
+    "microMarkets": [
+      "Balewadi High Street",
+      "Balewadi Stadium Road",
+      "Mula Riverfront",
+      "Baner-Balewadi Corridor"
+    ],
+    "seoKeywords": [
+      "flats in Balewadi",
+      "flats in Balewadi Pune",
+      "apartments in Balewadi Pune",
+      "properties in Balewadi Pune",
+      "new launch projects in Balewadi",
+      "ready to move flats in Balewadi",
+      "under construction projects in Balewadi",
+      "1 BHK flats in Balewadi",
+      "2 BHK flats in Balewadi Pune",
+      "3 BHK flats in Balewadi Pune",
+      "4 BHK luxury flats in Balewadi",
+      "Balewadi real estate price per sq ft",
+      "best residential projects in Balewadi",
+      "MahaRERA verified projects in Balewadi",
+      "buy directly from builder Balewadi",
+      "0% brokerage flats in Balewadi",
+      "West Pune real estate Balewadi",
+      "flats near Balewadi High Street",
+      "Balewadi High Street Pune properties",
+      "flats near Balewadi Stadium Road",
+      "Balewadi Stadium Road Pune properties",
+      "flats near Mula Riverfront"
+    ]
   },
   {
     "id": "wakad",
@@ -63,7 +156,38 @@ export const LOCATIONS: Locality[] = [
     "count": 64,
     "image": "/images/localities/wakad.svg",
     "price": "₹8.2k/sq.ft",
-    "description": "Prime Wakad corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation."
+    "description": "Prime Wakad corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation.",
+    "microMarkets": [
+      "Wakad-Hinjewadi Bridge",
+      "Bhumkar Chowk",
+      "Datta Mandir Road",
+      "Pink City Road",
+      "Mumbai-Pune Expressway"
+    ],
+    "seoKeywords": [
+      "flats in Wakad",
+      "flats in Wakad Pune",
+      "apartments in Wakad Pune",
+      "properties in Wakad Pune",
+      "new launch projects in Wakad",
+      "ready to move flats in Wakad",
+      "under construction projects in Wakad",
+      "1 BHK flats in Wakad",
+      "2 BHK flats in Wakad Pune",
+      "3 BHK flats in Wakad Pune",
+      "4 BHK luxury flats in Wakad",
+      "Wakad real estate price per sq ft",
+      "best residential projects in Wakad",
+      "MahaRERA verified projects in Wakad",
+      "buy directly from builder Wakad",
+      "0% brokerage flats in Wakad",
+      "West Pune real estate Wakad",
+      "flats near Wakad-Hinjewadi Bridge",
+      "Wakad-Hinjewadi Bridge Pune properties",
+      "flats near Bhumkar Chowk",
+      "Bhumkar Chowk Pune properties",
+      "flats near Datta Mandir Road"
+    ]
   },
   {
     "id": "punawale",
@@ -79,7 +203,37 @@ export const LOCATIONS: Locality[] = [
     "count": 43,
     "image": "/images/localities/punawale.svg",
     "price": "₹6.9k/sq.ft",
-    "description": "Prime Punawale corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation."
+    "description": "Prime Punawale corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation.",
+    "microMarkets": [
+      "Punawale Kate Wasti",
+      "Punawale-Tathawade",
+      "Mumbai-Pune Expressway Bypass",
+      "Near Hinjewadi IT Park"
+    ],
+    "seoKeywords": [
+      "flats in Punawale",
+      "flats in Punawale Pune",
+      "apartments in Punawale Pune",
+      "properties in Punawale Pune",
+      "new launch projects in Punawale",
+      "ready to move flats in Punawale",
+      "under construction projects in Punawale",
+      "1 BHK flats in Punawale",
+      "2 BHK flats in Punawale Pune",
+      "3 BHK flats in Punawale Pune",
+      "4 BHK luxury flats in Punawale",
+      "Punawale real estate price per sq ft",
+      "best residential projects in Punawale",
+      "MahaRERA verified projects in Punawale",
+      "buy directly from builder Punawale",
+      "0% brokerage flats in Punawale",
+      "West Pune real estate Punawale",
+      "flats near Punawale Kate Wasti",
+      "Punawale Kate Wasti Pune properties",
+      "flats near Punawale-Tathawade",
+      "Punawale-Tathawade Pune properties",
+      "flats near Mumbai-Pune Expressway Bypass"
+    ]
   },
   {
     "id": "tathawade",
@@ -95,7 +249,37 @@ export const LOCATIONS: Locality[] = [
     "count": 51,
     "image": "/images/localities/tathawade.svg",
     "price": "₹7.5k/sq.ft",
-    "description": "Prime Tathawade corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation."
+    "description": "Prime Tathawade corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation.",
+    "microMarkets": [
+      "Tathawade BRT Road",
+      "Aundh-Ravet BRTS",
+      "Dange Chowk",
+      "Near Indira College"
+    ],
+    "seoKeywords": [
+      "flats in Tathawade",
+      "flats in Tathawade Pune",
+      "apartments in Tathawade Pune",
+      "properties in Tathawade Pune",
+      "new launch projects in Tathawade",
+      "ready to move flats in Tathawade",
+      "under construction projects in Tathawade",
+      "1 BHK flats in Tathawade",
+      "2 BHK flats in Tathawade Pune",
+      "3 BHK flats in Tathawade Pune",
+      "4 BHK luxury flats in Tathawade",
+      "Tathawade real estate price per sq ft",
+      "best residential projects in Tathawade",
+      "MahaRERA verified projects in Tathawade",
+      "buy directly from builder Tathawade",
+      "0% brokerage flats in Tathawade",
+      "West Pune real estate Tathawade",
+      "flats near Tathawade BRT Road",
+      "Tathawade BRT Road Pune properties",
+      "flats near Aundh-Ravet BRTS",
+      "Aundh-Ravet BRTS Pune properties",
+      "flats near Dange Chowk"
+    ]
   },
   {
     "id": "aundh",
@@ -111,7 +295,37 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/aundh.svg",
     "price": "₹12.8k/sq.ft",
-    "description": "Prime Aundh corridor in Pune featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation."
+    "description": "Prime Aundh corridor in Pune featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation.",
+    "microMarkets": [
+      "ITI Road Aundh",
+      "Bremen Chowk",
+      "DP Road Aundh",
+      "Parihar Chowk"
+    ],
+    "seoKeywords": [
+      "flats in Aundh",
+      "flats in Aundh Pune",
+      "apartments in Aundh Pune",
+      "properties in Aundh Pune",
+      "new launch projects in Aundh",
+      "ready to move flats in Aundh",
+      "under construction projects in Aundh",
+      "1 BHK flats in Aundh",
+      "2 BHK flats in Aundh Pune",
+      "3 BHK flats in Aundh Pune",
+      "4 BHK luxury flats in Aundh",
+      "Aundh real estate price per sq ft",
+      "best residential projects in Aundh",
+      "MahaRERA verified projects in Aundh",
+      "buy directly from builder Aundh",
+      "0% brokerage flats in Aundh",
+      "West Pune real estate Aundh",
+      "flats near ITI Road Aundh",
+      "ITI Road Aundh Pune properties",
+      "flats near Bremen Chowk",
+      "Bremen Chowk Pune properties",
+      "flats near DP Road Aundh"
+    ]
   },
   {
     "id": "pashan",
@@ -127,7 +341,37 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/pashan.svg",
     "price": "₹9.4k/sq.ft",
-    "description": "Prime Pashan corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Pashan corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "microMarkets": [
+      "Pashan-Sus Road",
+      "Baner-Pashan Link Road",
+      "NCL Pashan",
+      "Pashan Lake"
+    ],
+    "seoKeywords": [
+      "flats in Pashan",
+      "flats in Pashan Pune",
+      "apartments in Pashan Pune",
+      "properties in Pashan Pune",
+      "new launch projects in Pashan",
+      "ready to move flats in Pashan",
+      "under construction projects in Pashan",
+      "1 BHK flats in Pashan",
+      "2 BHK flats in Pashan Pune",
+      "3 BHK flats in Pashan Pune",
+      "4 BHK luxury flats in Pashan",
+      "Pashan real estate price per sq ft",
+      "best residential projects in Pashan",
+      "MahaRERA verified projects in Pashan",
+      "buy directly from builder Pashan",
+      "0% brokerage flats in Pashan",
+      "West Pune real estate Pashan",
+      "flats near Pashan-Sus Road",
+      "Pashan-Sus Road Pune properties",
+      "flats near Baner-Pashan Link Road",
+      "Baner-Pashan Link Road Pune properties",
+      "flats near NCL Pashan"
+    ]
   },
   {
     "id": "bavdhan",
@@ -143,7 +387,37 @@ export const LOCATIONS: Locality[] = [
     "count": 26,
     "image": "/images/localities/bavdhan.svg",
     "price": "₹8.9k/sq.ft",
-    "description": "Prime Bavdhan corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Bavdhan corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "microMarkets": [
+      "Bavdhan Khurd",
+      "Chandni Chowk Pune",
+      "NDA Pashan Road",
+      "Paud Road Corridor"
+    ],
+    "seoKeywords": [
+      "flats in Bavdhan",
+      "flats in Bavdhan Pune",
+      "apartments in Bavdhan Pune",
+      "properties in Bavdhan Pune",
+      "new launch projects in Bavdhan",
+      "ready to move flats in Bavdhan",
+      "under construction projects in Bavdhan",
+      "1 BHK flats in Bavdhan",
+      "2 BHK flats in Bavdhan Pune",
+      "3 BHK flats in Bavdhan Pune",
+      "4 BHK luxury flats in Bavdhan",
+      "Bavdhan real estate price per sq ft",
+      "best residential projects in Bavdhan",
+      "MahaRERA verified projects in Bavdhan",
+      "buy directly from builder Bavdhan",
+      "0% brokerage flats in Bavdhan",
+      "West Pune real estate Bavdhan",
+      "flats near Bavdhan Khurd",
+      "Bavdhan Khurd Pune properties",
+      "flats near Chandni Chowk Pune",
+      "Chandni Chowk Pune Pune properties",
+      "flats near NDA Pashan Road"
+    ]
   },
   {
     "id": "mahalunge",
@@ -159,7 +433,37 @@ export const LOCATIONS: Locality[] = [
     "count": 15,
     "image": "/images/localities/mahalunge.svg",
     "price": "₹7.2k/sq.ft",
-    "description": "Prime Mahalunge corridor in Pune featuring verified residential towers, high rental yields, and 10.1% annual capital appreciation."
+    "description": "Prime Mahalunge corridor in Pune featuring verified residential towers, high rental yields, and 10.1% annual capital appreciation.",
+    "microMarkets": [
+      "Mahalunge-Baner",
+      "Nande-Mahalunge Road",
+      "PMRDA Mahalunge Hi-Tech City",
+      "Near Balewadi Stadium"
+    ],
+    "seoKeywords": [
+      "flats in Mahalunge",
+      "flats in Mahalunge Pune",
+      "apartments in Mahalunge Pune",
+      "properties in Mahalunge Pune",
+      "new launch projects in Mahalunge",
+      "ready to move flats in Mahalunge",
+      "under construction projects in Mahalunge",
+      "1 BHK flats in Mahalunge",
+      "2 BHK flats in Mahalunge Pune",
+      "3 BHK flats in Mahalunge Pune",
+      "4 BHK luxury flats in Mahalunge",
+      "Mahalunge real estate price per sq ft",
+      "best residential projects in Mahalunge",
+      "MahaRERA verified projects in Mahalunge",
+      "buy directly from builder Mahalunge",
+      "0% brokerage flats in Mahalunge",
+      "West Pune real estate Mahalunge",
+      "flats near Mahalunge-Baner",
+      "Mahalunge-Baner Pune properties",
+      "flats near Nande-Mahalunge Road",
+      "Nande-Mahalunge Road Pune properties",
+      "flats near PMRDA Mahalunge Hi-Tech City"
+    ]
   },
   {
     "id": "bhugaon",
@@ -175,7 +479,36 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/bhugaon.svg",
     "price": "₹7.6k/sq.ft",
-    "description": "Prime Bhugaon corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Bhugaon corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "microMarkets": [
+      "Paud Road Bhugaon",
+      "Bavdhan-Bhugaon Corridor",
+      "Chandni Chowk Junction"
+    ],
+    "seoKeywords": [
+      "flats in Bhugaon",
+      "flats in Bhugaon Pune",
+      "apartments in Bhugaon Pune",
+      "properties in Bhugaon Pune",
+      "new launch projects in Bhugaon",
+      "ready to move flats in Bhugaon",
+      "under construction projects in Bhugaon",
+      "1 BHK flats in Bhugaon",
+      "2 BHK flats in Bhugaon Pune",
+      "3 BHK flats in Bhugaon Pune",
+      "4 BHK luxury flats in Bhugaon",
+      "Bhugaon real estate price per sq ft",
+      "best residential projects in Bhugaon",
+      "MahaRERA verified projects in Bhugaon",
+      "buy directly from builder Bhugaon",
+      "0% brokerage flats in Bhugaon",
+      "West Pune real estate Bhugaon",
+      "flats near Paud Road Bhugaon",
+      "Paud Road Bhugaon Pune properties",
+      "flats near Bavdhan-Bhugaon Corridor",
+      "Bavdhan-Bhugaon Corridor Pune properties",
+      "flats near Chandni Chowk Junction"
+    ]
   },
   {
     "id": "ravet",
@@ -191,7 +524,37 @@ export const LOCATIONS: Locality[] = [
     "count": 48,
     "image": "/images/localities/ravet.svg",
     "price": "₹7.3k/sq.ft",
-    "description": "Prime Ravet corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Ravet corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "microMarkets": [
+      "Ravet BRTS",
+      "Mukhai Chowk",
+      "SB Patil School Road",
+      "Mumbai-Pune Expressway Entry"
+    ],
+    "seoKeywords": [
+      "flats in Ravet",
+      "flats in Ravet Pune",
+      "apartments in Ravet Pune",
+      "properties in Ravet Pune",
+      "new launch projects in Ravet",
+      "ready to move flats in Ravet",
+      "under construction projects in Ravet",
+      "1 BHK flats in Ravet",
+      "2 BHK flats in Ravet Pune",
+      "3 BHK flats in Ravet Pune",
+      "4 BHK luxury flats in Ravet",
+      "Ravet real estate price per sq ft",
+      "best residential projects in Ravet",
+      "MahaRERA verified projects in Ravet",
+      "buy directly from builder Ravet",
+      "0% brokerage flats in Ravet",
+      "West Pune real estate Ravet",
+      "flats near Ravet BRTS",
+      "Ravet BRTS Pune properties",
+      "flats near Mukhai Chowk",
+      "Mukhai Chowk Pune properties",
+      "flats near SB Patil School Road"
+    ]
   },
   {
     "id": "mamurdi",
@@ -207,7 +570,26 @@ export const LOCATIONS: Locality[] = [
     "count": 9,
     "image": "/images/localities/mamurdi.svg",
     "price": "₹6.8k/sq.ft",
-    "description": "Prime Mamurdi corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Mamurdi corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Mamurdi",
+      "flats in Mamurdi Pune",
+      "apartments in Mamurdi Pune",
+      "properties in Mamurdi Pune",
+      "new launch projects in Mamurdi",
+      "ready to move flats in Mamurdi",
+      "under construction projects in Mamurdi",
+      "1 BHK flats in Mamurdi",
+      "2 BHK flats in Mamurdi Pune",
+      "3 BHK flats in Mamurdi Pune",
+      "4 BHK luxury flats in Mamurdi",
+      "Mamurdi real estate price per sq ft",
+      "best residential projects in Mamurdi",
+      "MahaRERA verified projects in Mamurdi",
+      "buy directly from builder Mamurdi",
+      "0% brokerage flats in Mamurdi",
+      "West Pune real estate Mamurdi"
+    ]
   },
   {
     "id": "kiwale",
@@ -223,7 +605,37 @@ export const LOCATIONS: Locality[] = [
     "count": 27,
     "image": "/images/localities/kiwale.svg",
     "price": "₹6.5k/sq.ft",
-    "description": "Prime Kiwale corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation."
+    "description": "Prime Kiwale corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation.",
+    "microMarkets": [
+      "Kiwale-Ravet",
+      "Mumbai-Pune Expressway",
+      "MCA Stadium Gahunje",
+      "Adarsh Nagar Kiwale"
+    ],
+    "seoKeywords": [
+      "flats in Kiwale",
+      "flats in Kiwale Pune",
+      "apartments in Kiwale Pune",
+      "properties in Kiwale Pune",
+      "new launch projects in Kiwale",
+      "ready to move flats in Kiwale",
+      "under construction projects in Kiwale",
+      "1 BHK flats in Kiwale",
+      "2 BHK flats in Kiwale Pune",
+      "3 BHK flats in Kiwale Pune",
+      "4 BHK luxury flats in Kiwale",
+      "Kiwale real estate price per sq ft",
+      "best residential projects in Kiwale",
+      "MahaRERA verified projects in Kiwale",
+      "buy directly from builder Kiwale",
+      "0% brokerage flats in Kiwale",
+      "West Pune real estate Kiwale",
+      "flats near Kiwale-Ravet",
+      "Kiwale-Ravet Pune properties",
+      "flats near Mumbai-Pune Expressway",
+      "Mumbai-Pune Expressway Pune properties",
+      "flats near MCA Stadium Gahunje"
+    ]
   },
   {
     "id": "pimple-nilakh",
@@ -239,7 +651,37 @@ export const LOCATIONS: Locality[] = [
     "count": 9,
     "image": "/images/localities/pimple-nilakh.svg",
     "price": "₹9.2k/sq.ft",
-    "description": "Prime Pimple Nilakh corridor in Pune featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation."
+    "description": "Prime Pimple Nilakh corridor in Pune featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation.",
+    "microMarkets": [
+      "Vishal Nagar",
+      "Rakshak Chowk",
+      "New DP Road Pimple Nilakh",
+      "Near Aundh Military Camp"
+    ],
+    "seoKeywords": [
+      "flats in Pimple Nilakh",
+      "flats in Pimple Nilakh Pune",
+      "apartments in Pimple Nilakh Pune",
+      "properties in Pimple Nilakh Pune",
+      "new launch projects in Pimple Nilakh",
+      "ready to move flats in Pimple Nilakh",
+      "under construction projects in Pimple Nilakh",
+      "1 BHK flats in Pimple Nilakh",
+      "2 BHK flats in Pimple Nilakh Pune",
+      "3 BHK flats in Pimple Nilakh Pune",
+      "4 BHK luxury flats in Pimple Nilakh",
+      "Pimple Nilakh real estate price per sq ft",
+      "best residential projects in Pimple Nilakh",
+      "MahaRERA verified projects in Pimple Nilakh",
+      "buy directly from builder Pimple Nilakh",
+      "0% brokerage flats in Pimple Nilakh",
+      "West Pune real estate Pimple Nilakh",
+      "flats near Vishal Nagar",
+      "Vishal Nagar Pune properties",
+      "flats near Rakshak Chowk",
+      "Rakshak Chowk Pune properties",
+      "flats near New DP Road Pimple Nilakh"
+    ]
   },
   {
     "id": "pimple-saudagar",
@@ -255,7 +697,37 @@ export const LOCATIONS: Locality[] = [
     "count": 15,
     "image": "/images/localities/pimple-saudagar.svg",
     "price": "₹8.4k/sq.ft",
-    "description": "Prime Pimple Saudagar corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation."
+    "description": "Prime Pimple Saudagar corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation.",
+    "microMarkets": [
+      "Kunal Icon Road",
+      "Shivar Chowk",
+      "Nashik Phata-Wakad BRTS",
+      "Kokate Wasti"
+    ],
+    "seoKeywords": [
+      "flats in Pimple Saudagar",
+      "flats in Pimple Saudagar Pune",
+      "apartments in Pimple Saudagar Pune",
+      "properties in Pimple Saudagar Pune",
+      "new launch projects in Pimple Saudagar",
+      "ready to move flats in Pimple Saudagar",
+      "under construction projects in Pimple Saudagar",
+      "1 BHK flats in Pimple Saudagar",
+      "2 BHK flats in Pimple Saudagar Pune",
+      "3 BHK flats in Pimple Saudagar Pune",
+      "4 BHK luxury flats in Pimple Saudagar",
+      "Pimple Saudagar real estate price per sq ft",
+      "best residential projects in Pimple Saudagar",
+      "MahaRERA verified projects in Pimple Saudagar",
+      "buy directly from builder Pimple Saudagar",
+      "0% brokerage flats in Pimple Saudagar",
+      "West Pune real estate Pimple Saudagar",
+      "flats near Kunal Icon Road",
+      "Kunal Icon Road Pune properties",
+      "flats near Shivar Chowk",
+      "Shivar Chowk Pune properties",
+      "flats near Nashik Phata-Wakad BRTS"
+    ]
   },
   {
     "id": "sus",
@@ -271,7 +743,36 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/sus.svg",
     "price": "₹7.1k/sq.ft",
-    "description": "Prime Sus corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Sus corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "microMarkets": [
+      "Sus-Baner Road",
+      "Nande-Sus Corridor",
+      "Near Symbiosis & Balewadi"
+    ],
+    "seoKeywords": [
+      "flats in Sus",
+      "flats in Sus Pune",
+      "apartments in Sus Pune",
+      "properties in Sus Pune",
+      "new launch projects in Sus",
+      "ready to move flats in Sus",
+      "under construction projects in Sus",
+      "1 BHK flats in Sus",
+      "2 BHK flats in Sus Pune",
+      "3 BHK flats in Sus Pune",
+      "4 BHK luxury flats in Sus",
+      "Sus real estate price per sq ft",
+      "best residential projects in Sus",
+      "MahaRERA verified projects in Sus",
+      "buy directly from builder Sus",
+      "0% brokerage flats in Sus",
+      "West Pune real estate Sus",
+      "flats near Sus-Baner Road",
+      "Sus-Baner Road Pune properties",
+      "flats near Nande-Sus Corridor",
+      "Nande-Sus Corridor Pune properties",
+      "flats near Near Symbiosis & Balewadi"
+    ]
   },
   {
     "id": "pirangut",
@@ -287,7 +788,26 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/pirangut.svg",
     "price": "₹5.4k/sq.ft",
-    "description": "Prime Pirangut corridor in Pune featuring verified residential towers, high rental yields, and 7.2% annual capital appreciation."
+    "description": "Prime Pirangut corridor in Pune featuring verified residential towers, high rental yields, and 7.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Pirangut",
+      "flats in Pirangut Pune",
+      "apartments in Pirangut Pune",
+      "properties in Pirangut Pune",
+      "new launch projects in Pirangut",
+      "ready to move flats in Pirangut",
+      "under construction projects in Pirangut",
+      "1 BHK flats in Pirangut",
+      "2 BHK flats in Pirangut Pune",
+      "3 BHK flats in Pirangut Pune",
+      "4 BHK luxury flats in Pirangut",
+      "Pirangut real estate price per sq ft",
+      "best residential projects in Pirangut",
+      "MahaRERA verified projects in Pirangut",
+      "buy directly from builder Pirangut",
+      "0% brokerage flats in Pirangut",
+      "West Pune real estate Pirangut"
+    ]
   },
   {
     "id": "loc-lavale",
@@ -303,7 +823,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.8k/sq.ft",
-    "description": "Prime Lavale corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Lavale corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Lavale",
+      "flats in Lavale Pune",
+      "apartments in Lavale Pune",
+      "properties in Lavale Pune",
+      "new launch projects in Lavale",
+      "ready to move flats in Lavale",
+      "under construction projects in Lavale",
+      "1 BHK flats in Lavale",
+      "2 BHK flats in Lavale Pune",
+      "3 BHK flats in Lavale Pune",
+      "4 BHK luxury flats in Lavale",
+      "Lavale real estate price per sq ft",
+      "best residential projects in Lavale",
+      "MahaRERA verified projects in Lavale",
+      "buy directly from builder Lavale",
+      "0% brokerage flats in Lavale",
+      "West Pune real estate Lavale"
+    ]
   },
   {
     "id": "loc-nande",
@@ -319,7 +858,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.5k/sq.ft",
-    "description": "Prime Nande corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Nande corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Nande",
+      "flats in Nande Pune",
+      "apartments in Nande Pune",
+      "properties in Nande Pune",
+      "new launch projects in Nande",
+      "ready to move flats in Nande",
+      "under construction projects in Nande",
+      "1 BHK flats in Nande",
+      "2 BHK flats in Nande Pune",
+      "3 BHK flats in Nande Pune",
+      "4 BHK luxury flats in Nande",
+      "Nande real estate price per sq ft",
+      "best residential projects in Nande",
+      "MahaRERA verified projects in Nande",
+      "buy directly from builder Nande",
+      "0% brokerage flats in Nande",
+      "West Pune real estate Nande"
+    ]
   },
   {
     "id": "loc-maan",
@@ -335,7 +893,26 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.9k/sq.ft",
-    "description": "Prime Maan corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Maan corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Maan",
+      "flats in Maan Pune",
+      "apartments in Maan Pune",
+      "properties in Maan Pune",
+      "new launch projects in Maan",
+      "ready to move flats in Maan",
+      "under construction projects in Maan",
+      "1 BHK flats in Maan",
+      "2 BHK flats in Maan Pune",
+      "3 BHK flats in Maan Pune",
+      "4 BHK luxury flats in Maan",
+      "Maan real estate price per sq ft",
+      "best residential projects in Maan",
+      "MahaRERA verified projects in Maan",
+      "buy directly from builder Maan",
+      "0% brokerage flats in Maan",
+      "West Pune real estate Maan"
+    ]
   },
   {
     "id": "loc-jambe",
@@ -351,7 +928,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.4k/sq.ft",
-    "description": "Prime Jambe corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Jambe corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Jambe",
+      "flats in Jambe Pune",
+      "apartments in Jambe Pune",
+      "properties in Jambe Pune",
+      "new launch projects in Jambe",
+      "ready to move flats in Jambe",
+      "under construction projects in Jambe",
+      "1 BHK flats in Jambe",
+      "2 BHK flats in Jambe Pune",
+      "3 BHK flats in Jambe Pune",
+      "4 BHK luxury flats in Jambe",
+      "Jambe real estate price per sq ft",
+      "best residential projects in Jambe",
+      "MahaRERA verified projects in Jambe",
+      "buy directly from builder Jambe",
+      "0% brokerage flats in Jambe",
+      "West Pune real estate Jambe"
+    ]
   },
   {
     "id": "loc-sangavade",
@@ -367,7 +963,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.2k/sq.ft",
-    "description": "Prime Sangavade corridor in Pune featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation."
+    "description": "Prime Sangavade corridor in Pune featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Sangavade",
+      "flats in Sangavade Pune",
+      "apartments in Sangavade Pune",
+      "properties in Sangavade Pune",
+      "new launch projects in Sangavade",
+      "ready to move flats in Sangavade",
+      "under construction projects in Sangavade",
+      "1 BHK flats in Sangavade",
+      "2 BHK flats in Sangavade Pune",
+      "3 BHK flats in Sangavade Pune",
+      "4 BHK luxury flats in Sangavade",
+      "Sangavade real estate price per sq ft",
+      "best residential projects in Sangavade",
+      "MahaRERA verified projects in Sangavade",
+      "buy directly from builder Sangavade",
+      "0% brokerage flats in Sangavade",
+      "West Pune real estate Sangavade"
+    ]
   },
   {
     "id": "loc-somatane",
@@ -383,7 +998,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹5.9k/sq.ft",
-    "description": "Prime Somatane corridor in Pune featuring verified residential towers, high rental yields, and 7.3% annual capital appreciation."
+    "description": "Prime Somatane corridor in Pune featuring verified residential towers, high rental yields, and 7.3% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Somatane",
+      "flats in Somatane Pune",
+      "apartments in Somatane Pune",
+      "properties in Somatane Pune",
+      "new launch projects in Somatane",
+      "ready to move flats in Somatane",
+      "under construction projects in Somatane",
+      "1 BHK flats in Somatane",
+      "2 BHK flats in Somatane Pune",
+      "3 BHK flats in Somatane Pune",
+      "4 BHK luxury flats in Somatane",
+      "Somatane real estate price per sq ft",
+      "best residential projects in Somatane",
+      "MahaRERA verified projects in Somatane",
+      "buy directly from builder Somatane",
+      "0% brokerage flats in Somatane",
+      "West Pune real estate Somatane"
+    ]
   },
   {
     "id": "kharadi",
@@ -399,7 +1033,38 @@ export const LOCATIONS: Locality[] = [
     "count": 31,
     "image": "/images/localities/kharadi.svg",
     "price": "₹9.6k/sq.ft",
-    "description": "Prime Kharadi corridor in Pune featuring verified residential towers, high rental yields, and 9.5% annual capital appreciation."
+    "description": "Prime Kharadi corridor in Pune featuring verified residential towers, high rental yields, and 9.5% annual capital appreciation.",
+    "microMarkets": [
+      "EON IT Park",
+      "World Trade Center Pune",
+      "Gera Commerzone",
+      "Upper Kharadi",
+      "Kharadi-Wagholi Annex"
+    ],
+    "seoKeywords": [
+      "flats in Kharadi",
+      "flats in Kharadi Pune",
+      "apartments in Kharadi Pune",
+      "properties in Kharadi Pune",
+      "new launch projects in Kharadi",
+      "ready to move flats in Kharadi",
+      "under construction projects in Kharadi",
+      "1 BHK flats in Kharadi",
+      "2 BHK flats in Kharadi Pune",
+      "3 BHK flats in Kharadi Pune",
+      "4 BHK luxury flats in Kharadi",
+      "Kharadi real estate price per sq ft",
+      "best residential projects in Kharadi",
+      "MahaRERA verified projects in Kharadi",
+      "buy directly from builder Kharadi",
+      "0% brokerage flats in Kharadi",
+      "East Pune real estate Kharadi",
+      "flats near EON IT Park",
+      "EON IT Park Pune properties",
+      "flats near World Trade Center Pune",
+      "World Trade Center Pune Pune properties",
+      "flats near Gera Commerzone"
+    ]
   },
   {
     "id": "viman-nagar",
@@ -415,7 +1080,37 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/viman-nagar.svg",
     "price": "₹11.8k/sq.ft",
-    "description": "Prime Viman Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.7% annual capital appreciation."
+    "description": "Prime Viman Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.7% annual capital appreciation.",
+    "microMarkets": [
+      "Symbiosis Road",
+      "Phoenix Marketcity Pune",
+      "Pune International Airport",
+      "Datta Mandir Chowk"
+    ],
+    "seoKeywords": [
+      "flats in Viman Nagar",
+      "flats in Viman Nagar Pune",
+      "apartments in Viman Nagar Pune",
+      "properties in Viman Nagar Pune",
+      "new launch projects in Viman Nagar",
+      "ready to move flats in Viman Nagar",
+      "under construction projects in Viman Nagar",
+      "1 BHK flats in Viman Nagar",
+      "2 BHK flats in Viman Nagar Pune",
+      "3 BHK flats in Viman Nagar Pune",
+      "4 BHK luxury flats in Viman Nagar",
+      "Viman Nagar real estate price per sq ft",
+      "best residential projects in Viman Nagar",
+      "MahaRERA verified projects in Viman Nagar",
+      "buy directly from builder Viman Nagar",
+      "0% brokerage flats in Viman Nagar",
+      "East Pune real estate Viman Nagar",
+      "flats near Symbiosis Road",
+      "Symbiosis Road Pune properties",
+      "flats near Phoenix Marketcity Pune",
+      "Phoenix Marketcity Pune Pune properties",
+      "flats near Pune International Airport"
+    ]
   },
   {
     "id": "kalyani-nagar",
@@ -431,7 +1126,37 @@ export const LOCATIONS: Locality[] = [
     "count": 5,
     "image": "/images/localities/kalyani-nagar.svg",
     "price": "₹14.2k/sq.ft",
-    "description": "Prime Kalyani Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation."
+    "description": "Prime Kalyani Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation.",
+    "microMarkets": [
+      "Joggers Park Kalyani Nagar",
+      "Bishop School Road",
+      "Ramwadi Metro",
+      "Trump Towers Corridor"
+    ],
+    "seoKeywords": [
+      "flats in Kalyani Nagar",
+      "flats in Kalyani Nagar Pune",
+      "apartments in Kalyani Nagar Pune",
+      "properties in Kalyani Nagar Pune",
+      "new launch projects in Kalyani Nagar",
+      "ready to move flats in Kalyani Nagar",
+      "under construction projects in Kalyani Nagar",
+      "1 BHK flats in Kalyani Nagar",
+      "2 BHK flats in Kalyani Nagar Pune",
+      "3 BHK flats in Kalyani Nagar Pune",
+      "4 BHK luxury flats in Kalyani Nagar",
+      "Kalyani Nagar real estate price per sq ft",
+      "best residential projects in Kalyani Nagar",
+      "MahaRERA verified projects in Kalyani Nagar",
+      "buy directly from builder Kalyani Nagar",
+      "0% brokerage flats in Kalyani Nagar",
+      "East Pune real estate Kalyani Nagar",
+      "flats near Joggers Park Kalyani Nagar",
+      "Joggers Park Kalyani Nagar Pune properties",
+      "flats near Bishop School Road",
+      "Bishop School Road Pune properties",
+      "flats near Ramwadi Metro"
+    ]
   },
   {
     "id": "koregaon-park",
@@ -447,7 +1172,37 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/koregaon-park.svg",
     "price": "₹15.8k/sq.ft",
-    "description": "Prime Koregaon Park corridor in Pune featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation."
+    "description": "Prime Koregaon Park corridor in Pune featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation.",
+    "microMarkets": [
+      "North Main Road",
+      "South Main Road",
+      "Lane 1-7 Koregaon Park",
+      "Koregaon Park Annexe"
+    ],
+    "seoKeywords": [
+      "flats in Koregaon Park",
+      "flats in Koregaon Park Pune",
+      "apartments in Koregaon Park Pune",
+      "properties in Koregaon Park Pune",
+      "new launch projects in Koregaon Park",
+      "ready to move flats in Koregaon Park",
+      "under construction projects in Koregaon Park",
+      "1 BHK flats in Koregaon Park",
+      "2 BHK flats in Koregaon Park Pune",
+      "3 BHK flats in Koregaon Park Pune",
+      "4 BHK luxury flats in Koregaon Park",
+      "Koregaon Park real estate price per sq ft",
+      "best residential projects in Koregaon Park",
+      "MahaRERA verified projects in Koregaon Park",
+      "buy directly from builder Koregaon Park",
+      "0% brokerage flats in Koregaon Park",
+      "East Pune real estate Koregaon Park",
+      "flats near North Main Road",
+      "North Main Road Pune properties",
+      "flats near South Main Road",
+      "South Main Road Pune properties",
+      "flats near Lane 1-7 Koregaon Park"
+    ]
   },
   {
     "id": "magarpatta-city",
@@ -463,7 +1218,37 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/magarpatta-city.svg",
     "price": "₹9.4k/sq.ft",
-    "description": "Prime Magarpatta City corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Magarpatta City corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "microMarkets": [
+      "Magarpatta Cybercity",
+      "Seasons Mall",
+      "Amanora Park Town",
+      "Hadapsar IT Corridor"
+    ],
+    "seoKeywords": [
+      "flats in Magarpatta City",
+      "flats in Magarpatta City Pune",
+      "apartments in Magarpatta City Pune",
+      "properties in Magarpatta City Pune",
+      "new launch projects in Magarpatta City",
+      "ready to move flats in Magarpatta City",
+      "under construction projects in Magarpatta City",
+      "1 BHK flats in Magarpatta City",
+      "2 BHK flats in Magarpatta City Pune",
+      "3 BHK flats in Magarpatta City Pune",
+      "4 BHK luxury flats in Magarpatta City",
+      "Magarpatta City real estate price per sq ft",
+      "best residential projects in Magarpatta City",
+      "MahaRERA verified projects in Magarpatta City",
+      "buy directly from builder Magarpatta City",
+      "0% brokerage flats in Magarpatta City",
+      "East Pune real estate Magarpatta City",
+      "flats near Magarpatta Cybercity",
+      "Magarpatta Cybercity Pune properties",
+      "flats near Seasons Mall",
+      "Seasons Mall Pune properties",
+      "flats near Amanora Park Town"
+    ]
   },
   {
     "id": "hadapsar",
@@ -479,7 +1264,38 @@ export const LOCATIONS: Locality[] = [
     "count": 7,
     "image": "/images/localities/hadapsar.svg",
     "price": "₹8.4k/sq.ft",
-    "description": "Prime Hadapsar corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Hadapsar corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "microMarkets": [
+      "Magarpatta Road",
+      "Amanora",
+      "SP Infocity",
+      "Solapur Highway",
+      "Sasane Nagar"
+    ],
+    "seoKeywords": [
+      "flats in Hadapsar",
+      "flats in Hadapsar Pune",
+      "apartments in Hadapsar Pune",
+      "properties in Hadapsar Pune",
+      "new launch projects in Hadapsar",
+      "ready to move flats in Hadapsar",
+      "under construction projects in Hadapsar",
+      "1 BHK flats in Hadapsar",
+      "2 BHK flats in Hadapsar Pune",
+      "3 BHK flats in Hadapsar Pune",
+      "4 BHK luxury flats in Hadapsar",
+      "Hadapsar real estate price per sq ft",
+      "best residential projects in Hadapsar",
+      "MahaRERA verified projects in Hadapsar",
+      "buy directly from builder Hadapsar",
+      "0% brokerage flats in Hadapsar",
+      "East Pune real estate Hadapsar",
+      "flats near Magarpatta Road",
+      "Magarpatta Road Pune properties",
+      "flats near Amanora",
+      "Amanora Pune properties",
+      "flats near SP Infocity"
+    ]
   },
   {
     "id": "wagholi",
@@ -495,7 +1311,38 @@ export const LOCATIONS: Locality[] = [
     "count": 8,
     "image": "/images/localities/wagholi.svg",
     "price": "₹6.4k/sq.ft",
-    "description": "Prime Wagholi corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation."
+    "description": "Prime Wagholi corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation.",
+    "microMarkets": [
+      "Upper Kharadi-Wagholi",
+      "Nagar Road",
+      "Bakori Road",
+      "Kesnand Road",
+      "Ivy Estate"
+    ],
+    "seoKeywords": [
+      "flats in Wagholi",
+      "flats in Wagholi Pune",
+      "apartments in Wagholi Pune",
+      "properties in Wagholi Pune",
+      "new launch projects in Wagholi",
+      "ready to move flats in Wagholi",
+      "under construction projects in Wagholi",
+      "1 BHK flats in Wagholi",
+      "2 BHK flats in Wagholi Pune",
+      "3 BHK flats in Wagholi Pune",
+      "4 BHK luxury flats in Wagholi",
+      "Wagholi real estate price per sq ft",
+      "best residential projects in Wagholi",
+      "MahaRERA verified projects in Wagholi",
+      "buy directly from builder Wagholi",
+      "0% brokerage flats in Wagholi",
+      "East Pune real estate Wagholi",
+      "flats near Upper Kharadi-Wagholi",
+      "Upper Kharadi-Wagholi Pune properties",
+      "flats near Nagar Road",
+      "Nagar Road Pune properties",
+      "flats near Bakori Road"
+    ]
   },
   {
     "id": "keshavnagar",
@@ -511,7 +1358,37 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/keshavnagar.svg",
     "price": "₹7.9k/sq.ft",
-    "description": "Prime Keshav Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Keshav Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "microMarkets": [
+      "Keshav Nagar Mundhwa",
+      "Lonkar Nagar",
+      "Renuka Nagar",
+      "Near Magarpatta & Kharadi"
+    ],
+    "seoKeywords": [
+      "flats in Keshav Nagar",
+      "flats in Keshav Nagar Pune",
+      "apartments in Keshav Nagar Pune",
+      "properties in Keshav Nagar Pune",
+      "new launch projects in Keshav Nagar",
+      "ready to move flats in Keshav Nagar",
+      "under construction projects in Keshav Nagar",
+      "1 BHK flats in Keshav Nagar",
+      "2 BHK flats in Keshav Nagar Pune",
+      "3 BHK flats in Keshav Nagar Pune",
+      "4 BHK luxury flats in Keshav Nagar",
+      "Keshav Nagar real estate price per sq ft",
+      "best residential projects in Keshav Nagar",
+      "MahaRERA verified projects in Keshav Nagar",
+      "buy directly from builder Keshav Nagar",
+      "0% brokerage flats in Keshav Nagar",
+      "East Pune real estate Keshav Nagar",
+      "flats near Keshav Nagar Mundhwa",
+      "Keshav Nagar Mundhwa Pune properties",
+      "flats near Lonkar Nagar",
+      "Lonkar Nagar Pune properties",
+      "flats near Renuka Nagar"
+    ]
   },
   {
     "id": "mundhwa",
@@ -527,7 +1404,37 @@ export const LOCATIONS: Locality[] = [
     "count": 11,
     "image": "/images/localities/mundhwa.svg",
     "price": "₹9.1k/sq.ft",
-    "description": "Prime Mundhwa corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation."
+    "description": "Prime Mundhwa corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation.",
+    "microMarkets": [
+      "Koregaon Park Annexe",
+      "BT Kawade Road",
+      "Mundhwa-Kharadi Bridge",
+      "Passport Office Road"
+    ],
+    "seoKeywords": [
+      "flats in Mundhwa",
+      "flats in Mundhwa Pune",
+      "apartments in Mundhwa Pune",
+      "properties in Mundhwa Pune",
+      "new launch projects in Mundhwa",
+      "ready to move flats in Mundhwa",
+      "under construction projects in Mundhwa",
+      "1 BHK flats in Mundhwa",
+      "2 BHK flats in Mundhwa Pune",
+      "3 BHK flats in Mundhwa Pune",
+      "4 BHK luxury flats in Mundhwa",
+      "Mundhwa real estate price per sq ft",
+      "best residential projects in Mundhwa",
+      "MahaRERA verified projects in Mundhwa",
+      "buy directly from builder Mundhwa",
+      "0% brokerage flats in Mundhwa",
+      "East Pune real estate Mundhwa",
+      "flats near Koregaon Park Annexe",
+      "Koregaon Park Annexe Pune properties",
+      "flats near BT Kawade Road",
+      "BT Kawade Road Pune properties",
+      "flats near Mundhwa-Kharadi Bridge"
+    ]
   },
   {
     "id": "dhanori",
@@ -543,7 +1450,37 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/dhanori.svg",
     "price": "₹6.8k/sq.ft",
-    "description": "Prime Dhanori corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Dhanori corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "microMarkets": [
+      "Dhanori-Lohegaon Road",
+      "Porwal Road",
+      "Jakat Naka",
+      "Near Pune Airport & Viman Nagar"
+    ],
+    "seoKeywords": [
+      "flats in Dhanori",
+      "flats in Dhanori Pune",
+      "apartments in Dhanori Pune",
+      "properties in Dhanori Pune",
+      "new launch projects in Dhanori",
+      "ready to move flats in Dhanori",
+      "under construction projects in Dhanori",
+      "1 BHK flats in Dhanori",
+      "2 BHK flats in Dhanori Pune",
+      "3 BHK flats in Dhanori Pune",
+      "4 BHK luxury flats in Dhanori",
+      "Dhanori real estate price per sq ft",
+      "best residential projects in Dhanori",
+      "MahaRERA verified projects in Dhanori",
+      "buy directly from builder Dhanori",
+      "0% brokerage flats in Dhanori",
+      "East Pune real estate Dhanori",
+      "flats near Dhanori-Lohegaon Road",
+      "Dhanori-Lohegaon Road Pune properties",
+      "flats near Porwal Road",
+      "Porwal Road Pune properties",
+      "flats near Jakat Naka"
+    ]
   },
   {
     "id": "lohegaon",
@@ -559,7 +1496,37 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/lohegaon.svg",
     "price": "₹6.1k/sq.ft",
-    "description": "Prime Lohegaon corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Lohegaon corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "microMarkets": [
+      "New Airport Road",
+      "DY Patil Knowledge City",
+      "Porwal Road",
+      "Lohegaon-Wagholi"
+    ],
+    "seoKeywords": [
+      "flats in Lohegaon",
+      "flats in Lohegaon Pune",
+      "apartments in Lohegaon Pune",
+      "properties in Lohegaon Pune",
+      "new launch projects in Lohegaon",
+      "ready to move flats in Lohegaon",
+      "under construction projects in Lohegaon",
+      "1 BHK flats in Lohegaon",
+      "2 BHK flats in Lohegaon Pune",
+      "3 BHK flats in Lohegaon Pune",
+      "4 BHK luxury flats in Lohegaon",
+      "Lohegaon real estate price per sq ft",
+      "best residential projects in Lohegaon",
+      "MahaRERA verified projects in Lohegaon",
+      "buy directly from builder Lohegaon",
+      "0% brokerage flats in Lohegaon",
+      "East Pune real estate Lohegaon",
+      "flats near New Airport Road",
+      "New Airport Road Pune properties",
+      "flats near DY Patil Knowledge City",
+      "DY Patil Knowledge City Pune properties",
+      "flats near Porwal Road"
+    ]
   },
   {
     "id": "wadgaon-sheri",
@@ -575,7 +1542,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/wadgaon-sheri.svg",
     "price": "₹8.7k/sq.ft",
-    "description": "Prime Wadgaon Sheri corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Wadgaon Sheri corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Wadgaon Sheri",
+      "flats in Wadgaon Sheri Pune",
+      "apartments in Wadgaon Sheri Pune",
+      "properties in Wadgaon Sheri Pune",
+      "new launch projects in Wadgaon Sheri",
+      "ready to move flats in Wadgaon Sheri",
+      "under construction projects in Wadgaon Sheri",
+      "1 BHK flats in Wadgaon Sheri",
+      "2 BHK flats in Wadgaon Sheri Pune",
+      "3 BHK flats in Wadgaon Sheri Pune",
+      "4 BHK luxury flats in Wadgaon Sheri",
+      "Wadgaon Sheri real estate price per sq ft",
+      "best residential projects in Wadgaon Sheri",
+      "MahaRERA verified projects in Wadgaon Sheri",
+      "buy directly from builder Wadgaon Sheri",
+      "0% brokerage flats in Wadgaon Sheri",
+      "East Pune real estate Wadgaon Sheri"
+    ]
   },
   {
     "id": "shewalewadi",
@@ -591,7 +1577,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/shewalewadi.svg",
     "price": "₹6.7k/sq.ft",
-    "description": "Prime Shewalewadi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Shewalewadi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Shewalewadi",
+      "flats in Shewalewadi Pune",
+      "apartments in Shewalewadi Pune",
+      "properties in Shewalewadi Pune",
+      "new launch projects in Shewalewadi",
+      "ready to move flats in Shewalewadi",
+      "under construction projects in Shewalewadi",
+      "1 BHK flats in Shewalewadi",
+      "2 BHK flats in Shewalewadi Pune",
+      "3 BHK flats in Shewalewadi Pune",
+      "4 BHK luxury flats in Shewalewadi",
+      "Shewalewadi real estate price per sq ft",
+      "best residential projects in Shewalewadi",
+      "MahaRERA verified projects in Shewalewadi",
+      "buy directly from builder Shewalewadi",
+      "0% brokerage flats in Shewalewadi",
+      "East Pune real estate Shewalewadi"
+    ]
   },
   {
     "id": "manjri",
@@ -607,7 +1612,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/manjri.svg",
     "price": "₹6.3k/sq.ft",
-    "description": "Prime Manjri corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation."
+    "description": "Prime Manjri corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Manjri",
+      "flats in Manjri Pune",
+      "apartments in Manjri Pune",
+      "properties in Manjri Pune",
+      "new launch projects in Manjri",
+      "ready to move flats in Manjri",
+      "under construction projects in Manjri",
+      "1 BHK flats in Manjri",
+      "2 BHK flats in Manjri Pune",
+      "3 BHK flats in Manjri Pune",
+      "4 BHK luxury flats in Manjri",
+      "Manjri real estate price per sq ft",
+      "best residential projects in Manjri",
+      "MahaRERA verified projects in Manjri",
+      "buy directly from builder Manjri",
+      "0% brokerage flats in Manjri",
+      "East Pune real estate Manjri"
+    ]
   },
   {
     "id": "loc-manjari-khurd",
@@ -623,7 +1647,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.4k/sq.ft",
-    "description": "Prime Manjari Khurd corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Manjari Khurd corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Manjari Khurd",
+      "flats in Manjari Khurd Pune",
+      "apartments in Manjari Khurd Pune",
+      "properties in Manjari Khurd Pune",
+      "new launch projects in Manjari Khurd",
+      "ready to move flats in Manjari Khurd",
+      "under construction projects in Manjari Khurd",
+      "1 BHK flats in Manjari Khurd",
+      "2 BHK flats in Manjari Khurd Pune",
+      "3 BHK flats in Manjari Khurd Pune",
+      "4 BHK luxury flats in Manjari Khurd",
+      "Manjari Khurd real estate price per sq ft",
+      "best residential projects in Manjari Khurd",
+      "MahaRERA verified projects in Manjari Khurd",
+      "buy directly from builder Manjari Khurd",
+      "0% brokerage flats in Manjari Khurd",
+      "East Pune real estate Manjari Khurd"
+    ]
   },
   {
     "id": "yerwada",
@@ -639,7 +1682,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹10.2k/sq.ft",
-    "description": "Prime Yerwada corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Yerwada corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Yerwada",
+      "flats in Yerwada Pune",
+      "apartments in Yerwada Pune",
+      "properties in Yerwada Pune",
+      "new launch projects in Yerwada",
+      "ready to move flats in Yerwada",
+      "under construction projects in Yerwada",
+      "1 BHK flats in Yerwada",
+      "2 BHK flats in Yerwada Pune",
+      "3 BHK flats in Yerwada Pune",
+      "4 BHK luxury flats in Yerwada",
+      "Yerwada real estate price per sq ft",
+      "best residential projects in Yerwada",
+      "MahaRERA verified projects in Yerwada",
+      "buy directly from builder Yerwada",
+      "0% brokerage flats in Yerwada",
+      "East Pune real estate Yerwada"
+    ]
   },
   {
     "id": "ghorpadi",
@@ -655,7 +1717,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹9.8k/sq.ft",
-    "description": "Prime Ghorpadi corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation."
+    "description": "Prime Ghorpadi corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Ghorpadi",
+      "flats in Ghorpadi Pune",
+      "apartments in Ghorpadi Pune",
+      "properties in Ghorpadi Pune",
+      "new launch projects in Ghorpadi",
+      "ready to move flats in Ghorpadi",
+      "under construction projects in Ghorpadi",
+      "1 BHK flats in Ghorpadi",
+      "2 BHK flats in Ghorpadi Pune",
+      "3 BHK flats in Ghorpadi Pune",
+      "4 BHK luxury flats in Ghorpadi",
+      "Ghorpadi real estate price per sq ft",
+      "best residential projects in Ghorpadi",
+      "MahaRERA verified projects in Ghorpadi",
+      "buy directly from builder Ghorpadi",
+      "0% brokerage flats in Ghorpadi",
+      "East Pune real estate Ghorpadi"
+    ]
   },
   {
     "id": "phursungi",
@@ -671,7 +1752,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.2k/sq.ft",
-    "description": "Prime Phursungi corridor in Pune featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation."
+    "description": "Prime Phursungi corridor in Pune featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Phursungi",
+      "flats in Phursungi Pune",
+      "apartments in Phursungi Pune",
+      "properties in Phursungi Pune",
+      "new launch projects in Phursungi",
+      "ready to move flats in Phursungi",
+      "under construction projects in Phursungi",
+      "1 BHK flats in Phursungi",
+      "2 BHK flats in Phursungi Pune",
+      "3 BHK flats in Phursungi Pune",
+      "4 BHK luxury flats in Phursungi",
+      "Phursungi real estate price per sq ft",
+      "best residential projects in Phursungi",
+      "MahaRERA verified projects in Phursungi",
+      "buy directly from builder Phursungi",
+      "0% brokerage flats in Phursungi",
+      "East Pune real estate Phursungi"
+    ]
   },
   {
     "id": "kothrud",
@@ -687,7 +1787,38 @@ export const LOCATIONS: Locality[] = [
     "count": 7,
     "image": "/images/localities/kothrud.svg",
     "price": "₹12.8k/sq.ft",
-    "description": "Prime Kothrud corridor in Pune featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation."
+    "description": "Prime Kothrud corridor in Pune featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation.",
+    "microMarkets": [
+      "Paud Road",
+      "Karve Road",
+      "DP Road Kothrud",
+      "Vanaz Metro Station",
+      "Ideal Colony"
+    ],
+    "seoKeywords": [
+      "flats in Kothrud",
+      "flats in Kothrud Pune",
+      "apartments in Kothrud Pune",
+      "properties in Kothrud Pune",
+      "new launch projects in Kothrud",
+      "ready to move flats in Kothrud",
+      "under construction projects in Kothrud",
+      "1 BHK flats in Kothrud",
+      "2 BHK flats in Kothrud Pune",
+      "3 BHK flats in Kothrud Pune",
+      "4 BHK luxury flats in Kothrud",
+      "Kothrud real estate price per sq ft",
+      "best residential projects in Kothrud",
+      "MahaRERA verified projects in Kothrud",
+      "buy directly from builder Kothrud",
+      "0% brokerage flats in Kothrud",
+      "South & Central real estate Kothrud",
+      "flats near Paud Road",
+      "Paud Road Pune properties",
+      "flats near Karve Road",
+      "Karve Road Pune properties",
+      "flats near DP Road Kothrud"
+    ]
   },
   {
     "id": "senapati-bapat-road",
@@ -703,7 +1834,26 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/senapati-bapat-road.svg",
     "price": "₹16.5k/sq.ft",
-    "description": "Prime Senapati Bapat Road corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation."
+    "description": "Prime Senapati Bapat Road corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Senapati Bapat Road",
+      "flats in Senapati Bapat Road Pune",
+      "apartments in Senapati Bapat Road Pune",
+      "properties in Senapati Bapat Road Pune",
+      "new launch projects in Senapati Bapat Road",
+      "ready to move flats in Senapati Bapat Road",
+      "under construction projects in Senapati Bapat Road",
+      "1 BHK flats in Senapati Bapat Road",
+      "2 BHK flats in Senapati Bapat Road Pune",
+      "3 BHK flats in Senapati Bapat Road Pune",
+      "4 BHK luxury flats in Senapati Bapat Road",
+      "Senapati Bapat Road real estate price per sq ft",
+      "best residential projects in Senapati Bapat Road",
+      "MahaRERA verified projects in Senapati Bapat Road",
+      "buy directly from builder Senapati Bapat Road",
+      "0% brokerage flats in Senapati Bapat Road",
+      "South & Central real estate Senapati Bapat Road"
+    ]
   },
   {
     "id": "loc-deccan-gymkhana",
@@ -719,7 +1869,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹17.5k/sq.ft",
-    "description": "Prime Deccan Gymkhana corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation."
+    "description": "Prime Deccan Gymkhana corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Deccan Gymkhana",
+      "flats in Deccan Gymkhana Pune",
+      "apartments in Deccan Gymkhana Pune",
+      "properties in Deccan Gymkhana Pune",
+      "new launch projects in Deccan Gymkhana",
+      "ready to move flats in Deccan Gymkhana",
+      "under construction projects in Deccan Gymkhana",
+      "1 BHK flats in Deccan Gymkhana",
+      "2 BHK flats in Deccan Gymkhana Pune",
+      "3 BHK flats in Deccan Gymkhana Pune",
+      "4 BHK luxury flats in Deccan Gymkhana",
+      "Deccan Gymkhana real estate price per sq ft",
+      "best residential projects in Deccan Gymkhana",
+      "MahaRERA verified projects in Deccan Gymkhana",
+      "buy directly from builder Deccan Gymkhana",
+      "0% brokerage flats in Deccan Gymkhana",
+      "South & Central real estate Deccan Gymkhana"
+    ]
   },
   {
     "id": "shivaji-nagar",
@@ -735,7 +1904,40 @@ export const LOCATIONS: Locality[] = [
     "count": 5,
     "image": "/images/localities/shivaji-nagar.svg",
     "price": "₹16.5k/sq.ft",
-    "description": "Prime Shivaji Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.7% annual capital appreciation."
+    "description": "Prime Shivaji Nagar corridor in Pune featuring verified residential towers, high rental yields, and 8.7% annual capital appreciation.",
+    "microMarkets": [
+      "Model Colony",
+      "Modibaug",
+      "Range Hills",
+      "Bhosale Nagar",
+      "FC Road",
+      "JM Road",
+      "Ganeshkhind Road"
+    ],
+    "seoKeywords": [
+      "flats in Shivaji Nagar",
+      "flats in Shivaji Nagar Pune",
+      "apartments in Shivaji Nagar Pune",
+      "properties in Shivaji Nagar Pune",
+      "new launch projects in Shivaji Nagar",
+      "ready to move flats in Shivaji Nagar",
+      "under construction projects in Shivaji Nagar",
+      "1 BHK flats in Shivaji Nagar",
+      "2 BHK flats in Shivaji Nagar Pune",
+      "3 BHK flats in Shivaji Nagar Pune",
+      "4 BHK luxury flats in Shivaji Nagar",
+      "Shivaji Nagar real estate price per sq ft",
+      "best residential projects in Shivaji Nagar",
+      "MahaRERA verified projects in Shivaji Nagar",
+      "buy directly from builder Shivaji Nagar",
+      "0% brokerage flats in Shivaji Nagar",
+      "South & Central real estate Shivaji Nagar",
+      "flats near Model Colony",
+      "Model Colony Pune properties",
+      "flats near Modibaug",
+      "Modibaug Pune properties",
+      "flats near Range Hills"
+    ]
   },
   {
     "id": "erandwane",
@@ -751,7 +1953,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹15.5k/sq.ft",
-    "description": "Prime Erandwane corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation."
+    "description": "Prime Erandwane corridor in Pune featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Erandwane",
+      "flats in Erandwane Pune",
+      "apartments in Erandwane Pune",
+      "properties in Erandwane Pune",
+      "new launch projects in Erandwane",
+      "ready to move flats in Erandwane",
+      "under construction projects in Erandwane",
+      "1 BHK flats in Erandwane",
+      "2 BHK flats in Erandwane Pune",
+      "3 BHK flats in Erandwane Pune",
+      "4 BHK luxury flats in Erandwane",
+      "Erandwane real estate price per sq ft",
+      "best residential projects in Erandwane",
+      "MahaRERA verified projects in Erandwane",
+      "buy directly from builder Erandwane",
+      "0% brokerage flats in Erandwane",
+      "South & Central real estate Erandwane"
+    ]
   },
   {
     "id": "karve-nagar",
@@ -767,7 +1988,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹11.5k/sq.ft",
-    "description": "Prime Karve Nagar corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Karve Nagar corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Karve Nagar",
+      "flats in Karve Nagar Pune",
+      "apartments in Karve Nagar Pune",
+      "properties in Karve Nagar Pune",
+      "new launch projects in Karve Nagar",
+      "ready to move flats in Karve Nagar",
+      "under construction projects in Karve Nagar",
+      "1 BHK flats in Karve Nagar",
+      "2 BHK flats in Karve Nagar Pune",
+      "3 BHK flats in Karve Nagar Pune",
+      "4 BHK luxury flats in Karve Nagar",
+      "Karve Nagar real estate price per sq ft",
+      "best residential projects in Karve Nagar",
+      "MahaRERA verified projects in Karve Nagar",
+      "buy directly from builder Karve Nagar",
+      "0% brokerage flats in Karve Nagar",
+      "South & Central real estate Karve Nagar"
+    ]
   },
   {
     "id": "karve-road",
@@ -783,7 +2023,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹14.0k/sq.ft",
-    "description": "Prime Karve Road corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation."
+    "description": "Prime Karve Road corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Karve Road",
+      "flats in Karve Road Pune",
+      "apartments in Karve Road Pune",
+      "properties in Karve Road Pune",
+      "new launch projects in Karve Road",
+      "ready to move flats in Karve Road",
+      "under construction projects in Karve Road",
+      "1 BHK flats in Karve Road",
+      "2 BHK flats in Karve Road Pune",
+      "3 BHK flats in Karve Road Pune",
+      "4 BHK luxury flats in Karve Road",
+      "Karve Road real estate price per sq ft",
+      "best residential projects in Karve Road",
+      "MahaRERA verified projects in Karve Road",
+      "buy directly from builder Karve Road",
+      "0% brokerage flats in Karve Road",
+      "South & Central real estate Karve Road"
+    ]
   },
   {
     "id": "sadashiv-peth",
@@ -799,7 +2058,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹14.5k/sq.ft",
-    "description": "Prime Sadashiv Peth corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Sadashiv Peth corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Sadashiv Peth",
+      "flats in Sadashiv Peth Pune",
+      "apartments in Sadashiv Peth Pune",
+      "properties in Sadashiv Peth Pune",
+      "new launch projects in Sadashiv Peth",
+      "ready to move flats in Sadashiv Peth",
+      "under construction projects in Sadashiv Peth",
+      "1 BHK flats in Sadashiv Peth",
+      "2 BHK flats in Sadashiv Peth Pune",
+      "3 BHK flats in Sadashiv Peth Pune",
+      "4 BHK luxury flats in Sadashiv Peth",
+      "Sadashiv Peth real estate price per sq ft",
+      "best residential projects in Sadashiv Peth",
+      "MahaRERA verified projects in Sadashiv Peth",
+      "buy directly from builder Sadashiv Peth",
+      "0% brokerage flats in Sadashiv Peth",
+      "South & Central real estate Sadashiv Peth"
+    ]
   },
   {
     "id": "parvati",
@@ -815,7 +2093,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹12.8k/sq.ft",
-    "description": "Prime Parvati corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Parvati corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Parvati",
+      "flats in Parvati Pune",
+      "apartments in Parvati Pune",
+      "properties in Parvati Pune",
+      "new launch projects in Parvati",
+      "ready to move flats in Parvati",
+      "under construction projects in Parvati",
+      "1 BHK flats in Parvati",
+      "2 BHK flats in Parvati Pune",
+      "3 BHK flats in Parvati Pune",
+      "4 BHK luxury flats in Parvati",
+      "Parvati real estate price per sq ft",
+      "best residential projects in Parvati",
+      "MahaRERA verified projects in Parvati",
+      "buy directly from builder Parvati",
+      "0% brokerage flats in Parvati",
+      "South & Central real estate Parvati"
+    ]
   },
   {
     "id": "camp",
@@ -831,7 +2128,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/camp.svg",
     "price": "₹13.5k/sq.ft",
-    "description": "Prime Camp corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Camp corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Camp",
+      "flats in Camp Pune",
+      "apartments in Camp Pune",
+      "properties in Camp Pune",
+      "new launch projects in Camp",
+      "ready to move flats in Camp",
+      "under construction projects in Camp",
+      "1 BHK flats in Camp",
+      "2 BHK flats in Camp Pune",
+      "3 BHK flats in Camp Pune",
+      "4 BHK luxury flats in Camp",
+      "Camp real estate price per sq ft",
+      "best residential projects in Camp",
+      "MahaRERA verified projects in Camp",
+      "buy directly from builder Camp",
+      "0% brokerage flats in Camp",
+      "South & Central real estate Camp"
+    ]
   },
   {
     "id": "sopan-baug",
@@ -847,7 +2163,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹14.8k/sq.ft",
-    "description": "Prime Sopan Baug corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Sopan Baug corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Sopan Baug",
+      "flats in Sopan Baug Pune",
+      "apartments in Sopan Baug Pune",
+      "properties in Sopan Baug Pune",
+      "new launch projects in Sopan Baug",
+      "ready to move flats in Sopan Baug",
+      "under construction projects in Sopan Baug",
+      "1 BHK flats in Sopan Baug",
+      "2 BHK flats in Sopan Baug Pune",
+      "3 BHK flats in Sopan Baug Pune",
+      "4 BHK luxury flats in Sopan Baug",
+      "Sopan Baug real estate price per sq ft",
+      "best residential projects in Sopan Baug",
+      "MahaRERA verified projects in Sopan Baug",
+      "buy directly from builder Sopan Baug",
+      "0% brokerage flats in Sopan Baug",
+      "South & Central real estate Sopan Baug"
+    ]
   },
   {
     "id": "bund-garden",
@@ -863,7 +2198,38 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹16.2k/sq.ft",
-    "description": "Prime Bund Garden Road corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation."
+    "description": "Prime Bund Garden Road corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation.",
+    "microMarkets": [
+      "Bund Garden Road",
+      "Boat Club Road",
+      "Ruby Hall Clinic",
+      "Sangamwadi",
+      "Pune Railway Station"
+    ],
+    "seoKeywords": [
+      "flats in Bund Garden Road",
+      "flats in Bund Garden Road Pune",
+      "apartments in Bund Garden Road Pune",
+      "properties in Bund Garden Road Pune",
+      "new launch projects in Bund Garden Road",
+      "ready to move flats in Bund Garden Road",
+      "under construction projects in Bund Garden Road",
+      "1 BHK flats in Bund Garden Road",
+      "2 BHK flats in Bund Garden Road Pune",
+      "3 BHK flats in Bund Garden Road Pune",
+      "4 BHK luxury flats in Bund Garden Road",
+      "Bund Garden Road real estate price per sq ft",
+      "best residential projects in Bund Garden Road",
+      "MahaRERA verified projects in Bund Garden Road",
+      "buy directly from builder Bund Garden Road",
+      "0% brokerage flats in Bund Garden Road",
+      "South & Central real estate Bund Garden Road",
+      "flats near Bund Garden Road",
+      "Bund Garden Road Pune properties",
+      "flats near Boat Club Road",
+      "Boat Club Road Pune properties",
+      "flats near Ruby Hall Clinic"
+    ]
   },
   {
     "id": "nibm",
@@ -879,7 +2245,37 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/nibm.svg",
     "price": "₹8.9k/sq.ft",
-    "description": "Prime NIBM Road corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime NIBM Road corridor in Pune featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "microMarkets": [
+      "NIBM Annexe",
+      "NIBM-Undri Road",
+      "Cloud 9 Road",
+      "Salunkhe Vihar"
+    ],
+    "seoKeywords": [
+      "flats in NIBM Road",
+      "flats in NIBM Road Pune",
+      "apartments in NIBM Road Pune",
+      "properties in NIBM Road Pune",
+      "new launch projects in NIBM Road",
+      "ready to move flats in NIBM Road",
+      "under construction projects in NIBM Road",
+      "1 BHK flats in NIBM Road",
+      "2 BHK flats in NIBM Road Pune",
+      "3 BHK flats in NIBM Road Pune",
+      "4 BHK luxury flats in NIBM Road",
+      "NIBM Road real estate price per sq ft",
+      "best residential projects in NIBM Road",
+      "MahaRERA verified projects in NIBM Road",
+      "buy directly from builder NIBM Road",
+      "0% brokerage flats in NIBM Road",
+      "South & Central real estate NIBM Road",
+      "flats near NIBM Annexe",
+      "NIBM Annexe Pune properties",
+      "flats near NIBM-Undri Road",
+      "NIBM-Undri Road Pune properties",
+      "flats near Cloud 9 Road"
+    ]
   },
   {
     "id": "mohammed-wadi",
@@ -895,7 +2291,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/mohammed-wadi.svg",
     "price": "₹7.4k/sq.ft",
-    "description": "Prime Mohammed Wadi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Mohammed Wadi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Mohammed Wadi",
+      "flats in Mohammed Wadi Pune",
+      "apartments in Mohammed Wadi Pune",
+      "properties in Mohammed Wadi Pune",
+      "new launch projects in Mohammed Wadi",
+      "ready to move flats in Mohammed Wadi",
+      "under construction projects in Mohammed Wadi",
+      "1 BHK flats in Mohammed Wadi",
+      "2 BHK flats in Mohammed Wadi Pune",
+      "3 BHK flats in Mohammed Wadi Pune",
+      "4 BHK luxury flats in Mohammed Wadi",
+      "Mohammed Wadi real estate price per sq ft",
+      "best residential projects in Mohammed Wadi",
+      "MahaRERA verified projects in Mohammed Wadi",
+      "buy directly from builder Mohammed Wadi",
+      "0% brokerage flats in Mohammed Wadi",
+      "South & Central real estate Mohammed Wadi"
+    ]
   },
   {
     "id": "undri",
@@ -911,7 +2326,37 @@ export const LOCATIONS: Locality[] = [
     "count": 5,
     "image": "/images/localities/undri.svg",
     "price": "₹6.6k/sq.ft",
-    "description": "Prime Undri corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Undri corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "microMarkets": [
+      "Undri-Pisoli Road",
+      "Corinthians Club Road",
+      "Bishop School Undri",
+      "NIBM Annexe"
+    ],
+    "seoKeywords": [
+      "flats in Undri",
+      "flats in Undri Pune",
+      "apartments in Undri Pune",
+      "properties in Undri Pune",
+      "new launch projects in Undri",
+      "ready to move flats in Undri",
+      "under construction projects in Undri",
+      "1 BHK flats in Undri",
+      "2 BHK flats in Undri Pune",
+      "3 BHK flats in Undri Pune",
+      "4 BHK luxury flats in Undri",
+      "Undri real estate price per sq ft",
+      "best residential projects in Undri",
+      "MahaRERA verified projects in Undri",
+      "buy directly from builder Undri",
+      "0% brokerage flats in Undri",
+      "South & Central real estate Undri",
+      "flats near Undri-Pisoli Road",
+      "Undri-Pisoli Road Pune properties",
+      "flats near Corinthians Club Road",
+      "Corinthians Club Road Pune properties",
+      "flats near Bishop School Undri"
+    ]
   },
   {
     "id": "kondhwa",
@@ -927,7 +2372,37 @@ export const LOCATIONS: Locality[] = [
     "count": 5,
     "image": "/images/localities/kondhwa.svg",
     "price": "₹7.1k/sq.ft",
-    "description": "Prime Kondhwa corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Kondhwa corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "microMarkets": [
+      "Kondhwa Khurd",
+      "Kondhwa Budruk",
+      "Lullanagar",
+      "Salunkhe Vihar"
+    ],
+    "seoKeywords": [
+      "flats in Kondhwa",
+      "flats in Kondhwa Pune",
+      "apartments in Kondhwa Pune",
+      "properties in Kondhwa Pune",
+      "new launch projects in Kondhwa",
+      "ready to move flats in Kondhwa",
+      "under construction projects in Kondhwa",
+      "1 BHK flats in Kondhwa",
+      "2 BHK flats in Kondhwa Pune",
+      "3 BHK flats in Kondhwa Pune",
+      "4 BHK luxury flats in Kondhwa",
+      "Kondhwa real estate price per sq ft",
+      "best residential projects in Kondhwa",
+      "MahaRERA verified projects in Kondhwa",
+      "buy directly from builder Kondhwa",
+      "0% brokerage flats in Kondhwa",
+      "South & Central real estate Kondhwa",
+      "flats near Kondhwa Khurd",
+      "Kondhwa Khurd Pune properties",
+      "flats near Kondhwa Budruk",
+      "Kondhwa Budruk Pune properties",
+      "flats near Lullanagar"
+    ]
   },
   {
     "id": "wanowrie",
@@ -943,7 +2418,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/wanowrie.svg",
     "price": "₹9.3k/sq.ft",
-    "description": "Prime Wanowrie corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation."
+    "description": "Prime Wanowrie corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Wanowrie",
+      "flats in Wanowrie Pune",
+      "apartments in Wanowrie Pune",
+      "properties in Wanowrie Pune",
+      "new launch projects in Wanowrie",
+      "ready to move flats in Wanowrie",
+      "under construction projects in Wanowrie",
+      "1 BHK flats in Wanowrie",
+      "2 BHK flats in Wanowrie Pune",
+      "3 BHK flats in Wanowrie Pune",
+      "4 BHK luxury flats in Wanowrie",
+      "Wanowrie real estate price per sq ft",
+      "best residential projects in Wanowrie",
+      "MahaRERA verified projects in Wanowrie",
+      "buy directly from builder Wanowrie",
+      "0% brokerage flats in Wanowrie",
+      "South & Central real estate Wanowrie"
+    ]
   },
   {
     "id": "katraj",
@@ -959,7 +2453,26 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/katraj.svg",
     "price": "₹6.9k/sq.ft",
-    "description": "Prime Katraj corridor in Pune featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation."
+    "description": "Prime Katraj corridor in Pune featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Katraj",
+      "flats in Katraj Pune",
+      "apartments in Katraj Pune",
+      "properties in Katraj Pune",
+      "new launch projects in Katraj",
+      "ready to move flats in Katraj",
+      "under construction projects in Katraj",
+      "1 BHK flats in Katraj",
+      "2 BHK flats in Katraj Pune",
+      "3 BHK flats in Katraj Pune",
+      "4 BHK luxury flats in Katraj",
+      "Katraj real estate price per sq ft",
+      "best residential projects in Katraj",
+      "MahaRERA verified projects in Katraj",
+      "buy directly from builder Katraj",
+      "0% brokerage flats in Katraj",
+      "South & Central real estate Katraj"
+    ]
   },
   {
     "id": "dhayari",
@@ -975,7 +2488,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.4k/sq.ft",
-    "description": "Prime Dhayari corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Dhayari corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Dhayari",
+      "flats in Dhayari Pune",
+      "apartments in Dhayari Pune",
+      "properties in Dhayari Pune",
+      "new launch projects in Dhayari",
+      "ready to move flats in Dhayari",
+      "under construction projects in Dhayari",
+      "1 BHK flats in Dhayari",
+      "2 BHK flats in Dhayari Pune",
+      "3 BHK flats in Dhayari Pune",
+      "4 BHK luxury flats in Dhayari",
+      "Dhayari real estate price per sq ft",
+      "best residential projects in Dhayari",
+      "MahaRERA verified projects in Dhayari",
+      "buy directly from builder Dhayari",
+      "0% brokerage flats in Dhayari",
+      "South & Central real estate Dhayari"
+    ]
   },
   {
     "id": "sinhagad-road",
@@ -991,7 +2523,38 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/sinhagad-road.svg",
     "price": "₹7.8k/sq.ft",
-    "description": "Prime Sinhagad Road corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Sinhagad Road corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "microMarkets": [
+      "Nanded City",
+      "Vadgaon Budruk",
+      "Dhayari",
+      "Hingne Khurd",
+      "Rajaram Bridge"
+    ],
+    "seoKeywords": [
+      "flats in Sinhagad Road",
+      "flats in Sinhagad Road Pune",
+      "apartments in Sinhagad Road Pune",
+      "properties in Sinhagad Road Pune",
+      "new launch projects in Sinhagad Road",
+      "ready to move flats in Sinhagad Road",
+      "under construction projects in Sinhagad Road",
+      "1 BHK flats in Sinhagad Road",
+      "2 BHK flats in Sinhagad Road Pune",
+      "3 BHK flats in Sinhagad Road Pune",
+      "4 BHK luxury flats in Sinhagad Road",
+      "Sinhagad Road real estate price per sq ft",
+      "best residential projects in Sinhagad Road",
+      "MahaRERA verified projects in Sinhagad Road",
+      "buy directly from builder Sinhagad Road",
+      "0% brokerage flats in Sinhagad Road",
+      "South & Central real estate Sinhagad Road",
+      "flats near Nanded City",
+      "Nanded City Pune properties",
+      "flats near Vadgaon Budruk",
+      "Vadgaon Budruk Pune properties",
+      "flats near Dhayari"
+    ]
   },
   {
     "id": "bibwewadi",
@@ -1007,7 +2570,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/bibwewadi.svg",
     "price": "₹10.5k/sq.ft",
-    "description": "Prime Bibwewadi corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Bibwewadi corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Bibwewadi",
+      "flats in Bibwewadi Pune",
+      "apartments in Bibwewadi Pune",
+      "properties in Bibwewadi Pune",
+      "new launch projects in Bibwewadi",
+      "ready to move flats in Bibwewadi",
+      "under construction projects in Bibwewadi",
+      "1 BHK flats in Bibwewadi",
+      "2 BHK flats in Bibwewadi Pune",
+      "3 BHK flats in Bibwewadi Pune",
+      "4 BHK luxury flats in Bibwewadi",
+      "Bibwewadi real estate price per sq ft",
+      "best residential projects in Bibwewadi",
+      "MahaRERA verified projects in Bibwewadi",
+      "buy directly from builder Bibwewadi",
+      "0% brokerage flats in Bibwewadi",
+      "South & Central real estate Bibwewadi"
+    ]
   },
   {
     "id": "ambegaon-budruk",
@@ -1023,7 +2605,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.5k/sq.ft",
-    "description": "Prime Ambegaon Budruk corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Ambegaon Budruk corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Ambegaon Budruk",
+      "flats in Ambegaon Budruk Pune",
+      "apartments in Ambegaon Budruk Pune",
+      "properties in Ambegaon Budruk Pune",
+      "new launch projects in Ambegaon Budruk",
+      "ready to move flats in Ambegaon Budruk",
+      "under construction projects in Ambegaon Budruk",
+      "1 BHK flats in Ambegaon Budruk",
+      "2 BHK flats in Ambegaon Budruk Pune",
+      "3 BHK flats in Ambegaon Budruk Pune",
+      "4 BHK luxury flats in Ambegaon Budruk",
+      "Ambegaon Budruk real estate price per sq ft",
+      "best residential projects in Ambegaon Budruk",
+      "MahaRERA verified projects in Ambegaon Budruk",
+      "buy directly from builder Ambegaon Budruk",
+      "0% brokerage flats in Ambegaon Budruk",
+      "South & Central real estate Ambegaon Budruk"
+    ]
   },
   {
     "id": "loc-anand-nagar",
@@ -1039,7 +2640,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹8.2k/sq.ft",
-    "description": "Prime Anand Nagar corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation."
+    "description": "Prime Anand Nagar corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Anand Nagar",
+      "flats in Anand Nagar Pune",
+      "apartments in Anand Nagar Pune",
+      "properties in Anand Nagar Pune",
+      "new launch projects in Anand Nagar",
+      "ready to move flats in Anand Nagar",
+      "under construction projects in Anand Nagar",
+      "1 BHK flats in Anand Nagar",
+      "2 BHK flats in Anand Nagar Pune",
+      "3 BHK flats in Anand Nagar Pune",
+      "4 BHK luxury flats in Anand Nagar",
+      "Anand Nagar real estate price per sq ft",
+      "best residential projects in Anand Nagar",
+      "MahaRERA verified projects in Anand Nagar",
+      "buy directly from builder Anand Nagar",
+      "0% brokerage flats in Anand Nagar",
+      "South & Central real estate Anand Nagar"
+    ]
   },
   {
     "id": "warje",
@@ -1055,7 +2675,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹8.4k/sq.ft",
-    "description": "Prime Warje corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Warje corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Warje",
+      "flats in Warje Pune",
+      "apartments in Warje Pune",
+      "properties in Warje Pune",
+      "new launch projects in Warje",
+      "ready to move flats in Warje",
+      "under construction projects in Warje",
+      "1 BHK flats in Warje",
+      "2 BHK flats in Warje Pune",
+      "3 BHK flats in Warje Pune",
+      "4 BHK luxury flats in Warje",
+      "Warje real estate price per sq ft",
+      "best residential projects in Warje",
+      "MahaRERA verified projects in Warje",
+      "buy directly from builder Warje",
+      "0% brokerage flats in Warje",
+      "South & Central real estate Warje"
+    ]
   },
   {
     "id": "khed-shivapur",
@@ -1071,7 +2710,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹5.8k/sq.ft",
-    "description": "Prime Khed Shivapur corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Khed Shivapur corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Khed Shivapur",
+      "flats in Khed Shivapur Pune",
+      "apartments in Khed Shivapur Pune",
+      "properties in Khed Shivapur Pune",
+      "new launch projects in Khed Shivapur",
+      "ready to move flats in Khed Shivapur",
+      "under construction projects in Khed Shivapur",
+      "1 BHK flats in Khed Shivapur",
+      "2 BHK flats in Khed Shivapur Pune",
+      "3 BHK flats in Khed Shivapur Pune",
+      "4 BHK luxury flats in Khed Shivapur",
+      "Khed Shivapur real estate price per sq ft",
+      "best residential projects in Khed Shivapur",
+      "MahaRERA verified projects in Khed Shivapur",
+      "buy directly from builder Khed Shivapur",
+      "0% brokerage flats in Khed Shivapur",
+      "South & Central real estate Khed Shivapur"
+    ]
   },
   {
     "id": "pimpri-chinchwad",
@@ -1087,7 +2745,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/pimpri-chinchwad.svg",
     "price": "₹7.8k/sq.ft",
-    "description": "Prime Pimpri Chinchwad corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Pimpri Chinchwad corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Pimpri Chinchwad",
+      "flats in Pimpri Chinchwad Pune",
+      "apartments in Pimpri Chinchwad Pune",
+      "properties in Pimpri Chinchwad Pune",
+      "new launch projects in Pimpri Chinchwad",
+      "ready to move flats in Pimpri Chinchwad",
+      "under construction projects in Pimpri Chinchwad",
+      "1 BHK flats in Pimpri Chinchwad",
+      "2 BHK flats in Pimpri Chinchwad Pune",
+      "3 BHK flats in Pimpri Chinchwad Pune",
+      "4 BHK luxury flats in Pimpri Chinchwad",
+      "Pimpri Chinchwad real estate price per sq ft",
+      "best residential projects in Pimpri Chinchwad",
+      "MahaRERA verified projects in Pimpri Chinchwad",
+      "buy directly from builder Pimpri Chinchwad",
+      "0% brokerage flats in Pimpri Chinchwad",
+      "North Pune (PCMC) real estate Pimpri Chinchwad"
+    ]
   },
   {
     "id": "loc-pimpri",
@@ -1103,7 +2780,26 @@ export const LOCATIONS: Locality[] = [
     "count": 15,
     "image": "/images/localities/default-locality.svg",
     "price": "₹8.2k/sq.ft",
-    "description": "Prime Pimpri corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Pimpri corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Pimpri",
+      "flats in Pimpri Pune",
+      "apartments in Pimpri Pune",
+      "properties in Pimpri Pune",
+      "new launch projects in Pimpri",
+      "ready to move flats in Pimpri",
+      "under construction projects in Pimpri",
+      "1 BHK flats in Pimpri",
+      "2 BHK flats in Pimpri Pune",
+      "3 BHK flats in Pimpri Pune",
+      "4 BHK luxury flats in Pimpri",
+      "Pimpri real estate price per sq ft",
+      "best residential projects in Pimpri",
+      "MahaRERA verified projects in Pimpri",
+      "buy directly from builder Pimpri",
+      "0% brokerage flats in Pimpri",
+      "North Pune (PCMC) real estate Pimpri"
+    ]
   },
   {
     "id": "loc-chinchwad",
@@ -1119,7 +2815,26 @@ export const LOCATIONS: Locality[] = [
     "count": 8,
     "image": "/images/localities/default-locality.svg",
     "price": "₹8.4k/sq.ft",
-    "description": "Prime Chinchwad corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation."
+    "description": "Prime Chinchwad corridor in Pune featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Chinchwad",
+      "flats in Chinchwad Pune",
+      "apartments in Chinchwad Pune",
+      "properties in Chinchwad Pune",
+      "new launch projects in Chinchwad",
+      "ready to move flats in Chinchwad",
+      "under construction projects in Chinchwad",
+      "1 BHK flats in Chinchwad",
+      "2 BHK flats in Chinchwad Pune",
+      "3 BHK flats in Chinchwad Pune",
+      "4 BHK luxury flats in Chinchwad",
+      "Chinchwad real estate price per sq ft",
+      "best residential projects in Chinchwad",
+      "MahaRERA verified projects in Chinchwad",
+      "buy directly from builder Chinchwad",
+      "0% brokerage flats in Chinchwad",
+      "North Pune (PCMC) real estate Chinchwad"
+    ]
   },
   {
     "id": "moshi",
@@ -1135,7 +2850,37 @@ export const LOCATIONS: Locality[] = [
     "count": 12,
     "image": "/images/localities/moshi.svg",
     "price": "₹6.2k/sq.ft",
-    "description": "Prime Moshi corridor in Pune featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation."
+    "description": "Prime Moshi corridor in Pune featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation.",
+    "microMarkets": [
+      "Spine Road Moshi",
+      "PCNTDA Sector",
+      "Pune-Nashik Highway",
+      "Chikhali-Moshi"
+    ],
+    "seoKeywords": [
+      "flats in Moshi",
+      "flats in Moshi Pune",
+      "apartments in Moshi Pune",
+      "properties in Moshi Pune",
+      "new launch projects in Moshi",
+      "ready to move flats in Moshi",
+      "under construction projects in Moshi",
+      "1 BHK flats in Moshi",
+      "2 BHK flats in Moshi Pune",
+      "3 BHK flats in Moshi Pune",
+      "4 BHK luxury flats in Moshi",
+      "Moshi real estate price per sq ft",
+      "best residential projects in Moshi",
+      "MahaRERA verified projects in Moshi",
+      "buy directly from builder Moshi",
+      "0% brokerage flats in Moshi",
+      "North Pune (PCMC) real estate Moshi",
+      "flats near Spine Road Moshi",
+      "Spine Road Moshi Pune properties",
+      "flats near PCNTDA Sector",
+      "PCNTDA Sector Pune properties",
+      "flats near Pune-Nashik Highway"
+    ]
   },
   {
     "id": "charholi",
@@ -1151,7 +2896,37 @@ export const LOCATIONS: Locality[] = [
     "count": 9,
     "image": "/images/localities/charholi.svg",
     "price": "₹6.0k/sq.ft",
-    "description": "Prime Charholi corridor in Pune featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation."
+    "description": "Prime Charholi corridor in Pune featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation.",
+    "microMarkets": [
+      "Charholi Budruk",
+      "Alandi Road",
+      "Pride World City Corridor",
+      "PCMC Ring Road"
+    ],
+    "seoKeywords": [
+      "flats in Charholi",
+      "flats in Charholi Pune",
+      "apartments in Charholi Pune",
+      "properties in Charholi Pune",
+      "new launch projects in Charholi",
+      "ready to move flats in Charholi",
+      "under construction projects in Charholi",
+      "1 BHK flats in Charholi",
+      "2 BHK flats in Charholi Pune",
+      "3 BHK flats in Charholi Pune",
+      "4 BHK luxury flats in Charholi",
+      "Charholi real estate price per sq ft",
+      "best residential projects in Charholi",
+      "MahaRERA verified projects in Charholi",
+      "buy directly from builder Charholi",
+      "0% brokerage flats in Charholi",
+      "North Pune (PCMC) real estate Charholi",
+      "flats near Charholi Budruk",
+      "Charholi Budruk Pune properties",
+      "flats near Alandi Road",
+      "Alandi Road Pune properties",
+      "flats near Pride World City Corridor"
+    ]
   },
   {
     "id": "charholi-budruk",
@@ -1167,7 +2942,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.2k/sq.ft",
-    "description": "Prime Charholi Budruk corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation."
+    "description": "Prime Charholi Budruk corridor in Pune featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Charholi Budruk",
+      "flats in Charholi Budruk Pune",
+      "apartments in Charholi Budruk Pune",
+      "properties in Charholi Budruk Pune",
+      "new launch projects in Charholi Budruk",
+      "ready to move flats in Charholi Budruk",
+      "under construction projects in Charholi Budruk",
+      "1 BHK flats in Charholi Budruk",
+      "2 BHK flats in Charholi Budruk Pune",
+      "3 BHK flats in Charholi Budruk Pune",
+      "4 BHK luxury flats in Charholi Budruk",
+      "Charholi Budruk real estate price per sq ft",
+      "best residential projects in Charholi Budruk",
+      "MahaRERA verified projects in Charholi Budruk",
+      "buy directly from builder Charholi Budruk",
+      "0% brokerage flats in Charholi Budruk",
+      "North Pune (PCMC) real estate Charholi Budruk"
+    ]
   },
   {
     "id": "chakan",
@@ -1183,7 +2977,26 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/chakan.svg",
     "price": "₹5.2k/sq.ft",
-    "description": "Prime Chakan corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Chakan corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Chakan",
+      "flats in Chakan Pune",
+      "apartments in Chakan Pune",
+      "properties in Chakan Pune",
+      "new launch projects in Chakan",
+      "ready to move flats in Chakan",
+      "under construction projects in Chakan",
+      "1 BHK flats in Chakan",
+      "2 BHK flats in Chakan Pune",
+      "3 BHK flats in Chakan Pune",
+      "4 BHK luxury flats in Chakan",
+      "Chakan real estate price per sq ft",
+      "best residential projects in Chakan",
+      "MahaRERA verified projects in Chakan",
+      "buy directly from builder Chakan",
+      "0% brokerage flats in Chakan",
+      "North Pune (PCMC) real estate Chakan"
+    ]
   },
   {
     "id": "bhosari",
@@ -1199,7 +3012,26 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/bhosari.svg",
     "price": "₹6.5k/sq.ft",
-    "description": "Prime Bhosari corridor in Pune featuring verified residential towers, high rental yields, and 7.2% annual capital appreciation."
+    "description": "Prime Bhosari corridor in Pune featuring verified residential towers, high rental yields, and 7.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Bhosari",
+      "flats in Bhosari Pune",
+      "apartments in Bhosari Pune",
+      "properties in Bhosari Pune",
+      "new launch projects in Bhosari",
+      "ready to move flats in Bhosari",
+      "under construction projects in Bhosari",
+      "1 BHK flats in Bhosari",
+      "2 BHK flats in Bhosari Pune",
+      "3 BHK flats in Bhosari Pune",
+      "4 BHK luxury flats in Bhosari",
+      "Bhosari real estate price per sq ft",
+      "best residential projects in Bhosari",
+      "MahaRERA verified projects in Bhosari",
+      "buy directly from builder Bhosari",
+      "0% brokerage flats in Bhosari",
+      "North Pune (PCMC) real estate Bhosari"
+    ]
   },
   {
     "id": "talegaon-dabhade",
@@ -1215,7 +3047,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/talegaon-dabhade.svg",
     "price": "₹4.9k/sq.ft",
-    "description": "Prime Talegaon Dabhade corridor in Pune featuring verified residential towers, high rental yields, and 7.1% annual capital appreciation."
+    "description": "Prime Talegaon Dabhade corridor in Pune featuring verified residential towers, high rental yields, and 7.1% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Talegaon Dabhade",
+      "flats in Talegaon Dabhade Pune",
+      "apartments in Talegaon Dabhade Pune",
+      "properties in Talegaon Dabhade Pune",
+      "new launch projects in Talegaon Dabhade",
+      "ready to move flats in Talegaon Dabhade",
+      "under construction projects in Talegaon Dabhade",
+      "1 BHK flats in Talegaon Dabhade",
+      "2 BHK flats in Talegaon Dabhade Pune",
+      "3 BHK flats in Talegaon Dabhade Pune",
+      "4 BHK luxury flats in Talegaon Dabhade",
+      "Talegaon Dabhade real estate price per sq ft",
+      "best residential projects in Talegaon Dabhade",
+      "MahaRERA verified projects in Talegaon Dabhade",
+      "buy directly from builder Talegaon Dabhade",
+      "0% brokerage flats in Talegaon Dabhade",
+      "North Pune (PCMC) real estate Talegaon Dabhade"
+    ]
   },
   {
     "id": "akurdi",
@@ -1231,7 +3082,26 @@ export const LOCATIONS: Locality[] = [
     "count": 15,
     "image": "/images/localities/default-locality.svg",
     "price": "₹7.6k/sq.ft",
-    "description": "Prime Akurdi corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Akurdi corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Akurdi",
+      "flats in Akurdi Pune",
+      "apartments in Akurdi Pune",
+      "properties in Akurdi Pune",
+      "new launch projects in Akurdi",
+      "ready to move flats in Akurdi",
+      "under construction projects in Akurdi",
+      "1 BHK flats in Akurdi",
+      "2 BHK flats in Akurdi Pune",
+      "3 BHK flats in Akurdi Pune",
+      "4 BHK luxury flats in Akurdi",
+      "Akurdi real estate price per sq ft",
+      "best residential projects in Akurdi",
+      "MahaRERA verified projects in Akurdi",
+      "buy directly from builder Akurdi",
+      "0% brokerage flats in Akurdi",
+      "North Pune (PCMC) real estate Akurdi"
+    ]
   },
   {
     "id": "loc-nigdi",
@@ -1247,7 +3117,26 @@ export const LOCATIONS: Locality[] = [
     "count": 7,
     "image": "/images/localities/nigdi.svg",
     "price": "₹7.9k/sq.ft",
-    "description": "Prime Nigdi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Nigdi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Nigdi",
+      "flats in Nigdi Pune",
+      "apartments in Nigdi Pune",
+      "properties in Nigdi Pune",
+      "new launch projects in Nigdi",
+      "ready to move flats in Nigdi",
+      "under construction projects in Nigdi",
+      "1 BHK flats in Nigdi",
+      "2 BHK flats in Nigdi Pune",
+      "3 BHK flats in Nigdi Pune",
+      "4 BHK luxury flats in Nigdi",
+      "Nigdi real estate price per sq ft",
+      "best residential projects in Nigdi",
+      "MahaRERA verified projects in Nigdi",
+      "buy directly from builder Nigdi",
+      "0% brokerage flats in Nigdi",
+      "North Pune (PCMC) real estate Nigdi"
+    ]
   },
   {
     "id": "loc-thergaon",
@@ -1263,7 +3152,26 @@ export const LOCATIONS: Locality[] = [
     "count": 5,
     "image": "/images/localities/default-locality.svg",
     "price": "₹7.5k/sq.ft",
-    "description": "Prime Thergaon corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Thergaon corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Thergaon",
+      "flats in Thergaon Pune",
+      "apartments in Thergaon Pune",
+      "properties in Thergaon Pune",
+      "new launch projects in Thergaon",
+      "ready to move flats in Thergaon",
+      "under construction projects in Thergaon",
+      "1 BHK flats in Thergaon",
+      "2 BHK flats in Thergaon Pune",
+      "3 BHK flats in Thergaon Pune",
+      "4 BHK luxury flats in Thergaon",
+      "Thergaon real estate price per sq ft",
+      "best residential projects in Thergaon",
+      "MahaRERA verified projects in Thergaon",
+      "buy directly from builder Thergaon",
+      "0% brokerage flats in Thergaon",
+      "North Pune (PCMC) real estate Thergaon"
+    ]
   },
   {
     "id": "loc-rahatani",
@@ -1279,7 +3187,26 @@ export const LOCATIONS: Locality[] = [
     "count": 8,
     "image": "/images/localities/default-locality.svg",
     "price": "₹7.9k/sq.ft",
-    "description": "Prime Rahatani corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Rahatani corridor in Pune featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Rahatani",
+      "flats in Rahatani Pune",
+      "apartments in Rahatani Pune",
+      "properties in Rahatani Pune",
+      "new launch projects in Rahatani",
+      "ready to move flats in Rahatani",
+      "under construction projects in Rahatani",
+      "1 BHK flats in Rahatani",
+      "2 BHK flats in Rahatani Pune",
+      "3 BHK flats in Rahatani Pune",
+      "4 BHK luxury flats in Rahatani",
+      "Rahatani real estate price per sq ft",
+      "best residential projects in Rahatani",
+      "MahaRERA verified projects in Rahatani",
+      "buy directly from builder Rahatani",
+      "0% brokerage flats in Rahatani",
+      "North Pune (PCMC) real estate Rahatani"
+    ]
   },
   {
     "id": "loc-pimple-gurav",
@@ -1295,7 +3222,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹8.1k/sq.ft",
-    "description": "Prime Pimple Gurav corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation."
+    "description": "Prime Pimple Gurav corridor in Pune featuring verified residential towers, high rental yields, and 7.7% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Pimple Gurav",
+      "flats in Pimple Gurav Pune",
+      "apartments in Pimple Gurav Pune",
+      "properties in Pimple Gurav Pune",
+      "new launch projects in Pimple Gurav",
+      "ready to move flats in Pimple Gurav",
+      "under construction projects in Pimple Gurav",
+      "1 BHK flats in Pimple Gurav",
+      "2 BHK flats in Pimple Gurav Pune",
+      "3 BHK flats in Pimple Gurav Pune",
+      "4 BHK luxury flats in Pimple Gurav",
+      "Pimple Gurav real estate price per sq ft",
+      "best residential projects in Pimple Gurav",
+      "MahaRERA verified projects in Pimple Gurav",
+      "buy directly from builder Pimple Gurav",
+      "0% brokerage flats in Pimple Gurav",
+      "North Pune (PCMC) real estate Pimple Gurav"
+    ]
   },
   {
     "id": "loc-walhekarwadi",
@@ -1311,7 +3257,26 @@ export const LOCATIONS: Locality[] = [
     "count": 6,
     "image": "/images/localities/default-locality.svg",
     "price": "₹7.1k/sq.ft",
-    "description": "Prime Walhekarwadi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Walhekarwadi corridor in Pune featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Walhekarwadi",
+      "flats in Walhekarwadi Pune",
+      "apartments in Walhekarwadi Pune",
+      "properties in Walhekarwadi Pune",
+      "new launch projects in Walhekarwadi",
+      "ready to move flats in Walhekarwadi",
+      "under construction projects in Walhekarwadi",
+      "1 BHK flats in Walhekarwadi",
+      "2 BHK flats in Walhekarwadi Pune",
+      "3 BHK flats in Walhekarwadi Pune",
+      "4 BHK luxury flats in Walhekarwadi",
+      "Walhekarwadi real estate price per sq ft",
+      "best residential projects in Walhekarwadi",
+      "MahaRERA verified projects in Walhekarwadi",
+      "buy directly from builder Walhekarwadi",
+      "0% brokerage flats in Walhekarwadi",
+      "North Pune (PCMC) real estate Walhekarwadi"
+    ]
   },
   {
     "id": "loc-chikhali",
@@ -1327,7 +3292,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹5.8k/sq.ft",
-    "description": "Prime Chikhali corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Chikhali corridor in Pune featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Chikhali",
+      "flats in Chikhali Pune",
+      "apartments in Chikhali Pune",
+      "properties in Chikhali Pune",
+      "new launch projects in Chikhali",
+      "ready to move flats in Chikhali",
+      "under construction projects in Chikhali",
+      "1 BHK flats in Chikhali",
+      "2 BHK flats in Chikhali Pune",
+      "3 BHK flats in Chikhali Pune",
+      "4 BHK luxury flats in Chikhali",
+      "Chikhali real estate price per sq ft",
+      "best residential projects in Chikhali",
+      "MahaRERA verified projects in Chikhali",
+      "buy directly from builder Chikhali",
+      "0% brokerage flats in Chikhali",
+      "North Pune (PCMC) real estate Chikhali"
+    ]
   },
   {
     "id": "dudulgaon",
@@ -1343,7 +3327,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹5.8k/sq.ft",
-    "description": "Prime Dudulgaon corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Dudulgaon corridor in Pune featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Dudulgaon",
+      "flats in Dudulgaon Pune",
+      "apartments in Dudulgaon Pune",
+      "properties in Dudulgaon Pune",
+      "new launch projects in Dudulgaon",
+      "ready to move flats in Dudulgaon",
+      "under construction projects in Dudulgaon",
+      "1 BHK flats in Dudulgaon",
+      "2 BHK flats in Dudulgaon Pune",
+      "3 BHK flats in Dudulgaon Pune",
+      "4 BHK luxury flats in Dudulgaon",
+      "Dudulgaon real estate price per sq ft",
+      "best residential projects in Dudulgaon",
+      "MahaRERA verified projects in Dudulgaon",
+      "buy directly from builder Dudulgaon",
+      "0% brokerage flats in Dudulgaon",
+      "North Pune (PCMC) real estate Dudulgaon"
+    ]
   },
   {
     "id": "loc-darumbre",
@@ -1359,7 +3362,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹5.7k/sq.ft",
-    "description": "Prime Darumbre corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Darumbre corridor in Pune featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Darumbre",
+      "flats in Darumbre Pune",
+      "apartments in Darumbre Pune",
+      "properties in Darumbre Pune",
+      "new launch projects in Darumbre",
+      "ready to move flats in Darumbre",
+      "under construction projects in Darumbre",
+      "1 BHK flats in Darumbre",
+      "2 BHK flats in Darumbre Pune",
+      "3 BHK flats in Darumbre Pune",
+      "4 BHK luxury flats in Darumbre",
+      "Darumbre real estate price per sq ft",
+      "best residential projects in Darumbre",
+      "MahaRERA verified projects in Darumbre",
+      "buy directly from builder Darumbre",
+      "0% brokerage flats in Darumbre",
+      "North Pune (PCMC) real estate Darumbre"
+    ]
   },
   {
     "id": "bandra-west",
@@ -1375,7 +3397,38 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹55.0k/sq.ft",
-    "description": "Prime Bandra West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation."
+    "description": "Prime Bandra West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation.",
+    "microMarkets": [
+      "Pali Hill",
+      "Carter Road",
+      "Bandstand",
+      "Hill Road",
+      "Linking Road"
+    ],
+    "seoKeywords": [
+      "flats in Bandra West",
+      "flats in Bandra West Mumbai",
+      "apartments in Bandra West Mumbai",
+      "properties in Bandra West Mumbai",
+      "new launch projects in Bandra West",
+      "ready to move flats in Bandra West",
+      "under construction projects in Bandra West",
+      "1 BHK flats in Bandra West",
+      "2 BHK flats in Bandra West Mumbai",
+      "3 BHK flats in Bandra West Mumbai",
+      "4 BHK luxury flats in Bandra West",
+      "Bandra West real estate price per sq ft",
+      "best residential projects in Bandra West",
+      "MahaRERA verified projects in Bandra West",
+      "buy directly from builder Bandra West",
+      "0% brokerage flats in Bandra West",
+      "Western Suburbs real estate Bandra West",
+      "flats near Pali Hill",
+      "Pali Hill Mumbai properties",
+      "flats near Carter Road",
+      "Carter Road Mumbai properties",
+      "flats near Bandstand"
+    ]
   },
   {
     "id": "bandra-east",
@@ -1391,7 +3444,37 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹44.0k/sq.ft",
-    "description": "Prime Bandra East corridor in Mumbai featuring verified residential towers, high rental yields, and 9.4% annual capital appreciation."
+    "description": "Prime Bandra East corridor in Mumbai featuring verified residential towers, high rental yields, and 9.4% annual capital appreciation.",
+    "microMarkets": [
+      "BKC Bandra Kurla Complex",
+      "Kalanagar",
+      "MIG Colony",
+      "Western Express Highway"
+    ],
+    "seoKeywords": [
+      "flats in Bandra East",
+      "flats in Bandra East Mumbai",
+      "apartments in Bandra East Mumbai",
+      "properties in Bandra East Mumbai",
+      "new launch projects in Bandra East",
+      "ready to move flats in Bandra East",
+      "under construction projects in Bandra East",
+      "1 BHK flats in Bandra East",
+      "2 BHK flats in Bandra East Mumbai",
+      "3 BHK flats in Bandra East Mumbai",
+      "4 BHK luxury flats in Bandra East",
+      "Bandra East real estate price per sq ft",
+      "best residential projects in Bandra East",
+      "MahaRERA verified projects in Bandra East",
+      "buy directly from builder Bandra East",
+      "0% brokerage flats in Bandra East",
+      "Western Suburbs real estate Bandra East",
+      "flats near BKC Bandra Kurla Complex",
+      "BKC Bandra Kurla Complex Mumbai properties",
+      "flats near Kalanagar",
+      "Kalanagar Mumbai properties",
+      "flats near MIG Colony"
+    ]
   },
   {
     "id": "andheri-west",
@@ -1407,7 +3490,39 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/default-locality.svg",
     "price": "₹34.0k/sq.ft",
-    "description": "Prime Andheri West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation."
+    "description": "Prime Andheri West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation.",
+    "microMarkets": [
+      "Lokhandwala Complex",
+      "Versova",
+      "Oshiwara",
+      "Four Bungalows",
+      "Seven Bungalows",
+      "DN Nagar Metro"
+    ],
+    "seoKeywords": [
+      "flats in Andheri West",
+      "flats in Andheri West Mumbai",
+      "apartments in Andheri West Mumbai",
+      "properties in Andheri West Mumbai",
+      "new launch projects in Andheri West",
+      "ready to move flats in Andheri West",
+      "under construction projects in Andheri West",
+      "1 BHK flats in Andheri West",
+      "2 BHK flats in Andheri West Mumbai",
+      "3 BHK flats in Andheri West Mumbai",
+      "4 BHK luxury flats in Andheri West",
+      "Andheri West real estate price per sq ft",
+      "best residential projects in Andheri West",
+      "MahaRERA verified projects in Andheri West",
+      "buy directly from builder Andheri West",
+      "0% brokerage flats in Andheri West",
+      "Western Suburbs real estate Andheri West",
+      "flats near Lokhandwala Complex",
+      "Lokhandwala Complex Mumbai properties",
+      "flats near Versova",
+      "Versova Mumbai properties",
+      "flats near Oshiwara"
+    ]
   },
   {
     "id": "versova",
@@ -1423,7 +3538,26 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/default-locality.svg",
     "price": "₹32.0k/sq.ft",
-    "description": "Prime Versova corridor in Mumbai featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation."
+    "description": "Prime Versova corridor in Mumbai featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Versova",
+      "flats in Versova Mumbai",
+      "apartments in Versova Mumbai",
+      "properties in Versova Mumbai",
+      "new launch projects in Versova",
+      "ready to move flats in Versova",
+      "under construction projects in Versova",
+      "1 BHK flats in Versova",
+      "2 BHK flats in Versova Mumbai",
+      "3 BHK flats in Versova Mumbai",
+      "4 BHK luxury flats in Versova",
+      "Versova real estate price per sq ft",
+      "best residential projects in Versova",
+      "MahaRERA verified projects in Versova",
+      "buy directly from builder Versova",
+      "0% brokerage flats in Versova",
+      "Western Suburbs real estate Versova"
+    ]
   },
   {
     "id": "goregaon-west",
@@ -1439,7 +3573,37 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹28.5k/sq.ft",
-    "description": "Prime Goregaon West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation."
+    "description": "Prime Goregaon West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.1% annual capital appreciation.",
+    "microMarkets": [
+      "Bangur Nagar",
+      "Link Road Goregaon",
+      "MG Road",
+      "Inorbit Mall Corridor"
+    ],
+    "seoKeywords": [
+      "flats in Goregaon West",
+      "flats in Goregaon West Mumbai",
+      "apartments in Goregaon West Mumbai",
+      "properties in Goregaon West Mumbai",
+      "new launch projects in Goregaon West",
+      "ready to move flats in Goregaon West",
+      "under construction projects in Goregaon West",
+      "1 BHK flats in Goregaon West",
+      "2 BHK flats in Goregaon West Mumbai",
+      "3 BHK flats in Goregaon West Mumbai",
+      "4 BHK luxury flats in Goregaon West",
+      "Goregaon West real estate price per sq ft",
+      "best residential projects in Goregaon West",
+      "MahaRERA verified projects in Goregaon West",
+      "buy directly from builder Goregaon West",
+      "0% brokerage flats in Goregaon West",
+      "Western Suburbs real estate Goregaon West",
+      "flats near Bangur Nagar",
+      "Bangur Nagar Mumbai properties",
+      "flats near Link Road Goregaon",
+      "Link Road Goregaon Mumbai properties",
+      "flats near MG Road"
+    ]
   },
   {
     "id": "goregaon-east",
@@ -1455,7 +3619,37 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹27.5k/sq.ft",
-    "description": "Prime Goregaon East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation."
+    "description": "Prime Goregaon East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation.",
+    "microMarkets": [
+      "Aarey Colony",
+      "Oberoi Garden City",
+      "Western Express Highway",
+      "Film City Road"
+    ],
+    "seoKeywords": [
+      "flats in Goregaon East",
+      "flats in Goregaon East Mumbai",
+      "apartments in Goregaon East Mumbai",
+      "properties in Goregaon East Mumbai",
+      "new launch projects in Goregaon East",
+      "ready to move flats in Goregaon East",
+      "under construction projects in Goregaon East",
+      "1 BHK flats in Goregaon East",
+      "2 BHK flats in Goregaon East Mumbai",
+      "3 BHK flats in Goregaon East Mumbai",
+      "4 BHK luxury flats in Goregaon East",
+      "Goregaon East real estate price per sq ft",
+      "best residential projects in Goregaon East",
+      "MahaRERA verified projects in Goregaon East",
+      "buy directly from builder Goregaon East",
+      "0% brokerage flats in Goregaon East",
+      "Western Suburbs real estate Goregaon East",
+      "flats near Aarey Colony",
+      "Aarey Colony Mumbai properties",
+      "flats near Oberoi Garden City",
+      "Oberoi Garden City Mumbai properties",
+      "flats near Western Express Highway"
+    ]
   },
   {
     "id": "borivali-east",
@@ -1471,7 +3665,37 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹25.0k/sq.ft",
-    "description": "Prime Borivali East corridor in Mumbai featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Borivali East corridor in Mumbai featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "microMarkets": [
+      "Sanjay Gandhi National Park",
+      "Magathane",
+      "Western Express Highway",
+      "Devipada Metro"
+    ],
+    "seoKeywords": [
+      "flats in Borivali East",
+      "flats in Borivali East Mumbai",
+      "apartments in Borivali East Mumbai",
+      "properties in Borivali East Mumbai",
+      "new launch projects in Borivali East",
+      "ready to move flats in Borivali East",
+      "under construction projects in Borivali East",
+      "1 BHK flats in Borivali East",
+      "2 BHK flats in Borivali East Mumbai",
+      "3 BHK flats in Borivali East Mumbai",
+      "4 BHK luxury flats in Borivali East",
+      "Borivali East real estate price per sq ft",
+      "best residential projects in Borivali East",
+      "MahaRERA verified projects in Borivali East",
+      "buy directly from builder Borivali East",
+      "0% brokerage flats in Borivali East",
+      "Western Suburbs real estate Borivali East",
+      "flats near Sanjay Gandhi National Park",
+      "Sanjay Gandhi National Park Mumbai properties",
+      "flats near Magathane",
+      "Magathane Mumbai properties",
+      "flats near Western Express Highway"
+    ]
   },
   {
     "id": "kandivali-east",
@@ -1487,7 +3711,37 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹24.0k/sq.ft",
-    "description": "Prime Kandivali East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Kandivali East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "microMarkets": [
+      "Thakur Village",
+      "Thakur Complex",
+      "Lokhandwala Township",
+      "WEH Kandivali"
+    ],
+    "seoKeywords": [
+      "flats in Kandivali East",
+      "flats in Kandivali East Mumbai",
+      "apartments in Kandivali East Mumbai",
+      "properties in Kandivali East Mumbai",
+      "new launch projects in Kandivali East",
+      "ready to move flats in Kandivali East",
+      "under construction projects in Kandivali East",
+      "1 BHK flats in Kandivali East",
+      "2 BHK flats in Kandivali East Mumbai",
+      "3 BHK flats in Kandivali East Mumbai",
+      "4 BHK luxury flats in Kandivali East",
+      "Kandivali East real estate price per sq ft",
+      "best residential projects in Kandivali East",
+      "MahaRERA verified projects in Kandivali East",
+      "buy directly from builder Kandivali East",
+      "0% brokerage flats in Kandivali East",
+      "Western Suburbs real estate Kandivali East",
+      "flats near Thakur Village",
+      "Thakur Village Mumbai properties",
+      "flats near Thakur Complex",
+      "Thakur Complex Mumbai properties",
+      "flats near Lokhandwala Township"
+    ]
   },
   {
     "id": "kandivali-west",
@@ -1503,7 +3757,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹23.5k/sq.ft",
-    "description": "Prime Kandivali West corridor in Mumbai featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Kandivali West corridor in Mumbai featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Kandivali West",
+      "flats in Kandivali West Mumbai",
+      "apartments in Kandivali West Mumbai",
+      "properties in Kandivali West Mumbai",
+      "new launch projects in Kandivali West",
+      "ready to move flats in Kandivali West",
+      "under construction projects in Kandivali West",
+      "1 BHK flats in Kandivali West",
+      "2 BHK flats in Kandivali West Mumbai",
+      "3 BHK flats in Kandivali West Mumbai",
+      "4 BHK luxury flats in Kandivali West",
+      "Kandivali West real estate price per sq ft",
+      "best residential projects in Kandivali West",
+      "MahaRERA verified projects in Kandivali West",
+      "buy directly from builder Kandivali West",
+      "0% brokerage flats in Kandivali West",
+      "Western Suburbs real estate Kandivali West"
+    ]
   },
   {
     "id": "santacruz-west",
@@ -1519,7 +3792,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹42.0k/sq.ft",
-    "description": "Prime Santacruz West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Santacruz West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Santacruz West",
+      "flats in Santacruz West Mumbai",
+      "apartments in Santacruz West Mumbai",
+      "properties in Santacruz West Mumbai",
+      "new launch projects in Santacruz West",
+      "ready to move flats in Santacruz West",
+      "under construction projects in Santacruz West",
+      "1 BHK flats in Santacruz West",
+      "2 BHK flats in Santacruz West Mumbai",
+      "3 BHK flats in Santacruz West Mumbai",
+      "4 BHK luxury flats in Santacruz West",
+      "Santacruz West real estate price per sq ft",
+      "best residential projects in Santacruz West",
+      "MahaRERA verified projects in Santacruz West",
+      "buy directly from builder Santacruz West",
+      "0% brokerage flats in Santacruz West",
+      "Western Suburbs real estate Santacruz West"
+    ]
   },
   {
     "id": "santacruz-east",
@@ -1535,7 +3827,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹26.0k/sq.ft",
-    "description": "Prime Santacruz East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Santacruz East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Santacruz East",
+      "flats in Santacruz East Mumbai",
+      "apartments in Santacruz East Mumbai",
+      "properties in Santacruz East Mumbai",
+      "new launch projects in Santacruz East",
+      "ready to move flats in Santacruz East",
+      "under construction projects in Santacruz East",
+      "1 BHK flats in Santacruz East",
+      "2 BHK flats in Santacruz East Mumbai",
+      "3 BHK flats in Santacruz East Mumbai",
+      "4 BHK luxury flats in Santacruz East",
+      "Santacruz East real estate price per sq ft",
+      "best residential projects in Santacruz East",
+      "MahaRERA verified projects in Santacruz East",
+      "buy directly from builder Santacruz East",
+      "0% brokerage flats in Santacruz East",
+      "Western Suburbs real estate Santacruz East"
+    ]
   },
   {
     "id": "virar-west",
@@ -1551,7 +3862,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.5k/sq.ft",
-    "description": "Prime Virar West corridor in Mumbai featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation."
+    "description": "Prime Virar West corridor in Mumbai featuring verified residential towers, high rental yields, and 7.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Virar West",
+      "flats in Virar West Mumbai",
+      "apartments in Virar West Mumbai",
+      "properties in Virar West Mumbai",
+      "new launch projects in Virar West",
+      "ready to move flats in Virar West",
+      "under construction projects in Virar West",
+      "1 BHK flats in Virar West",
+      "2 BHK flats in Virar West Mumbai",
+      "3 BHK flats in Virar West Mumbai",
+      "4 BHK luxury flats in Virar West",
+      "Virar West real estate price per sq ft",
+      "best residential projects in Virar West",
+      "MahaRERA verified projects in Virar West",
+      "buy directly from builder Virar West",
+      "0% brokerage flats in Virar West",
+      "Western Suburbs real estate Virar West"
+    ]
   },
   {
     "id": "powai",
@@ -1567,7 +3897,37 @@ export const LOCATIONS: Locality[] = [
     "count": 7,
     "image": "/images/localities/default-locality.svg",
     "price": "₹27.0k/sq.ft",
-    "description": "Prime Powai corridor in Mumbai featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation."
+    "description": "Prime Powai corridor in Mumbai featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation.",
+    "microMarkets": [
+      "Hiranandani Gardens",
+      "Powai Lake",
+      "JVLR Jogeshwari-Vikhroli Link Road",
+      "Chandivali"
+    ],
+    "seoKeywords": [
+      "flats in Powai",
+      "flats in Powai Mumbai",
+      "apartments in Powai Mumbai",
+      "properties in Powai Mumbai",
+      "new launch projects in Powai",
+      "ready to move flats in Powai",
+      "under construction projects in Powai",
+      "1 BHK flats in Powai",
+      "2 BHK flats in Powai Mumbai",
+      "3 BHK flats in Powai Mumbai",
+      "4 BHK luxury flats in Powai",
+      "Powai real estate price per sq ft",
+      "best residential projects in Powai",
+      "MahaRERA verified projects in Powai",
+      "buy directly from builder Powai",
+      "0% brokerage flats in Powai",
+      "Central Mumbai real estate Powai",
+      "flats near Hiranandani Gardens",
+      "Hiranandani Gardens Mumbai properties",
+      "flats near Powai Lake",
+      "Powai Lake Mumbai properties",
+      "flats near JVLR Jogeshwari-Vikhroli Link Road"
+    ]
   },
   {
     "id": "chandivali",
@@ -1583,7 +3943,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹24.5k/sq.ft",
-    "description": "Prime Chandivali corridor in Mumbai featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation."
+    "description": "Prime Chandivali corridor in Mumbai featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Chandivali",
+      "flats in Chandivali Mumbai",
+      "apartments in Chandivali Mumbai",
+      "properties in Chandivali Mumbai",
+      "new launch projects in Chandivali",
+      "ready to move flats in Chandivali",
+      "under construction projects in Chandivali",
+      "1 BHK flats in Chandivali",
+      "2 BHK flats in Chandivali Mumbai",
+      "3 BHK flats in Chandivali Mumbai",
+      "4 BHK luxury flats in Chandivali",
+      "Chandivali real estate price per sq ft",
+      "best residential projects in Chandivali",
+      "MahaRERA verified projects in Chandivali",
+      "buy directly from builder Chandivali",
+      "0% brokerage flats in Chandivali",
+      "Central Mumbai real estate Chandivali"
+    ]
   },
   {
     "id": "kanjurmarg",
@@ -1599,7 +3978,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹21.0k/sq.ft",
-    "description": "Prime Kanjurmarg corridor in Mumbai featuring verified residential towers, high rental yields, and 9.1% annual capital appreciation."
+    "description": "Prime Kanjurmarg corridor in Mumbai featuring verified residential towers, high rental yields, and 9.1% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Kanjurmarg",
+      "flats in Kanjurmarg Mumbai",
+      "apartments in Kanjurmarg Mumbai",
+      "properties in Kanjurmarg Mumbai",
+      "new launch projects in Kanjurmarg",
+      "ready to move flats in Kanjurmarg",
+      "under construction projects in Kanjurmarg",
+      "1 BHK flats in Kanjurmarg",
+      "2 BHK flats in Kanjurmarg Mumbai",
+      "3 BHK flats in Kanjurmarg Mumbai",
+      "4 BHK luxury flats in Kanjurmarg",
+      "Kanjurmarg real estate price per sq ft",
+      "best residential projects in Kanjurmarg",
+      "MahaRERA verified projects in Kanjurmarg",
+      "buy directly from builder Kanjurmarg",
+      "0% brokerage flats in Kanjurmarg",
+      "Central Mumbai real estate Kanjurmarg"
+    ]
   },
   {
     "id": "mulund-west",
@@ -1615,7 +4013,37 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹23.5k/sq.ft",
-    "description": "Prime Mulund West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Mulund West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "microMarkets": [
+      "LBS Marg Mulund",
+      "Johnson & Johnson Corridor",
+      "R Mall",
+      "Eastern Express Highway"
+    ],
+    "seoKeywords": [
+      "flats in Mulund West",
+      "flats in Mulund West Mumbai",
+      "apartments in Mulund West Mumbai",
+      "properties in Mulund West Mumbai",
+      "new launch projects in Mulund West",
+      "ready to move flats in Mulund West",
+      "under construction projects in Mulund West",
+      "1 BHK flats in Mulund West",
+      "2 BHK flats in Mulund West Mumbai",
+      "3 BHK flats in Mulund West Mumbai",
+      "4 BHK luxury flats in Mulund West",
+      "Mulund West real estate price per sq ft",
+      "best residential projects in Mulund West",
+      "MahaRERA verified projects in Mulund West",
+      "buy directly from builder Mulund West",
+      "0% brokerage flats in Mulund West",
+      "Central Mumbai real estate Mulund West",
+      "flats near LBS Marg Mulund",
+      "LBS Marg Mulund Mumbai properties",
+      "flats near Johnson & Johnson Corridor",
+      "Johnson & Johnson Corridor Mumbai properties",
+      "flats near R Mall"
+    ]
   },
   {
     "id": "vikhroli-east",
@@ -1631,7 +4059,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹25.5k/sq.ft",
-    "description": "Prime Vikhroli East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation."
+    "description": "Prime Vikhroli East corridor in Mumbai featuring verified residential towers, high rental yields, and 8.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Vikhroli East",
+      "flats in Vikhroli East Mumbai",
+      "apartments in Vikhroli East Mumbai",
+      "properties in Vikhroli East Mumbai",
+      "new launch projects in Vikhroli East",
+      "ready to move flats in Vikhroli East",
+      "under construction projects in Vikhroli East",
+      "1 BHK flats in Vikhroli East",
+      "2 BHK flats in Vikhroli East Mumbai",
+      "3 BHK flats in Vikhroli East Mumbai",
+      "4 BHK luxury flats in Vikhroli East",
+      "Vikhroli East real estate price per sq ft",
+      "best residential projects in Vikhroli East",
+      "MahaRERA verified projects in Vikhroli East",
+      "buy directly from builder Vikhroli East",
+      "0% brokerage flats in Vikhroli East",
+      "Central Mumbai real estate Vikhroli East"
+    ]
   },
   {
     "id": "chembur",
@@ -1647,7 +4094,38 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹26.5k/sq.ft",
-    "description": "Prime Chembur corridor in Mumbai featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation."
+    "description": "Prime Chembur corridor in Mumbai featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation.",
+    "microMarkets": [
+      "Chembur Gymkhana",
+      "Diamond Garden",
+      "Sindhi Society",
+      "Sion-Trombay Road",
+      "Eastern Express Highway"
+    ],
+    "seoKeywords": [
+      "flats in Chembur",
+      "flats in Chembur Mumbai",
+      "apartments in Chembur Mumbai",
+      "properties in Chembur Mumbai",
+      "new launch projects in Chembur",
+      "ready to move flats in Chembur",
+      "under construction projects in Chembur",
+      "1 BHK flats in Chembur",
+      "2 BHK flats in Chembur Mumbai",
+      "3 BHK flats in Chembur Mumbai",
+      "4 BHK luxury flats in Chembur",
+      "Chembur real estate price per sq ft",
+      "best residential projects in Chembur",
+      "MahaRERA verified projects in Chembur",
+      "buy directly from builder Chembur",
+      "0% brokerage flats in Chembur",
+      "Central Mumbai real estate Chembur",
+      "flats near Chembur Gymkhana",
+      "Chembur Gymkhana Mumbai properties",
+      "flats near Diamond Garden",
+      "Diamond Garden Mumbai properties",
+      "flats near Sindhi Society"
+    ]
   },
   {
     "id": "bhandup-west",
@@ -1663,7 +4141,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹19.5k/sq.ft",
-    "description": "Prime Bhandup West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Bhandup West corridor in Mumbai featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Bhandup West",
+      "flats in Bhandup West Mumbai",
+      "apartments in Bhandup West Mumbai",
+      "properties in Bhandup West Mumbai",
+      "new launch projects in Bhandup West",
+      "ready to move flats in Bhandup West",
+      "under construction projects in Bhandup West",
+      "1 BHK flats in Bhandup West",
+      "2 BHK flats in Bhandup West Mumbai",
+      "3 BHK flats in Bhandup West Mumbai",
+      "4 BHK luxury flats in Bhandup West",
+      "Bhandup West real estate price per sq ft",
+      "best residential projects in Bhandup West",
+      "MahaRERA verified projects in Bhandup West",
+      "buy directly from builder Bhandup West",
+      "0% brokerage flats in Bhandup West",
+      "Central Mumbai real estate Bhandup West"
+    ]
   },
   {
     "id": "worli",
@@ -1679,7 +4176,38 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹52.0k/sq.ft",
-    "description": "Prime Worli corridor in Mumbai featuring verified residential towers, high rental yields, and 9.6% annual capital appreciation."
+    "description": "Prime Worli corridor in Mumbai featuring verified residential towers, high rental yields, and 9.6% annual capital appreciation.",
+    "microMarkets": [
+      "Worli Sea Face",
+      "Annie Besant Road",
+      "Mumbai Coastal Road",
+      "Bandra-Worli Sea Link",
+      "Upper Worli"
+    ],
+    "seoKeywords": [
+      "flats in Worli",
+      "flats in Worli Mumbai",
+      "apartments in Worli Mumbai",
+      "properties in Worli Mumbai",
+      "new launch projects in Worli",
+      "ready to move flats in Worli",
+      "under construction projects in Worli",
+      "1 BHK flats in Worli",
+      "2 BHK flats in Worli Mumbai",
+      "3 BHK flats in Worli Mumbai",
+      "4 BHK luxury flats in Worli",
+      "Worli real estate price per sq ft",
+      "best residential projects in Worli",
+      "MahaRERA verified projects in Worli",
+      "buy directly from builder Worli",
+      "0% brokerage flats in Worli",
+      "South Mumbai real estate Worli",
+      "flats near Worli Sea Face",
+      "Worli Sea Face Mumbai properties",
+      "flats near Annie Besant Road",
+      "Annie Besant Road Mumbai properties",
+      "flats near Mumbai Coastal Road"
+    ]
   },
   {
     "id": "mahalaxmi",
@@ -1695,7 +4223,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹48.0k/sq.ft",
-    "description": "Prime Mahalaxmi corridor in Mumbai featuring verified residential towers, high rental yields, and 9.2% annual capital appreciation."
+    "description": "Prime Mahalaxmi corridor in Mumbai featuring verified residential towers, high rental yields, and 9.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Mahalaxmi",
+      "flats in Mahalaxmi Mumbai",
+      "apartments in Mahalaxmi Mumbai",
+      "properties in Mahalaxmi Mumbai",
+      "new launch projects in Mahalaxmi",
+      "ready to move flats in Mahalaxmi",
+      "under construction projects in Mahalaxmi",
+      "1 BHK flats in Mahalaxmi",
+      "2 BHK flats in Mahalaxmi Mumbai",
+      "3 BHK flats in Mahalaxmi Mumbai",
+      "4 BHK luxury flats in Mahalaxmi",
+      "Mahalaxmi real estate price per sq ft",
+      "best residential projects in Mahalaxmi",
+      "MahaRERA verified projects in Mahalaxmi",
+      "buy directly from builder Mahalaxmi",
+      "0% brokerage flats in Mahalaxmi",
+      "South Mumbai real estate Mahalaxmi"
+    ]
   },
   {
     "id": "wadala",
@@ -1711,7 +4258,37 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹26.0k/sq.ft",
-    "description": "Prime Wadala corridor in Mumbai featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation."
+    "description": "Prime Wadala corridor in Mumbai featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation.",
+    "microMarkets": [
+      "Wadala Truck Terminal",
+      "BPT Colony",
+      "Eastern Freeway",
+      "Monorail Corridor"
+    ],
+    "seoKeywords": [
+      "flats in Wadala",
+      "flats in Wadala Mumbai",
+      "apartments in Wadala Mumbai",
+      "properties in Wadala Mumbai",
+      "new launch projects in Wadala",
+      "ready to move flats in Wadala",
+      "under construction projects in Wadala",
+      "1 BHK flats in Wadala",
+      "2 BHK flats in Wadala Mumbai",
+      "3 BHK flats in Wadala Mumbai",
+      "4 BHK luxury flats in Wadala",
+      "Wadala real estate price per sq ft",
+      "best residential projects in Wadala",
+      "MahaRERA verified projects in Wadala",
+      "buy directly from builder Wadala",
+      "0% brokerage flats in Wadala",
+      "South Mumbai real estate Wadala",
+      "flats near Wadala Truck Terminal",
+      "Wadala Truck Terminal Mumbai properties",
+      "flats near BPT Colony",
+      "BPT Colony Mumbai properties",
+      "flats near Eastern Freeway"
+    ]
   },
   {
     "id": "sewri",
@@ -1727,7 +4304,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹36.0k/sq.ft",
-    "description": "Prime Sewri corridor in Mumbai featuring verified residential towers, high rental yields, and 9.5% annual capital appreciation."
+    "description": "Prime Sewri corridor in Mumbai featuring verified residential towers, high rental yields, and 9.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Sewri",
+      "flats in Sewri Mumbai",
+      "apartments in Sewri Mumbai",
+      "properties in Sewri Mumbai",
+      "new launch projects in Sewri",
+      "ready to move flats in Sewri",
+      "under construction projects in Sewri",
+      "1 BHK flats in Sewri",
+      "2 BHK flats in Sewri Mumbai",
+      "3 BHK flats in Sewri Mumbai",
+      "4 BHK luxury flats in Sewri",
+      "Sewri real estate price per sq ft",
+      "best residential projects in Sewri",
+      "MahaRERA verified projects in Sewri",
+      "buy directly from builder Sewri",
+      "0% brokerage flats in Sewri",
+      "South Mumbai real estate Sewri"
+    ]
   },
   {
     "id": "marine-drive",
@@ -1743,7 +4339,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹75.0k/sq.ft",
-    "description": "Prime Marine Drive corridor in Mumbai featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation."
+    "description": "Prime Marine Drive corridor in Mumbai featuring verified residential towers, high rental yields, and 7.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Marine Drive",
+      "flats in Marine Drive Mumbai",
+      "apartments in Marine Drive Mumbai",
+      "properties in Marine Drive Mumbai",
+      "new launch projects in Marine Drive",
+      "ready to move flats in Marine Drive",
+      "under construction projects in Marine Drive",
+      "1 BHK flats in Marine Drive",
+      "2 BHK flats in Marine Drive Mumbai",
+      "3 BHK flats in Marine Drive Mumbai",
+      "4 BHK luxury flats in Marine Drive",
+      "Marine Drive real estate price per sq ft",
+      "best residential projects in Marine Drive",
+      "MahaRERA verified projects in Marine Drive",
+      "buy directly from builder Marine Drive",
+      "0% brokerage flats in Marine Drive",
+      "South Mumbai real estate Marine Drive"
+    ]
   },
   {
     "id": "altamount-road",
@@ -1759,7 +4374,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹95.0k/sq.ft",
-    "description": "Prime Altamount Road corridor in Mumbai featuring verified residential towers, high rental yields, and 7.2% annual capital appreciation."
+    "description": "Prime Altamount Road corridor in Mumbai featuring verified residential towers, high rental yields, and 7.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Altamount Road",
+      "flats in Altamount Road Mumbai",
+      "apartments in Altamount Road Mumbai",
+      "properties in Altamount Road Mumbai",
+      "new launch projects in Altamount Road",
+      "ready to move flats in Altamount Road",
+      "under construction projects in Altamount Road",
+      "1 BHK flats in Altamount Road",
+      "2 BHK flats in Altamount Road Mumbai",
+      "3 BHK flats in Altamount Road Mumbai",
+      "4 BHK luxury flats in Altamount Road",
+      "Altamount Road real estate price per sq ft",
+      "best residential projects in Altamount Road",
+      "MahaRERA verified projects in Altamount Road",
+      "buy directly from builder Altamount Road",
+      "0% brokerage flats in Altamount Road",
+      "South Mumbai real estate Altamount Road"
+    ]
   },
   {
     "id": "kolshet-road",
@@ -1775,7 +4409,37 @@ export const LOCATIONS: Locality[] = [
     "count": 5,
     "image": "/images/localities/default-locality.svg",
     "price": "₹14.5k/sq.ft",
-    "description": "Prime Kolshet Road corridor in Thane featuring verified residential towers, high rental yields, and 8.7% annual capital appreciation."
+    "description": "Prime Kolshet Road corridor in Thane featuring verified residential towers, high rental yields, and 8.7% annual capital appreciation.",
+    "microMarkets": [
+      "Kolshet Creek",
+      "Lodha Amara Corridor",
+      "Kalpataru Parkcity",
+      "Thane West"
+    ],
+    "seoKeywords": [
+      "flats in Kolshet Road",
+      "flats in Kolshet Road Thane",
+      "apartments in Kolshet Road Thane",
+      "properties in Kolshet Road Thane",
+      "new launch projects in Kolshet Road",
+      "ready to move flats in Kolshet Road",
+      "under construction projects in Kolshet Road",
+      "1 BHK flats in Kolshet Road",
+      "2 BHK flats in Kolshet Road Thane",
+      "3 BHK flats in Kolshet Road Thane",
+      "4 BHK luxury flats in Kolshet Road",
+      "Kolshet Road real estate price per sq ft",
+      "best residential projects in Kolshet Road",
+      "MahaRERA verified projects in Kolshet Road",
+      "buy directly from builder Kolshet Road",
+      "0% brokerage flats in Kolshet Road",
+      "Thane West real estate Kolshet Road",
+      "flats near Kolshet Creek",
+      "Kolshet Creek Thane properties",
+      "flats near Lodha Amara Corridor",
+      "Lodha Amara Corridor Thane properties",
+      "flats near Kalpataru Parkcity"
+    ]
   },
   {
     "id": "pokhran-road",
@@ -1791,7 +4455,38 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹20.5k/sq.ft",
-    "description": "Prime Pokhran Road corridor in Thane featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation."
+    "description": "Prime Pokhran Road corridor in Thane featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation.",
+    "microMarkets": [
+      "Pokhran Road 1",
+      "Pokhran Road 2",
+      "Yeoor Hills View",
+      "Upvan Lake",
+      "Vasant Vihar"
+    ],
+    "seoKeywords": [
+      "flats in Pokhran Road",
+      "flats in Pokhran Road Thane",
+      "apartments in Pokhran Road Thane",
+      "properties in Pokhran Road Thane",
+      "new launch projects in Pokhran Road",
+      "ready to move flats in Pokhran Road",
+      "under construction projects in Pokhran Road",
+      "1 BHK flats in Pokhran Road",
+      "2 BHK flats in Pokhran Road Thane",
+      "3 BHK flats in Pokhran Road Thane",
+      "4 BHK luxury flats in Pokhran Road",
+      "Pokhran Road real estate price per sq ft",
+      "best residential projects in Pokhran Road",
+      "MahaRERA verified projects in Pokhran Road",
+      "buy directly from builder Pokhran Road",
+      "0% brokerage flats in Pokhran Road",
+      "Thane West real estate Pokhran Road",
+      "flats near Pokhran Road 1",
+      "Pokhran Road 1 Thane properties",
+      "flats near Pokhran Road 2",
+      "Pokhran Road 2 Thane properties",
+      "flats near Yeoor Hills View"
+    ]
   },
   {
     "id": "ghodbunder-road",
@@ -1807,7 +4502,38 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹12.8k/sq.ft",
-    "description": "Prime Ghodbunder Road corridor in Thane featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Ghodbunder Road corridor in Thane featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "microMarkets": [
+      "Kasarvadavali",
+      "Owale",
+      "Waghbil",
+      "Anand Nagar",
+      "Thane Metro Line 4"
+    ],
+    "seoKeywords": [
+      "flats in Ghodbunder Road",
+      "flats in Ghodbunder Road Thane",
+      "apartments in Ghodbunder Road Thane",
+      "properties in Ghodbunder Road Thane",
+      "new launch projects in Ghodbunder Road",
+      "ready to move flats in Ghodbunder Road",
+      "under construction projects in Ghodbunder Road",
+      "1 BHK flats in Ghodbunder Road",
+      "2 BHK flats in Ghodbunder Road Thane",
+      "3 BHK flats in Ghodbunder Road Thane",
+      "4 BHK luxury flats in Ghodbunder Road",
+      "Ghodbunder Road real estate price per sq ft",
+      "best residential projects in Ghodbunder Road",
+      "MahaRERA verified projects in Ghodbunder Road",
+      "buy directly from builder Ghodbunder Road",
+      "0% brokerage flats in Ghodbunder Road",
+      "Thane West real estate Ghodbunder Road",
+      "flats near Kasarvadavali",
+      "Kasarvadavali Thane properties",
+      "flats near Owale",
+      "Owale Thane properties",
+      "flats near Waghbil"
+    ]
   },
   {
     "id": "majiwada",
@@ -1823,7 +4549,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹16.2k/sq.ft",
-    "description": "Prime Majiwada corridor in Thane featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation."
+    "description": "Prime Majiwada corridor in Thane featuring verified residential towers, high rental yields, and 8.4% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Majiwada",
+      "flats in Majiwada Thane",
+      "apartments in Majiwada Thane",
+      "properties in Majiwada Thane",
+      "new launch projects in Majiwada",
+      "ready to move flats in Majiwada",
+      "under construction projects in Majiwada",
+      "1 BHK flats in Majiwada",
+      "2 BHK flats in Majiwada Thane",
+      "3 BHK flats in Majiwada Thane",
+      "4 BHK luxury flats in Majiwada",
+      "Majiwada real estate price per sq ft",
+      "best residential projects in Majiwada",
+      "MahaRERA verified projects in Majiwada",
+      "buy directly from builder Majiwada",
+      "0% brokerage flats in Majiwada",
+      "Thane West real estate Majiwada"
+    ]
   },
   {
     "id": "balkum",
@@ -1839,7 +4584,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹13.2k/sq.ft",
-    "description": "Prime Balkum corridor in Thane featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation."
+    "description": "Prime Balkum corridor in Thane featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Balkum",
+      "flats in Balkum Thane",
+      "apartments in Balkum Thane",
+      "properties in Balkum Thane",
+      "new launch projects in Balkum",
+      "ready to move flats in Balkum",
+      "under construction projects in Balkum",
+      "1 BHK flats in Balkum",
+      "2 BHK flats in Balkum Thane",
+      "3 BHK flats in Balkum Thane",
+      "4 BHK luxury flats in Balkum",
+      "Balkum real estate price per sq ft",
+      "best residential projects in Balkum",
+      "MahaRERA verified projects in Balkum",
+      "buy directly from builder Balkum",
+      "0% brokerage flats in Balkum",
+      "Thane West real estate Balkum"
+    ]
   },
   {
     "id": "manpada-thane",
@@ -1855,7 +4619,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹15.5k/sq.ft",
-    "description": "Prime Manpada corridor in Thane featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Manpada corridor in Thane featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Manpada",
+      "flats in Manpada Thane",
+      "apartments in Manpada Thane",
+      "properties in Manpada Thane",
+      "new launch projects in Manpada",
+      "ready to move flats in Manpada",
+      "under construction projects in Manpada",
+      "1 BHK flats in Manpada",
+      "2 BHK flats in Manpada Thane",
+      "3 BHK flats in Manpada Thane",
+      "4 BHK luxury flats in Manpada",
+      "Manpada real estate price per sq ft",
+      "best residential projects in Manpada",
+      "MahaRERA verified projects in Manpada",
+      "buy directly from builder Manpada",
+      "0% brokerage flats in Manpada",
+      "Thane West real estate Manpada"
+    ]
   },
   {
     "id": "hiranandani-estate",
@@ -1871,7 +4654,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹17.5k/sq.ft",
-    "description": "Prime Hiranandani Estate corridor in Thane featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation."
+    "description": "Prime Hiranandani Estate corridor in Thane featuring verified residential towers, high rental yields, and 8.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Hiranandani Estate",
+      "flats in Hiranandani Estate Thane",
+      "apartments in Hiranandani Estate Thane",
+      "properties in Hiranandani Estate Thane",
+      "new launch projects in Hiranandani Estate",
+      "ready to move flats in Hiranandani Estate",
+      "under construction projects in Hiranandani Estate",
+      "1 BHK flats in Hiranandani Estate",
+      "2 BHK flats in Hiranandani Estate Thane",
+      "3 BHK flats in Hiranandani Estate Thane",
+      "4 BHK luxury flats in Hiranandani Estate",
+      "Hiranandani Estate real estate price per sq ft",
+      "best residential projects in Hiranandani Estate",
+      "MahaRERA verified projects in Hiranandani Estate",
+      "buy directly from builder Hiranandani Estate",
+      "0% brokerage flats in Hiranandani Estate",
+      "Thane West real estate Hiranandani Estate"
+    ]
   },
   {
     "id": "thane-west",
@@ -1887,7 +4689,39 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹16.5k/sq.ft",
-    "description": "Prime Thane West corridor in Thane featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation."
+    "description": "Prime Thane West corridor in Thane featuring verified residential towers, high rental yields, and 8.3% annual capital appreciation.",
+    "microMarkets": [
+      "Ghodbunder Road",
+      "Pokhran Road 1 & 2",
+      "Majiwada",
+      "Kolshet Road",
+      "Hiranandani Estate",
+      "Viviana Mall"
+    ],
+    "seoKeywords": [
+      "flats in Thane West",
+      "flats in Thane West Thane",
+      "apartments in Thane West Thane",
+      "properties in Thane West Thane",
+      "new launch projects in Thane West",
+      "ready to move flats in Thane West",
+      "under construction projects in Thane West",
+      "1 BHK flats in Thane West",
+      "2 BHK flats in Thane West Thane",
+      "3 BHK flats in Thane West Thane",
+      "4 BHK luxury flats in Thane West",
+      "Thane West real estate price per sq ft",
+      "best residential projects in Thane West",
+      "MahaRERA verified projects in Thane West",
+      "buy directly from builder Thane West",
+      "0% brokerage flats in Thane West",
+      "Thane West real estate Thane West",
+      "flats near Ghodbunder Road",
+      "Ghodbunder Road Thane properties",
+      "flats near Pokhran Road 1 & 2",
+      "Pokhran Road 1 & 2 Thane properties",
+      "flats near Majiwada"
+    ]
   },
   {
     "id": "upper-thane",
@@ -1903,7 +4737,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹7.5k/sq.ft",
-    "description": "Prime Upper Thane corridor in Thane featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation."
+    "description": "Prime Upper Thane corridor in Thane featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Upper Thane",
+      "flats in Upper Thane Thane",
+      "apartments in Upper Thane Thane",
+      "properties in Upper Thane Thane",
+      "new launch projects in Upper Thane",
+      "ready to move flats in Upper Thane",
+      "under construction projects in Upper Thane",
+      "1 BHK flats in Upper Thane",
+      "2 BHK flats in Upper Thane Thane",
+      "3 BHK flats in Upper Thane Thane",
+      "4 BHK luxury flats in Upper Thane",
+      "Upper Thane real estate price per sq ft",
+      "best residential projects in Upper Thane",
+      "MahaRERA verified projects in Upper Thane",
+      "buy directly from builder Upper Thane",
+      "0% brokerage flats in Upper Thane",
+      "Thane Extension real estate Upper Thane"
+    ]
   },
   {
     "id": "kalyan-shilphata",
@@ -1919,7 +4772,26 @@ export const LOCATIONS: Locality[] = [
     "count": 0,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.8k/sq.ft",
-    "description": "Prime Kalyan-Shilphata corridor in Thane featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation."
+    "description": "Prime Kalyan-Shilphata corridor in Thane featuring verified residential towers, high rental yields, and 8.9% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Kalyan-Shilphata",
+      "flats in Kalyan-Shilphata Thane",
+      "apartments in Kalyan-Shilphata Thane",
+      "properties in Kalyan-Shilphata Thane",
+      "new launch projects in Kalyan-Shilphata",
+      "ready to move flats in Kalyan-Shilphata",
+      "under construction projects in Kalyan-Shilphata",
+      "1 BHK flats in Kalyan-Shilphata",
+      "2 BHK flats in Kalyan-Shilphata Thane",
+      "3 BHK flats in Kalyan-Shilphata Thane",
+      "4 BHK luxury flats in Kalyan-Shilphata",
+      "Kalyan-Shilphata real estate price per sq ft",
+      "best residential projects in Kalyan-Shilphata",
+      "MahaRERA verified projects in Kalyan-Shilphata",
+      "buy directly from builder Kalyan-Shilphata",
+      "0% brokerage flats in Kalyan-Shilphata",
+      "Thane Extension real estate Kalyan-Shilphata"
+    ]
   },
   {
     "id": "panvel",
@@ -1935,7 +4807,38 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹8.2k/sq.ft",
-    "description": "Prime Panvel corridor in Navi Mumbai featuring verified residential towers, high rental yields, and 9.4% annual capital appreciation."
+    "description": "Prime Panvel corridor in Navi Mumbai featuring verified residential towers, high rental yields, and 9.4% annual capital appreciation.",
+    "microMarkets": [
+      "New Panvel",
+      "Navi Mumbai International Airport",
+      "Atal Setu MTHL",
+      "Khandeshwar",
+      "Palaspe Phata"
+    ],
+    "seoKeywords": [
+      "flats in Panvel",
+      "flats in Panvel Navi Mumbai",
+      "apartments in Panvel Navi Mumbai",
+      "properties in Panvel Navi Mumbai",
+      "new launch projects in Panvel",
+      "ready to move flats in Panvel",
+      "under construction projects in Panvel",
+      "1 BHK flats in Panvel",
+      "2 BHK flats in Panvel Navi Mumbai",
+      "3 BHK flats in Panvel Navi Mumbai",
+      "4 BHK luxury flats in Panvel",
+      "Panvel real estate price per sq ft",
+      "best residential projects in Panvel",
+      "MahaRERA verified projects in Panvel",
+      "buy directly from builder Panvel",
+      "0% brokerage flats in Panvel",
+      "Navi Mumbai real estate Panvel",
+      "flats near New Panvel",
+      "New Panvel Navi Mumbai properties",
+      "flats near Navi Mumbai International Airport",
+      "Navi Mumbai International Airport Navi Mumbai properties",
+      "flats near Atal Setu MTHL"
+    ]
   },
   {
     "id": "navi-mumbai",
@@ -1951,7 +4854,40 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹12.5k/sq.ft",
-    "description": "Prime Navi Mumbai corridor in Navi Mumbai featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation."
+    "description": "Prime Navi Mumbai corridor in Navi Mumbai featuring verified residential towers, high rental yields, and 8.8% annual capital appreciation.",
+    "microMarkets": [
+      "Vashi",
+      "Nerul",
+      "Kharghar",
+      "Palm Beach Road",
+      "Seawoods",
+      "Ulwe",
+      "Airoli"
+    ],
+    "seoKeywords": [
+      "flats in Navi Mumbai",
+      "flats in Navi Mumbai Navi Mumbai",
+      "apartments in Navi Mumbai Navi Mumbai",
+      "properties in Navi Mumbai Navi Mumbai",
+      "new launch projects in Navi Mumbai",
+      "ready to move flats in Navi Mumbai",
+      "under construction projects in Navi Mumbai",
+      "1 BHK flats in Navi Mumbai",
+      "2 BHK flats in Navi Mumbai Navi Mumbai",
+      "3 BHK flats in Navi Mumbai Navi Mumbai",
+      "4 BHK luxury flats in Navi Mumbai",
+      "Navi Mumbai real estate price per sq ft",
+      "best residential projects in Navi Mumbai",
+      "MahaRERA verified projects in Navi Mumbai",
+      "buy directly from builder Navi Mumbai",
+      "0% brokerage flats in Navi Mumbai",
+      "Navi Mumbai real estate Navi Mumbai",
+      "flats near Vashi",
+      "Vashi Navi Mumbai properties",
+      "flats near Nerul",
+      "Nerul Navi Mumbai properties",
+      "flats near Kharghar"
+    ]
   },
   {
     "id": "khandala",
@@ -1967,7 +4903,26 @@ export const LOCATIONS: Locality[] = [
     "count": 7,
     "image": "/images/localities/default-locality.svg",
     "price": "₹12.0k/sq.ft",
-    "description": "Prime Khandala corridor in Lonavala featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Khandala corridor in Lonavala featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Khandala",
+      "flats in Khandala Lonavala",
+      "apartments in Khandala Lonavala",
+      "properties in Khandala Lonavala",
+      "new launch projects in Khandala",
+      "ready to move flats in Khandala",
+      "under construction projects in Khandala",
+      "1 BHK flats in Khandala",
+      "2 BHK flats in Khandala Lonavala",
+      "3 BHK flats in Khandala Lonavala",
+      "4 BHK luxury flats in Khandala",
+      "Khandala real estate price per sq ft",
+      "best residential projects in Khandala",
+      "MahaRERA verified projects in Khandala",
+      "buy directly from builder Khandala",
+      "0% brokerage flats in Khandala",
+      "Lonavala & Khandala real estate Khandala"
+    ]
   },
   {
     "id": "kunegaon",
@@ -1983,7 +4938,26 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/default-locality.svg",
     "price": "₹13.5k/sq.ft",
-    "description": "Prime Kunegaon corridor in Lonavala featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation."
+    "description": "Prime Kunegaon corridor in Lonavala featuring verified residential towers, high rental yields, and 8.2% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Kunegaon",
+      "flats in Kunegaon Lonavala",
+      "apartments in Kunegaon Lonavala",
+      "properties in Kunegaon Lonavala",
+      "new launch projects in Kunegaon",
+      "ready to move flats in Kunegaon",
+      "under construction projects in Kunegaon",
+      "1 BHK flats in Kunegaon",
+      "2 BHK flats in Kunegaon Lonavala",
+      "3 BHK flats in Kunegaon Lonavala",
+      "4 BHK luxury flats in Kunegaon",
+      "Kunegaon real estate price per sq ft",
+      "best residential projects in Kunegaon",
+      "MahaRERA verified projects in Kunegaon",
+      "buy directly from builder Kunegaon",
+      "0% brokerage flats in Kunegaon",
+      "Lonavala & Khandala real estate Kunegaon"
+    ]
   },
   {
     "id": "khalapur",
@@ -1999,7 +4973,26 @@ export const LOCATIONS: Locality[] = [
     "count": 2,
     "image": "/images/localities/default-locality.svg",
     "price": "₹5.2k/sq.ft",
-    "description": "Prime Khalapur corridor in Lonavala featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation."
+    "description": "Prime Khalapur corridor in Lonavala featuring verified residential towers, high rental yields, and 8.0% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Khalapur",
+      "flats in Khalapur Lonavala",
+      "apartments in Khalapur Lonavala",
+      "properties in Khalapur Lonavala",
+      "new launch projects in Khalapur",
+      "ready to move flats in Khalapur",
+      "under construction projects in Khalapur",
+      "1 BHK flats in Khalapur",
+      "2 BHK flats in Khalapur Lonavala",
+      "3 BHK flats in Khalapur Lonavala",
+      "4 BHK luxury flats in Khalapur",
+      "Khalapur real estate price per sq ft",
+      "best residential projects in Khalapur",
+      "MahaRERA verified projects in Khalapur",
+      "buy directly from builder Khalapur",
+      "0% brokerage flats in Khalapur",
+      "Lonavala & Khandala real estate Khalapur"
+    ]
   },
   {
     "id": "khopoli-foothills",
@@ -2015,7 +5008,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹5.5k/sq.ft",
-    "description": "Prime Khopoli Foothills corridor in Lonavala featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation."
+    "description": "Prime Khopoli Foothills corridor in Lonavala featuring verified residential towers, high rental yields, and 7.6% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Khopoli Foothills",
+      "flats in Khopoli Foothills Lonavala",
+      "apartments in Khopoli Foothills Lonavala",
+      "properties in Khopoli Foothills Lonavala",
+      "new launch projects in Khopoli Foothills",
+      "ready to move flats in Khopoli Foothills",
+      "under construction projects in Khopoli Foothills",
+      "1 BHK flats in Khopoli Foothills",
+      "2 BHK flats in Khopoli Foothills Lonavala",
+      "3 BHK flats in Khopoli Foothills Lonavala",
+      "4 BHK luxury flats in Khopoli Foothills",
+      "Khopoli Foothills real estate price per sq ft",
+      "best residential projects in Khopoli Foothills",
+      "MahaRERA verified projects in Khopoli Foothills",
+      "buy directly from builder Khopoli Foothills",
+      "0% brokerage flats in Khopoli Foothills",
+      "Lonavala & Khandala real estate Khopoli Foothills"
+    ]
   },
   {
     "id": "gahunje",
@@ -2031,7 +5043,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹6.5k/sq.ft",
-    "description": "Prime Gahunje corridor in Lonavala featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation."
+    "description": "Prime Gahunje corridor in Lonavala featuring verified residential towers, high rental yields, and 7.9% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Gahunje",
+      "flats in Gahunje Lonavala",
+      "apartments in Gahunje Lonavala",
+      "properties in Gahunje Lonavala",
+      "new launch projects in Gahunje",
+      "ready to move flats in Gahunje",
+      "under construction projects in Gahunje",
+      "1 BHK flats in Gahunje",
+      "2 BHK flats in Gahunje Lonavala",
+      "3 BHK flats in Gahunje Lonavala",
+      "4 BHK luxury flats in Gahunje",
+      "Gahunje real estate price per sq ft",
+      "best residential projects in Gahunje",
+      "MahaRERA verified projects in Gahunje",
+      "buy directly from builder Gahunje",
+      "0% brokerage flats in Gahunje",
+      "Lonavala & Khandala real estate Gahunje"
+    ]
   },
   {
     "id": "mandwa",
@@ -2047,7 +5078,26 @@ export const LOCATIONS: Locality[] = [
     "count": 4,
     "image": "/images/localities/default-locality.svg",
     "price": "₹18.0k/sq.ft",
-    "description": "Prime Mandwa Jetty Corridor corridor in Alibaug featuring verified residential towers, high rental yields, and 9.5% annual capital appreciation."
+    "description": "Prime Mandwa Jetty Corridor corridor in Alibaug featuring verified residential towers, high rental yields, and 9.5% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Mandwa Jetty Corridor",
+      "flats in Mandwa Jetty Corridor Alibaug",
+      "apartments in Mandwa Jetty Corridor Alibaug",
+      "properties in Mandwa Jetty Corridor Alibaug",
+      "new launch projects in Mandwa Jetty Corridor",
+      "ready to move flats in Mandwa Jetty Corridor",
+      "under construction projects in Mandwa Jetty Corridor",
+      "1 BHK flats in Mandwa Jetty Corridor",
+      "2 BHK flats in Mandwa Jetty Corridor Alibaug",
+      "3 BHK flats in Mandwa Jetty Corridor Alibaug",
+      "4 BHK luxury flats in Mandwa Jetty Corridor",
+      "Mandwa Jetty Corridor real estate price per sq ft",
+      "best residential projects in Mandwa Jetty Corridor",
+      "MahaRERA verified projects in Mandwa Jetty Corridor",
+      "buy directly from builder Mandwa Jetty Corridor",
+      "0% brokerage flats in Mandwa Jetty Corridor",
+      "Coastal Alibaug real estate Mandwa Jetty Corridor"
+    ]
   },
   {
     "id": "awas-beach",
@@ -2063,7 +5113,26 @@ export const LOCATIONS: Locality[] = [
     "count": 3,
     "image": "/images/localities/default-locality.svg",
     "price": "₹16.0k/sq.ft",
-    "description": "Prime Awas Beach corridor in Alibaug featuring verified residential towers, high rental yields, and 9.1% annual capital appreciation."
+    "description": "Prime Awas Beach corridor in Alibaug featuring verified residential towers, high rental yields, and 9.1% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Awas Beach",
+      "flats in Awas Beach Alibaug",
+      "apartments in Awas Beach Alibaug",
+      "properties in Awas Beach Alibaug",
+      "new launch projects in Awas Beach",
+      "ready to move flats in Awas Beach",
+      "under construction projects in Awas Beach",
+      "1 BHK flats in Awas Beach",
+      "2 BHK flats in Awas Beach Alibaug",
+      "3 BHK flats in Awas Beach Alibaug",
+      "4 BHK luxury flats in Awas Beach",
+      "Awas Beach real estate price per sq ft",
+      "best residential projects in Awas Beach",
+      "MahaRERA verified projects in Awas Beach",
+      "buy directly from builder Awas Beach",
+      "0% brokerage flats in Awas Beach",
+      "Coastal Alibaug real estate Awas Beach"
+    ]
   },
   {
     "id": "shrivardhan-diveagar",
@@ -2079,7 +5148,26 @@ export const LOCATIONS: Locality[] = [
     "count": 1,
     "image": "/images/localities/default-locality.svg",
     "price": "₹4.2k/sq.ft",
-    "description": "Prime Shrivardhan-Diveagar corridor in Alibaug featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation."
+    "description": "Prime Shrivardhan-Diveagar corridor in Alibaug featuring verified residential towers, high rental yields, and 7.8% annual capital appreciation.",
+    "seoKeywords": [
+      "flats in Shrivardhan-Diveagar",
+      "flats in Shrivardhan-Diveagar Alibaug",
+      "apartments in Shrivardhan-Diveagar Alibaug",
+      "properties in Shrivardhan-Diveagar Alibaug",
+      "new launch projects in Shrivardhan-Diveagar",
+      "ready to move flats in Shrivardhan-Diveagar",
+      "under construction projects in Shrivardhan-Diveagar",
+      "1 BHK flats in Shrivardhan-Diveagar",
+      "2 BHK flats in Shrivardhan-Diveagar Alibaug",
+      "3 BHK flats in Shrivardhan-Diveagar Alibaug",
+      "4 BHK luxury flats in Shrivardhan-Diveagar",
+      "Shrivardhan-Diveagar real estate price per sq ft",
+      "best residential projects in Shrivardhan-Diveagar",
+      "MahaRERA verified projects in Shrivardhan-Diveagar",
+      "buy directly from builder Shrivardhan-Diveagar",
+      "0% brokerage flats in Shrivardhan-Diveagar",
+      "Coastal Alibaug real estate Shrivardhan-Diveagar"
+    ]
   },
   {
     "id": "kihim-beach",
@@ -2095,7 +5183,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹14.5k/sq.ft",
     "description": "Prestigious Kihim shoreline corridor known for private beachfront villas and immediate connectivity to Mandwa speedboats.",
     "projectCount": 2,
-    "count": 2
+    "count": 2,
+    "seoKeywords": [
+      "flats in Kihim Beach",
+      "flats in Kihim Beach Alibaug",
+      "apartments in Kihim Beach Alibaug",
+      "properties in Kihim Beach Alibaug",
+      "new launch projects in Kihim Beach",
+      "ready to move flats in Kihim Beach",
+      "under construction projects in Kihim Beach",
+      "1 BHK flats in Kihim Beach",
+      "2 BHK flats in Kihim Beach Alibaug",
+      "3 BHK flats in Kihim Beach Alibaug",
+      "4 BHK luxury flats in Kihim Beach",
+      "Kihim Beach real estate price per sq ft",
+      "best residential projects in Kihim Beach",
+      "MahaRERA verified projects in Kihim Beach",
+      "buy directly from builder Kihim Beach",
+      "0% brokerage flats in Kihim Beach",
+      "Coastal Alibaug real estate Kihim Beach"
+    ]
   },
   {
     "id": "alibaug-town",
@@ -2111,7 +5218,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹9.8k/sq.ft",
     "description": "Commercial and administrative core of Alibaug with verified luxury apartments and coastal residences near Varsoli beach.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Alibaug Town",
+      "flats in Alibaug Town Alibaug",
+      "apartments in Alibaug Town Alibaug",
+      "properties in Alibaug Town Alibaug",
+      "new launch projects in Alibaug Town",
+      "ready to move flats in Alibaug Town",
+      "under construction projects in Alibaug Town",
+      "1 BHK flats in Alibaug Town",
+      "2 BHK flats in Alibaug Town Alibaug",
+      "3 BHK flats in Alibaug Town Alibaug",
+      "4 BHK luxury flats in Alibaug Town",
+      "Alibaug Town real estate price per sq ft",
+      "best residential projects in Alibaug Town",
+      "MahaRERA verified projects in Alibaug Town",
+      "buy directly from builder Alibaug Town",
+      "0% brokerage flats in Alibaug Town",
+      "Coastal Alibaug real estate Alibaug Town"
+    ]
   },
   {
     "id": "sasawane-beach",
@@ -2127,7 +5253,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹18.5k/sq.ft",
     "description": "Ultra-prime coastal strip in Alibaug housing India's top industrialist estates, sculpture gardens, and private helipads.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Sasawane Beach",
+      "flats in Sasawane Beach Alibaug",
+      "apartments in Sasawane Beach Alibaug",
+      "properties in Sasawane Beach Alibaug",
+      "new launch projects in Sasawane Beach",
+      "ready to move flats in Sasawane Beach",
+      "under construction projects in Sasawane Beach",
+      "1 BHK flats in Sasawane Beach",
+      "2 BHK flats in Sasawane Beach Alibaug",
+      "3 BHK flats in Sasawane Beach Alibaug",
+      "4 BHK luxury flats in Sasawane Beach",
+      "Sasawane Beach real estate price per sq ft",
+      "best residential projects in Sasawane Beach",
+      "MahaRERA verified projects in Sasawane Beach",
+      "buy directly from builder Sasawane Beach",
+      "0% brokerage flats in Sasawane Beach",
+      "Coastal Alibaug real estate Sasawane Beach"
+    ]
   },
   {
     "id": "zirad-chondi",
@@ -2143,7 +5288,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹12.5k/sq.ft",
     "description": "The lifestyle heart of Alibaug featuring high-end gourmet delis, art galleries, and secure gated villa estates.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Zirad-Chondi",
+      "flats in Zirad-Chondi Alibaug",
+      "apartments in Zirad-Chondi Alibaug",
+      "properties in Zirad-Chondi Alibaug",
+      "new launch projects in Zirad-Chondi",
+      "ready to move flats in Zirad-Chondi",
+      "under construction projects in Zirad-Chondi",
+      "1 BHK flats in Zirad-Chondi",
+      "2 BHK flats in Zirad-Chondi Alibaug",
+      "3 BHK flats in Zirad-Chondi Alibaug",
+      "4 BHK luxury flats in Zirad-Chondi",
+      "Zirad-Chondi real estate price per sq ft",
+      "best residential projects in Zirad-Chondi",
+      "MahaRERA verified projects in Zirad-Chondi",
+      "buy directly from builder Zirad-Chondi",
+      "0% brokerage flats in Zirad-Chondi",
+      "Coastal Alibaug real estate Zirad-Chondi"
+    ]
   },
   {
     "id": "tungarli-valvan",
@@ -2159,7 +5323,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹11.5k/sq.ft",
     "description": "Tranquil hillside belt overlooking Valvan Dam and Tungarli Lake with premium gated villa enclaves.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Tungarli-Valvan",
+      "flats in Tungarli-Valvan Lonavala",
+      "apartments in Tungarli-Valvan Lonavala",
+      "properties in Tungarli-Valvan Lonavala",
+      "new launch projects in Tungarli-Valvan",
+      "ready to move flats in Tungarli-Valvan",
+      "under construction projects in Tungarli-Valvan",
+      "1 BHK flats in Tungarli-Valvan",
+      "2 BHK flats in Tungarli-Valvan Lonavala",
+      "3 BHK flats in Tungarli-Valvan Lonavala",
+      "4 BHK luxury flats in Tungarli-Valvan",
+      "Tungarli-Valvan real estate price per sq ft",
+      "best residential projects in Tungarli-Valvan",
+      "MahaRERA verified projects in Tungarli-Valvan",
+      "buy directly from builder Tungarli-Valvan",
+      "0% brokerage flats in Tungarli-Valvan",
+      "Scenic Lonavala real estate Tungarli-Valvan"
+    ]
   },
   {
     "id": "lonavala-town",
@@ -2175,7 +5358,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹10.2k/sq.ft",
     "description": "Central Lonavala offering railway connectivity, iconic bakeries, and year-round holiday home rentals.",
     "projectCount": 0,
-    "count": 0
+    "count": 0,
+    "seoKeywords": [
+      "flats in Lonavala Town",
+      "flats in Lonavala Town Lonavala",
+      "apartments in Lonavala Town Lonavala",
+      "properties in Lonavala Town Lonavala",
+      "new launch projects in Lonavala Town",
+      "ready to move flats in Lonavala Town",
+      "under construction projects in Lonavala Town",
+      "1 BHK flats in Lonavala Town",
+      "2 BHK flats in Lonavala Town Lonavala",
+      "3 BHK flats in Lonavala Town Lonavala",
+      "4 BHK luxury flats in Lonavala Town",
+      "Lonavala Town real estate price per sq ft",
+      "best residential projects in Lonavala Town",
+      "MahaRERA verified projects in Lonavala Town",
+      "buy directly from builder Lonavala Town",
+      "0% brokerage flats in Lonavala Town",
+      "Scenic Lonavala real estate Lonavala Town"
+    ]
   },
   {
     "id": "kamshet-lakefront",
@@ -2191,7 +5393,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹8.5k/sq.ft",
     "description": "Picturesque Western Ghats valley between Lonavala and Pune celebrated for paragliding and lake-view second homes.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Kamshet Lakefront",
+      "flats in Kamshet Lakefront Lonavala",
+      "apartments in Kamshet Lakefront Lonavala",
+      "properties in Kamshet Lakefront Lonavala",
+      "new launch projects in Kamshet Lakefront",
+      "ready to move flats in Kamshet Lakefront",
+      "under construction projects in Kamshet Lakefront",
+      "1 BHK flats in Kamshet Lakefront",
+      "2 BHK flats in Kamshet Lakefront Lonavala",
+      "3 BHK flats in Kamshet Lakefront Lonavala",
+      "4 BHK luxury flats in Kamshet Lakefront",
+      "Kamshet Lakefront real estate price per sq ft",
+      "best residential projects in Kamshet Lakefront",
+      "MahaRERA verified projects in Kamshet Lakefront",
+      "buy directly from builder Kamshet Lakefront",
+      "0% brokerage flats in Kamshet Lakefront",
+      "Scenic Lonavala real estate Kamshet Lakefront"
+    ]
   },
   {
     "id": "karjat-central",
@@ -2207,7 +5428,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹5.2k/sq.ft",
     "description": "Core Karjat micro-market with direct suburban local train connectivity to Mumbai CSMT and Panvel link.",
     "projectCount": 4,
-    "count": 4
+    "count": 4,
+    "seoKeywords": [
+      "flats in Karjat Central",
+      "flats in Karjat Central Karjat",
+      "apartments in Karjat Central Karjat",
+      "properties in Karjat Central Karjat",
+      "new launch projects in Karjat Central",
+      "ready to move flats in Karjat Central",
+      "under construction projects in Karjat Central",
+      "1 BHK flats in Karjat Central",
+      "2 BHK flats in Karjat Central Karjat",
+      "3 BHK flats in Karjat Central Karjat",
+      "4 BHK luxury flats in Karjat Central",
+      "Karjat Central real estate price per sq ft",
+      "best residential projects in Karjat Central",
+      "MahaRERA verified projects in Karjat Central",
+      "buy directly from builder Karjat Central",
+      "0% brokerage flats in Karjat Central",
+      "Central Karjat real estate Karjat Central"
+    ]
   },
   {
     "id": "karjat-neral-foothills",
@@ -2223,7 +5463,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹4.8k/sq.ft",
     "description": "Pristine nature enclave at the base of Matheran hill station featuring lush green weekend villas and plotted communities.",
     "projectCount": 2,
-    "count": 2
+    "count": 2,
+    "seoKeywords": [
+      "flats in Karjat-Neral Foothills",
+      "flats in Karjat-Neral Foothills Karjat",
+      "apartments in Karjat-Neral Foothills Karjat",
+      "properties in Karjat-Neral Foothills Karjat",
+      "new launch projects in Karjat-Neral Foothills",
+      "ready to move flats in Karjat-Neral Foothills",
+      "under construction projects in Karjat-Neral Foothills",
+      "1 BHK flats in Karjat-Neral Foothills",
+      "2 BHK flats in Karjat-Neral Foothills Karjat",
+      "3 BHK flats in Karjat-Neral Foothills Karjat",
+      "4 BHK luxury flats in Karjat-Neral Foothills",
+      "Karjat-Neral Foothills real estate price per sq ft",
+      "best residential projects in Karjat-Neral Foothills",
+      "MahaRERA verified projects in Karjat-Neral Foothills",
+      "buy directly from builder Karjat-Neral Foothills",
+      "0% brokerage flats in Karjat-Neral Foothills",
+      "Scenic Karjat Foothills real estate Karjat-Neral Foothills"
+    ]
   },
   {
     "id": "kashele-bhimashankar",
@@ -2239,7 +5498,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹4.2k/sq.ft",
     "description": "Green biodiversity hotspot along the river basin popular for luxury farmhouses and eco-resort residences.",
     "projectCount": 2,
-    "count": 2
+    "count": 2,
+    "seoKeywords": [
+      "flats in Kashele",
+      "flats in Kashele Karjat",
+      "apartments in Kashele Karjat",
+      "properties in Kashele Karjat",
+      "new launch projects in Kashele",
+      "ready to move flats in Kashele",
+      "under construction projects in Kashele",
+      "1 BHK flats in Kashele",
+      "2 BHK flats in Kashele Karjat",
+      "3 BHK flats in Kashele Karjat",
+      "4 BHK luxury flats in Kashele",
+      "Kashele real estate price per sq ft",
+      "best residential projects in Kashele",
+      "MahaRERA verified projects in Kashele",
+      "buy directly from builder Kashele",
+      "0% brokerage flats in Kashele",
+      "Scenic Karjat Foothills real estate Kashele"
+    ]
   },
   {
     "id": "chowk-morbe-lake",
@@ -2255,7 +5533,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹5.9k/sq.ft",
     "description": "High-growth strategic corridor connecting Karjat directly to Navi Mumbai International Airport and Atal Setu (MTHL).",
     "projectCount": 5,
-    "count": 5
+    "count": 5,
+    "seoKeywords": [
+      "flats in Chowk",
+      "flats in Chowk Karjat",
+      "apartments in Chowk Karjat",
+      "properties in Chowk Karjat",
+      "new launch projects in Chowk",
+      "ready to move flats in Chowk",
+      "under construction projects in Chowk",
+      "1 BHK flats in Chowk",
+      "2 BHK flats in Chowk Karjat",
+      "3 BHK flats in Chowk Karjat",
+      "4 BHK luxury flats in Chowk",
+      "Chowk real estate price per sq ft",
+      "best residential projects in Chowk",
+      "MahaRERA verified projects in Chowk",
+      "buy directly from builder Chowk",
+      "0% brokerage flats in Chowk",
+      "Expressway & Lake Corridor real estate Chowk"
+    ]
   },
   {
     "id": "vavanje-expressway",
@@ -2271,7 +5568,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹4.5k/sq.ft",
     "description": "Emerging township corridor bordering Panvel and Karjat with integrated self-sufficient township projects.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Vavanje",
+      "flats in Vavanje Karjat",
+      "apartments in Vavanje Karjat",
+      "properties in Vavanje Karjat",
+      "new launch projects in Vavanje",
+      "ready to move flats in Vavanje",
+      "under construction projects in Vavanje",
+      "1 BHK flats in Vavanje",
+      "2 BHK flats in Vavanje Karjat",
+      "3 BHK flats in Vavanje Karjat",
+      "4 BHK luxury flats in Vavanje",
+      "Vavanje real estate price per sq ft",
+      "best residential projects in Vavanje",
+      "MahaRERA verified projects in Vavanje",
+      "buy directly from builder Vavanje",
+      "0% brokerage flats in Vavanje",
+      "Expressway & Lake Corridor real estate Vavanje"
+    ]
   },
   {
     "id": "kalyan-bhiwandi-road",
@@ -2287,7 +5603,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹6.8k/sq.ft",
     "description": "Fast-developing MMR growth node anchored by Metro Line 5 and major industrial-logistics corridors.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Kalyan-Bhiwandi Road",
+      "flats in Kalyan-Bhiwandi Road Mumbai",
+      "apartments in Kalyan-Bhiwandi Road Mumbai",
+      "properties in Kalyan-Bhiwandi Road Mumbai",
+      "new launch projects in Kalyan-Bhiwandi Road",
+      "ready to move flats in Kalyan-Bhiwandi Road",
+      "under construction projects in Kalyan-Bhiwandi Road",
+      "1 BHK flats in Kalyan-Bhiwandi Road",
+      "2 BHK flats in Kalyan-Bhiwandi Road Mumbai",
+      "3 BHK flats in Kalyan-Bhiwandi Road Mumbai",
+      "4 BHK luxury flats in Kalyan-Bhiwandi Road",
+      "Kalyan-Bhiwandi Road real estate price per sq ft",
+      "best residential projects in Kalyan-Bhiwandi Road",
+      "MahaRERA verified projects in Kalyan-Bhiwandi Road",
+      "buy directly from builder Kalyan-Bhiwandi Road",
+      "0% brokerage flats in Kalyan-Bhiwandi Road",
+      "MMR Extension real estate Kalyan-Bhiwandi Road"
+    ]
   },
   {
     "id": "boisar",
@@ -2303,7 +5638,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹3.8k/sq.ft",
     "description": "Affordable housing industrial growth corridor on the Western Railway and upcoming Mumbai-Ahmedabad Bullet Train route.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Boisar",
+      "flats in Boisar Mumbai",
+      "apartments in Boisar Mumbai",
+      "properties in Boisar Mumbai",
+      "new launch projects in Boisar",
+      "ready to move flats in Boisar",
+      "under construction projects in Boisar",
+      "1 BHK flats in Boisar",
+      "2 BHK flats in Boisar Mumbai",
+      "3 BHK flats in Boisar Mumbai",
+      "4 BHK luxury flats in Boisar",
+      "Boisar real estate price per sq ft",
+      "best residential projects in Boisar",
+      "MahaRERA verified projects in Boisar",
+      "buy directly from builder Boisar",
+      "0% brokerage flats in Boisar",
+      "MMR Extension real estate Boisar"
+    ]
   },
   {
     "id": "palghar",
@@ -2319,7 +5673,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹4.2k/sq.ft",
     "description": "Administrative district center with suburban local connectivity and value-driven residential master communities.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Palghar",
+      "flats in Palghar Mumbai",
+      "apartments in Palghar Mumbai",
+      "properties in Palghar Mumbai",
+      "new launch projects in Palghar",
+      "ready to move flats in Palghar",
+      "under construction projects in Palghar",
+      "1 BHK flats in Palghar",
+      "2 BHK flats in Palghar Mumbai",
+      "3 BHK flats in Palghar Mumbai",
+      "4 BHK luxury flats in Palghar",
+      "Palghar real estate price per sq ft",
+      "best residential projects in Palghar",
+      "MahaRERA verified projects in Palghar",
+      "buy directly from builder Palghar",
+      "0% brokerage flats in Palghar",
+      "MMR Extension real estate Palghar"
+    ]
   },
   {
     "id": "byculla",
@@ -2335,7 +5708,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹38.0k/sq.ft",
     "description": "Historic South Mumbai precinct overlooking Rani Baug zoo gardens and the Mumbai Harbour Eastern Freeway.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Byculla",
+      "flats in Byculla Mumbai",
+      "apartments in Byculla Mumbai",
+      "properties in Byculla Mumbai",
+      "new launch projects in Byculla",
+      "ready to move flats in Byculla",
+      "under construction projects in Byculla",
+      "1 BHK flats in Byculla",
+      "2 BHK flats in Byculla Mumbai",
+      "3 BHK flats in Byculla Mumbai",
+      "4 BHK luxury flats in Byculla",
+      "Byculla real estate price per sq ft",
+      "best residential projects in Byculla",
+      "MahaRERA verified projects in Byculla",
+      "buy directly from builder Byculla",
+      "0% brokerage flats in Byculla",
+      "South Mumbai real estate Byculla"
+    ]
   },
   {
     "id": "parel",
@@ -2351,7 +5743,38 @@ export const LOCATIONS: Locality[] = [
     "price": "₹42.0k/sq.ft",
     "description": "Premier financial district and luxury residential cluster in Central Mumbai with ultra-tall skyscraper towers.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "microMarkets": [
+      "Parel Village",
+      "Lal Baug",
+      "Bhoiwada",
+      "Lower Parel",
+      "Eastern Freeway Access"
+    ],
+    "seoKeywords": [
+      "flats in Parel",
+      "flats in Parel Mumbai",
+      "apartments in Parel Mumbai",
+      "properties in Parel Mumbai",
+      "new launch projects in Parel",
+      "ready to move flats in Parel",
+      "under construction projects in Parel",
+      "1 BHK flats in Parel",
+      "2 BHK flats in Parel Mumbai",
+      "3 BHK flats in Parel Mumbai",
+      "4 BHK luxury flats in Parel",
+      "Parel real estate price per sq ft",
+      "best residential projects in Parel",
+      "MahaRERA verified projects in Parel",
+      "buy directly from builder Parel",
+      "0% brokerage flats in Parel",
+      "Central Suburbs real estate Parel",
+      "flats near Parel Village",
+      "Parel Village Mumbai properties",
+      "flats near Lal Baug",
+      "Lal Baug Mumbai properties",
+      "flats near Bhoiwada"
+    ]
   },
   {
     "id": "lower-parel",
@@ -2367,7 +5790,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹46.0k/sq.ft",
     "description": "The luxury lifestyle and commercial epicenter of Mumbai with premier corporate parks and ultra-exclusive residences.",
     "projectCount": 2,
-    "count": 2
+    "count": 2,
+    "seoKeywords": [
+      "flats in Lower Parel",
+      "flats in Lower Parel Mumbai",
+      "apartments in Lower Parel Mumbai",
+      "properties in Lower Parel Mumbai",
+      "new launch projects in Lower Parel",
+      "ready to move flats in Lower Parel",
+      "under construction projects in Lower Parel",
+      "1 BHK flats in Lower Parel",
+      "2 BHK flats in Lower Parel Mumbai",
+      "3 BHK flats in Lower Parel Mumbai",
+      "4 BHK luxury flats in Lower Parel",
+      "Lower Parel real estate price per sq ft",
+      "best residential projects in Lower Parel",
+      "MahaRERA verified projects in Lower Parel",
+      "buy directly from builder Lower Parel",
+      "0% brokerage flats in Lower Parel",
+      "Central Suburbs real estate Lower Parel"
+    ]
   },
   {
     "id": "kurla-west",
@@ -2383,7 +5825,26 @@ export const LOCATIONS: Locality[] = [
     "price": "₹21.0k/sq.ft",
     "description": "Centrally located urban hub immediately adjacent to Bandra-Kurla Complex (BKC) and Phoenix Marketcity.",
     "projectCount": 1,
-    "count": 1
+    "count": 1,
+    "seoKeywords": [
+      "flats in Kurla West",
+      "flats in Kurla West Mumbai",
+      "apartments in Kurla West Mumbai",
+      "properties in Kurla West Mumbai",
+      "new launch projects in Kurla West",
+      "ready to move flats in Kurla West",
+      "under construction projects in Kurla West",
+      "1 BHK flats in Kurla West",
+      "2 BHK flats in Kurla West Mumbai",
+      "3 BHK flats in Kurla West Mumbai",
+      "4 BHK luxury flats in Kurla West",
+      "Kurla West real estate price per sq ft",
+      "best residential projects in Kurla West",
+      "MahaRERA verified projects in Kurla West",
+      "buy directly from builder Kurla West",
+      "0% brokerage flats in Kurla West",
+      "Central Suburbs real estate Kurla West"
+    ]
   },
   {
     "id": "boat-club-road",
@@ -2397,7 +5858,26 @@ export const LOCATIONS: Locality[] = [
     "appreciation_rate": 9.5,
     "image": "/images/localities/boat-club-road.svg",
     "tagline": "Premier Ultra-Luxury Waterfront & Boulevard Residences",
-    "description": "Pune's most coveted ultra-prime residential corridor along the Mula-Mutha river, featuring elite private residences, diplomatic enclaves, and premier lifestyle connectivity."
+    "description": "Pune's most coveted ultra-prime residential corridor along the Mula-Mutha river, featuring elite private residences, diplomatic enclaves, and premier lifestyle connectivity.",
+    "seoKeywords": [
+      "flats in Boat Club Road",
+      "flats in Boat Club Road Pune",
+      "apartments in Boat Club Road Pune",
+      "properties in Boat Club Road Pune",
+      "new launch projects in Boat Club Road",
+      "ready to move flats in Boat Club Road",
+      "under construction projects in Boat Club Road",
+      "1 BHK flats in Boat Club Road",
+      "2 BHK flats in Boat Club Road Pune",
+      "3 BHK flats in Boat Club Road Pune",
+      "4 BHK luxury flats in Boat Club Road",
+      "Boat Club Road real estate price per sq ft",
+      "best residential projects in Boat Club Road",
+      "MahaRERA verified projects in Boat Club Road",
+      "buy directly from builder Boat Club Road",
+      "0% brokerage flats in Boat Club Road",
+      "South & Central real estate Boat Club Road"
+    ]
   },
   {
     "id": "khar-west",
@@ -2411,7 +5891,26 @@ export const LOCATIONS: Locality[] = [
     "appreciation_rate": 9.2,
     "image": "/images/localities/khar-west.svg",
     "tagline": "High-End Coastal Luxury & Boutique High-Street Haven",
-    "description": "Exclusive residential micro-market nestled between Bandra and Santacruz, celebrated for high-net-worth boutique residences, luxury dining, and sea-facing promenades."
+    "description": "Exclusive residential micro-market nestled between Bandra and Santacruz, celebrated for high-net-worth boutique residences, luxury dining, and sea-facing promenades.",
+    "seoKeywords": [
+      "flats in Khar West",
+      "flats in Khar West Mumbai",
+      "apartments in Khar West Mumbai",
+      "properties in Khar West Mumbai",
+      "new launch projects in Khar West",
+      "ready to move flats in Khar West",
+      "under construction projects in Khar West",
+      "1 BHK flats in Khar West",
+      "2 BHK flats in Khar West Mumbai",
+      "3 BHK flats in Khar West Mumbai",
+      "4 BHK luxury flats in Khar West",
+      "Khar West real estate price per sq ft",
+      "best residential projects in Khar West",
+      "MahaRERA verified projects in Khar West",
+      "buy directly from builder Khar West",
+      "0% brokerage flats in Khar West",
+      "Western Suburbs real estate Khar West"
+    ]
   },
   {
     "id": "dadar",
@@ -2425,7 +5924,25 @@ export const LOCATIONS: Locality[] = [
     "appreciation_rate": 8.8,
     "image": "/images/localities/dadar.svg",
     "tagline": "Heritage Cultural Center & Trans-Harbour Gateway",
-    "description": "Historic heart of Mumbai offering unmatched multi-modal transit connectivity, Shivaji Park sea breeze, and modern luxury skyscraper redevelopments."
+    "description": "Historic heart of Mumbai offering unmatched multi-modal transit connectivity, Shivaji Park sea breeze, and modern luxury skyscraper redevelopments.",
+    "seoKeywords": [
+      "flats in Dadar",
+      "flats in Dadar Mumbai",
+      "apartments in Dadar Mumbai",
+      "properties in Dadar Mumbai",
+      "new launch projects in Dadar",
+      "ready to move flats in Dadar",
+      "under construction projects in Dadar",
+      "1 BHK flats in Dadar",
+      "2 BHK flats in Dadar Mumbai",
+      "3 BHK flats in Dadar Mumbai",
+      "4 BHK luxury flats in Dadar",
+      "Dadar real estate price per sq ft",
+      "best residential projects in Dadar",
+      "MahaRERA verified projects in Dadar",
+      "buy directly from builder Dadar",
+      "0% brokerage flats in Dadar",
+      "Central Suburbs real estate Dadar"
+    ]
   }
 ];
-

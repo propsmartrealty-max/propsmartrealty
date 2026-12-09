@@ -65,6 +65,8 @@ export const VERIFIED_BUILDER_LOGOS: Record<string, string> = {
     "gera-developments": "/images/builders/gera-official.webp",
     "b-kasturi": "/images/builders/kasturi.svg",
     "kasturi-housing": "/images/builders/kasturi.svg",
+    "b-abil-group": "/images/builders/abil-group.svg",
+    "abil-group": "/images/builders/abil-group.svg",
     "b-mahindra": "/images/builders/mahindra-lifespaces-official.webp",
     "mahindra-lifespaces": "/images/builders/mahindra-lifespaces-official.webp",
     "b-kumar": "/images/builders/kumar-properties-official.webp",

@@ -593,65 +593,118 @@ export const FEATURED_PROJECTS: Project[] = [
     "builderId": "b-kasturi",
     "location": "Balewadi",
     "city": "Pune",
-    "priceRange": "₹2.03 Cr - ₹7.51 Cr",
-    "exactPrice": "₹2.13 Cr",
-    "pricePerSqft": 18500,
+    "priceRange": "₹2.37 Cr - ₹3.04 Cr+",
+    "exactPrice": "₹2.37 Cr",
+    "pricePerSqft": 17211,
     "configurations": [
       "3 BHK",
-      "4 BHK",
-      "5.5 BHK",
-      "Penthouse"
+      "4 BHK"
     ],
     "configurationDetails": [
       {
-        "type": "3 BHK Luxury",
-        "carpetArea": "1108 sq.ft",
-        "priceRange": "₹2.13 Cr"
+        "type": "3 BHK",
+        "carpetArea": "1,377 sq.ft.",
+        "priceRange": "Starting from ₹2.37 Cr*"
       },
       {
-        "type": "3 BHK Grande",
-        "carpetArea": "1246 sq.ft",
-        "priceRange": "₹2.56 Cr"
-      },
-      {
-        "type": "4 BHK Sky Residence",
-        "carpetArea": "1581 sq.ft",
-        "priceRange": "₹2.74 Cr"
-      },
-      {
-        "type": "4 BHK Royale",
-        "carpetArea": "1750 sq.ft",
-        "priceRange": "₹3.05 Cr"
-      },
-      {
-        "type": "Signature Penthouse",
-        "carpetArea": "2850 sq.ft",
-        "priceRange": "₹6.11 Cr"
-      },
-      {
-        "type": "5.5 BHK Imperial Sky Mansion",
-        "carpetArea": "3,742 sq.ft",
-        "priceRange": "₹7.51 Cr"
+        "type": "4 BHK",
+        "carpetArea": "1,851 sq.ft.",
+        "priceRange": "Starting from ₹3.04 Cr*"
       }
     ],
     "status": "Under Construction",
     "type": "Residential",
-    "possessionDate": "in 2027",
-    "image": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
-    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
+    "possessionDate": "Dec 2027",
+    "image": "https://kasturi.com/images/projects-balmoral-tower/tower-banner.png",
+    "heroImage": "https://kasturi.com/images/projects-balmoral-tower/tower-banner.png",
     "reraId": "P52100047008",
     "verificationStatus": "Verified",
-    "featured": false,
-    "website": null,
+    "featured": true,
+    "website": "https://kasturi.com/projects/the-balmoral-tower",
     "features": [
-      "Amphitheater",
-      "Banquet Hall",
-      "Cafeteria",
-      "Club house"
+      "Swimming Pool & Kids Pool",
+      "Indoor Badminton Court",
+      "Squash Court",
+      "Gymnasium",
+      "Balewadi High Street Access"
     ],
-    "description": "The Balmoral Towers by Kasturi Housing is a benchmark of ultra-luxury living on Balewadi High Street, Pune. Featuring international concierge services, German engineered fixtures, and sprawling 3 & 4 BHK residences starting from ₹2.13 Cr up to ₹6.11 Cr.\n\nVerified under MahaRERA registration P5210000",
-    "lat": 18.5772,
-    "lng": 73.7715
+    "description": "At the pinnacle of the High Life. The Balmoral Towers by Kasturi Housing offers limited-edition 3 & 4-bed luxury residences in Balewadi, minutes from Balewadi High Street.\n\n3 BHK residences span 1,377 sq.ft. (starting from ₹2.37 Cr*) and 4 BHK residences span 1,851 sq.ft. (starting from ₹3.04 Cr*). MahaRERA registered across Towers A–D: PR1260002600483 (Tower A), P52100077258 (Tower B), P52100047008 (Tower C), P52100047009 (Tower D).",
+    "lat": 18.5786,
+    "lng": 73.7691,
+    "images": [
+      "https://kasturi.com/images/projects-balmoral-tower/tower-banner.png",
+      "https://kasturi.com/images/projects-balmoral-tower/tower1.png",
+      "https://kasturi.com/images/projects-balmoral-tower/am1.png",
+      "https://kasturi.com/images/projects-balmoral-tower/am2.png",
+      "https://kasturi.com/images/projects-balmoral-tower/am3.png",
+      "https://kasturi.com/images/projects-balmoral-tower/am4.png",
+      "https://kasturi.com/images/projects-balmoral-tower/am5.png",
+      "https://kasturi.com/images/projects-balmoral-tower/am6.png"
+    ],
+    "floorPlans": [
+      "https://kasturi.com/images/projects-balmoral-tower/config-1.png",
+      "https://kasturi.com/images/projects-balmoral-tower/config-2.png"
+    ],
+    "verificationSource": "https://maharera.maharashtra.gov.in/?rera=P52100047008",
+    "amenities": [
+      "Swimming Pool & Kids Pool",
+      "Indoor Badminton Court",
+      "Squash Court",
+      "Gymnasium",
+      "Table Tennis",
+      "Community Centre"
+    ],
+    "highlights": [
+      "Iconic ultra-luxury towers in Balewadi by Kasturi Housing",
+      "3 BHK (1,377 sq.ft.) from ₹2.37 Cr* & 4 BHK (1,851 sq.ft.) from ₹3.04 Cr*",
+      "MahaRERA verified: P52100047008, P52100047009, P52100077258, PR1260002600483",
+      "100% Zero Brokerage direct developer allotment"
+    ],
+    "specs": [
+      {
+        "label": "Structure",
+        "value": "Earthquake-Resistant RCC Shear Wall Structure"
+      },
+      {
+        "label": "Flooring",
+        "value": "Imported Marble & Designer Vitrified Flooring"
+      },
+      {
+        "label": "Kitchen",
+        "value": "Granite / Quartz Kitchen Platform with SS Sink & Piped Gas Provision"
+      },
+      {
+        "label": "Bathrooms",
+        "value": "Imported Kohler / Grohe / Villeroy & Boch CP & Sanitaryware"
+      },
+      {
+        "label": "Electrical",
+        "value": "Concealed Fire-Resistant Copper Wiring with Legrand / Schneider Switches"
+      },
+      {
+        "label": "Carpet Range",
+        "value": "1,377 - 1,851 sq.ft."
+      }
+    ],
+    "heroImageAlt": "The Balmoral Towers by Kasturi Housing in Balewadi, Pune",
+    "imageAlt": "The Balmoral Towers Balewadi High Life Residences",
+    "seoKeywords": [
+      "The Balmoral Towers Balewadi",
+      "Kasturi The Balmoral Towers price",
+      "3 BHK 4 BHK Balewadi High Street",
+      "P52100047008"
+    ],
+    "metaDescription": "The Balmoral Towers by Kasturi Housing in Balewadi, Pune. 3 BHK (1,377 sq.ft., ₹2.37 Cr*) & 4 BHK (1,851 sq.ft., ₹3.04 Cr*). MahaRERA P52100047008.",
+    "faqs": [
+      {
+        "question": "What are the sizes and prices at The Balmoral Towers?",
+        "answer": "3 BHK is 1,377 sq.ft. starting from ₹2.37 Cr* and 4 BHK is 1,851 sq.ft. starting from ₹3.04 Cr*."
+      },
+      {
+        "question": "What are the MahaRERA IDs for The Balmoral Towers?",
+        "answer": "Tower A: PR1260002600483, Tower B: P52100077258, Tower C: P52100047008, Tower D: P52100047009."
+      }
+    ]
   },
   {
     "id": "p-joyville-sensorium",

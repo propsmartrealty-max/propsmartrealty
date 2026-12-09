@@ -5,6 +5,7 @@ import { useData } from '../context/DataContext';
 import PortalNavbar from '../components/Portal/Navbar';
 import Footer from '../components/Portal/Footer';
 import SEO from '../components/SEO';
+import { buildListingKeywords } from '../utils/seoKeywords';
 import { Filter, MapPin, TrendingUp, Sparkles, Building2, LayoutGrid, List, Map, ArrowUpDown, X, Check } from 'lucide-react';
 import PropertyCard from '../components/Portal/PropertyCard';
 import { PropertyCardSkeleton, ErrorState } from '../components/UI/LoadingSkeleton';
@@ -73,6 +74,7 @@ const SearchResults: React.FC<SearchResultsProps> = ({
     // Phase 5: Get Locality Data for Market Intelligence
     const { localities, projects: fallbackProjects } = useData();
     const currentLocality = localities.find(l => 
+        l.slug === effectiveLocationSlug ||
         l.name.toLowerCase() === filterLoc.toLowerCase() ||
         (filterLoc && l.name.toLowerCase().includes(filterLoc.toLowerCase()))
     );
@@ -228,18 +230,19 @@ const SearchResults: React.FC<SearchResultsProps> = ({
                     : forcedBuilderSlug
                         ? `Explore residential projects by ${builderDisplayName} in ${filterLoc || activeCityOrLoc}. Direct developer sales partnership, 100% zero brokerage, guaranteed price schemes.`
                         : effectiveLocationSlug
-                            ? `Looking for flats in ${filterLoc}, Pune? Explore top verified new launch projects, developer pricing, and RERA floor plans. 100% Zero Brokerage on PROPSMART REALTY.`
+                            ? `Looking for flats in ${filterLoc}, ${selectedCity}? Explore top verified new launch projects, developer pricing, and RERA floor plans. 100% Zero Brokerage on PROPSMART REALTY.`
                             : isCityLanding
                                 ? `Explore luxury residential properties and flats in ${selectedCity}, Maharashtra. Direct builder pricing, verified floor plans, 100% zero brokerage.`
                                 : `Browse verified real estate listings in ${activeCityOrLoc} with zero brokerage and direct builder pricing.`
     );
 
+    const normalizedCitySlug = selectedCity.toLowerCase().trim().replace(/\s+/g, '-');
     const seoCanonical = canonicalPath
         ? `https://propsmart.co.in${canonicalPath}`
         : effectiveLocationSlug
             ? `https://propsmart.co.in/flats-in-${effectiveLocationSlug}`
             : isCityLanding
-                ? `https://propsmart.co.in/properties-in-${selectedCity.toLowerCase()}`
+                ? `https://propsmart.co.in/properties-in-${normalizedCitySlug}`
                 : 'https://propsmart.co.in/search';
 
     const searchJsonLd = React.useMemo(() => {
@@ -317,7 +320,17 @@ const SearchResults: React.FC<SearchResultsProps> = ({
     }, [filterLoc, activeCityOrLoc, effectiveLocationSlug, seoCanonical, sortedProjects, seoTitle, forcedConfig]);
 
     const isGenericSearch = !canonicalPath && !effectiveLocationSlug && !isCityLanding;
-    const shouldNoIndex = isGenericSearch && Boolean(rawQuery || queryParams.get('sort') || queryParams.get('filter'));
+    const shouldNoIndex = isGenericSearch && Boolean(rawQuery || rawLocationParam || rawCityParam || queryParams.get('type') || queryParams.get('sort') || queryParams.get('filter'));
+
+    const seoKeywords = useMemo(() => buildListingKeywords({
+        city: selectedCity,
+        locality: filterLoc || undefined,
+        localitySlug: effectiveLocationSlug || undefined,
+        config: forcedConfig,
+        status: forcedStatus,
+        budgetLabel: forcedBudgetLabel,
+        builderName: forcedBuilderSlug ? builderDisplayName : undefined,
+    }), [selectedCity, filterLoc, effectiveLocationSlug, forcedConfig, forcedStatus, forcedBudgetLabel, forcedBuilderSlug, builderDisplayName]);
 
     return (
         <div className="min-h-screen bg-slate-50/70 flex flex-col relative pb-20 md:pb-0">
@@ -326,6 +339,7 @@ const SearchResults: React.FC<SearchResultsProps> = ({
                 title={seoTitle}
                 description={seoDesc}
                 canonical={seoCanonical}
+                keywords={seoKeywords}
                 jsonLd={searchJsonLd}
                 noIndex={shouldNoIndex}
             />

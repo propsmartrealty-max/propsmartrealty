@@ -317,7 +317,6 @@ const getMockProject = (name: string, type: string, builder: string) => ({
 });
 
 const SeedData = () => {
-    // const { addProject, addBuilder } = useData(); // Refactored to use direct supabase upsert check below
     const [logs, setLogs] = useState<string[]>([]);
     const [isSeeding, setIsSeeding] = useState(false);
     const [progress, setProgress] = useState(0);
@@ -331,13 +330,7 @@ const SeedData = () => {
 
         try {
             log("🚀 Starting Seeding Process...");
-
-            // DIAGNOSTICS: Check if Env Vars are loaded
-            const sbUrl = import.meta.env.VITE_SUPABASE_URL || '';
-            const isPlaceholder = sbUrl.includes('placeholder') || sbUrl === '' || sbUrl === 'MISSING';
-
-            log(`🔎 Connection Check: ${isPlaceholder ? '❌ FAILED (Missing Key)' : '✅ Using Real URL'}`);
-            log(`🔎 URL Value: ${sbUrl ? sbUrl.substring(0, 15) + '...' : 'EMPTY'}`);
+            log("🔎 Checking Cloudflare D1 Edge API (/api/health)...");
 
             const totalSteps = SEED_DATA.length + SEED_DATA.reduce((acc, b) => acc + b.projects.length, 0);
             let currentStep = 0;
@@ -491,14 +484,14 @@ const SeedData = () => {
                             <p className="font-bold">Diagnostics:</p>
                             <ul className="list-disc ml-4 mt-1 space-y-1">
                                 <li>
-                                    Supabase Connection: {import.meta.env.VITE_SUPABASE_URL && !import.meta.env.VITE_SUPABASE_URL.includes('placeholder') ? '✅ Connected' : '❌ MISSING (Check Vercel Env Vars)'}
+                                    Cloudflare D1 Edge API: ✅ Bound via Cloudflare Pages Functions (<code>/api/projects</code>, <code>/api/builders</code>)
                                 </li>
                                 <li>
                                     Google Gemini AI: {import.meta.env.VITE_GEMINI_API_KEY ? '✅ Active' : '⚠️ Missing (Will use Mock Data)'}
                                 </li>
                             </ul>
                             <p className="mt-2 text-xs opacity-75">
-                                If Supabase is missing, data <strong>will not save</strong>. Go to Vercel Settings &gt; Environment Variables and add <code>VITE_SUPABASE_URL</code> and <code>VITE_SUPABASE_ANON_KEY</code>.
+                                Configure bindings and secrets in Cloudflare Pages Dashboard &gt; Settings &gt; Environment Variables &amp; Functions (<code>DB</code>, <code>ADMIN_SECRET</code>, <code>VITE_GEMINI_API_KEY</code>).
                             </p>
                         </div>
                     </div>

@@ -125,12 +125,12 @@ const Footer = () => {
                                 { name: 'Kothrud', slug: 'kothrud' },
                                 { name: 'Wagholi', slug: 'wagholi' },
                                 { name: 'Hadapsar', slug: 'hadapsar' },
-                                { name: 'Magarpatta', slug: 'magarpatta' },
+                                { name: 'Magarpatta', slug: 'magarpatta-city' },
                                 { name: 'Mundhwa', slug: 'mundhwa' },
                                 { name: 'Bavdhan', slug: 'bavdhan' },
                                 { name: 'Ravet', slug: 'ravet' },
                                 { name: 'Punawale', slug: 'punawale' },
-                                { name: 'NIBM Road', slug: 'nibm-road' },
+                                { name: 'NIBM Road', slug: 'nibm' },
                                 { name: 'Viman Nagar', slug: 'viman-nagar' },
                                 { name: 'Dhanori', slug: 'dhanori' },
                                 { name: 'Sinhagad Road', slug: 'sinhagad-road' }
@@ -188,10 +188,10 @@ const Footer = () => {
                                 { name: 'Panchshil Realty', slug: 'panchshil-realty' },
                                 { name: 'Paranjape Schemes', slug: 'paranjape-schemes' },
                                 { name: 'Shapoorji Pallonji', slug: 'shapoorji-pallonji' },
-                                { name: 'Runwal Realty', slug: 'runwal-realty' },
+                                { name: 'Runwal Realty', slug: 'runwal-group' },
                                 { name: 'Mantra Properties', slug: 'mantra-properties' },
                                 { name: 'Majestique Landmarks', slug: 'majestique-landmarks' },
-                                { name: 'Hiranandani Communities', slug: 'hiranandani-communities' }
+                                { name: 'Hiranandani Communities', slug: 'hiranandani-group' }
                             ].map((b) => (
                                 <Link 
                                     key={b.slug} 

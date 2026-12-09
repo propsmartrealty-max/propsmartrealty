@@ -1,11 +1,12 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation, Navigate, useParams } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { Loader2 } from 'lucide-react';
 import { DataProvider } from './context/DataContext';
 import ScrollToTop from './components/ScrollToTop';
 import CompareFloatingBar from './components/Portal/CompareFloatingBar';
 import MobileBottomNav from './components/Portal/MobileBottomNav';
+import { resolveCanonicalBuilderSlug, resolveCanonicalLocalitySlug } from './utils/seoCanonical';
 
 import Home from './pages/Home';
 
@@ -76,11 +77,27 @@ const CITY_SLUG_MAP: Record<string, string> = {
     'lonavala': 'Lonavala',
     'khandala': 'Lonavala',
     'alibaug': 'Alibaug',
+    'karjat': 'Karjat',
     'maharashtra': 'All'
 };
 
+const ProjectAliasRedirect = () => {
+    const { slug } = useParams<{ slug: string }>();
+    return <Navigate to={slug ? `/project/${slug.toLowerCase()}` : '/directory'} replace />;
+};
+
+const BuilderAliasRedirect = () => {
+    const { slug } = useParams<{ slug: string }>();
+    return <Navigate to={slug ? `/builder/${resolveCanonicalBuilderSlug(slug)}` : '/directory?view=builders'} replace />;
+};
+
+const FlatsInSlashRedirect = () => {
+    const { locationSlug } = useParams<{ locationSlug: string }>();
+    return <Navigate to={locationSlug ? `/flats-in-${resolveCanonicalLocalitySlug(locationSlug)}` : '/flats-in-pune'} replace />;
+};
+
 const resolveTarget = (rawSlug: string) => {
-    const slug = rawSlug.toLowerCase().trim();
+    const slug = resolveCanonicalLocalitySlug(rawSlug);
     if (CITY_SLUG_MAP[slug]) {
         return { city: CITY_SLUG_MAP[slug], locationSlug: undefined };
     }
@@ -100,11 +117,15 @@ const DynamicLocalityOrNotFound = () => {
         '/lonavala': 'Lonavala',
         '/khandala': 'Lonavala',
         '/alibaug': 'Alibaug',
+        '/karjat': 'Karjat',
         '/maharashtra': 'All',
         '/properties-in-pune': 'Pune',
         '/properties-in-mumbai': 'Mumbai',
         '/properties-in-thane': 'Thane',
         '/properties-in-navi-mumbai': 'Navi Mumbai',
+        '/properties-in-alibaug': 'Alibaug',
+        '/properties-in-karjat': 'Karjat',
+        '/properties-in-lonavala': 'Lonavala',
         '/properties-in-maharashtra': 'All',
         '/flats-in-pune': 'Pune',
         '/flats-in-mumbai': 'Mumbai',
@@ -194,10 +215,10 @@ const DynamicLocalityOrNotFound = () => {
         );
     }
 
-    // 6. Programmatic SEO: Budget x City/Locality (/flats-under-50-lakhs-in-*, /flats-under-1-crore-in-*, etc.)
-    const budgetMatch = pathname.match(/^\/flats-under-([0-9]+(?:-[0-9]+)?)-(lakhs|lakh|crore|cr)-in-([a-z0-9-]+)$/);
+    // 6. Programmatic SEO: Budget x City/Locality (/flats-under-50-lakhs-in-*, /flats-under-1.5-crore-in-*, etc.)
+    const budgetMatch = pathname.match(/^\/flats-under-([0-9]+(?:[.-][0-9]+)?)-(lakhs|lakh|crore|cr)-in-([a-z0-9-]+)$/);
     if (budgetMatch) {
-        const amount = budgetMatch[1];
+        const amount = budgetMatch[1].replace('-', '.');
         const unit = budgetMatch[2];
         const label = unit.startsWith('cr') ? `< ${amount} Cr` : `< ${amount} L`;
         const target = resolveTarget(budgetMatch[3]);
@@ -280,37 +301,40 @@ function App() {
                                     <Route path="/directory" element={<Directory />} />
 
                                     {/* City & Regional Landing Routes */}
-                                    <Route path="/pune" element={<SearchResults forcedCity="Pune" />} />
-                                    <Route path="/mumbai" element={<SearchResults forcedCity="Mumbai" />} />
-                                    <Route path="/thane" element={<SearchResults forcedCity="Thane" />} />
-                                    <Route path="/navi-mumbai" element={<SearchResults forcedCity="Navi Mumbai" />} />
-                                    <Route path="/properties-in-pune" element={<SearchResults forcedCity="Pune" />} />
-                                    <Route path="/properties-in-mumbai" element={<SearchResults forcedCity="Mumbai" />} />
-                                    <Route path="/properties-in-maharashtra" element={<SearchResults forcedCity="All" />} />
-                                    <Route path="/flats-in-pune" element={<SearchResults forcedCity="Pune" />} />
-                                    <Route path="/flats-in-mumbai" element={<SearchResults forcedCity="Mumbai" />} />
-                                    <Route path="/flats-in/:locationSlug" element={<SearchResults />} />
-                                    <Route path="/flats-in-:locationSlug" element={<SearchResults />} />
+                                    <Route path="/pune" element={<SearchResults forcedCity="Pune" canonicalPath="/pune" />} />
+                                    <Route path="/mumbai" element={<SearchResults forcedCity="Mumbai" canonicalPath="/mumbai" />} />
+                                    <Route path="/thane" element={<SearchResults forcedCity="Thane" canonicalPath="/thane" />} />
+                                    <Route path="/navi-mumbai" element={<SearchResults forcedCity="Navi Mumbai" canonicalPath="/navi-mumbai" />} />
+                                    <Route path="/karjat" element={<SearchResults forcedCity="Karjat" canonicalPath="/karjat" />} />
+                                    <Route path="/properties-in-pune" element={<SearchResults forcedCity="Pune" canonicalPath="/properties-in-pune" />} />
+                                    <Route path="/properties-in-mumbai" element={<SearchResults forcedCity="Mumbai" canonicalPath="/properties-in-mumbai" />} />
+                                    <Route path="/properties-in-thane" element={<SearchResults forcedCity="Thane" canonicalPath="/properties-in-thane" />} />
+                                    <Route path="/properties-in-navi-mumbai" element={<SearchResults forcedCity="Navi Mumbai" canonicalPath="/properties-in-navi-mumbai" />} />
+                                    <Route path="/properties-in-maharashtra" element={<SearchResults forcedCity="All" canonicalPath="/properties-in-maharashtra" />} />
+                                    <Route path="/flats-in-pune" element={<SearchResults forcedCity="Pune" canonicalPath="/flats-in-pune" />} />
+                                    <Route path="/flats-in-mumbai" element={<SearchResults forcedCity="Mumbai" canonicalPath="/flats-in-mumbai" />} />
+                                    <Route path="/flats-in-thane" element={<SearchResults forcedCity="Thane" canonicalPath="/flats-in-thane" />} />
+                                    <Route path="/flats-in/:locationSlug" element={<FlatsInSlashRedirect />} />
                                     <Route path="/project/:slug" element={<ProjectDetails />} />
-                                    <Route path="/projects/:slug" element={<ProjectDetails />} />
-                                    <Route path="/property/:slug" element={<ProjectDetails />} />
+                                    <Route path="/projects/:slug" element={<ProjectAliasRedirect />} />
+                                    <Route path="/property/:slug" element={<ProjectAliasRedirect />} />
                                     <Route path="/builder/:slug" element={<BuilderDetails />} />
-                                    <Route path="/builders/:slug" element={<BuilderDetails />} />
+                                    <Route path="/builders/:slug" element={<BuilderAliasRedirect />} />
 
                                     {/* Static & Form Pages */}
                                     <Route path="/verify-rera" element={<MahaRERAVerification />} />
                                     <Route path="/verify-rera/:reraId" element={<MahaRERAVerification />} />
-                                    <Route path="/maharera-verification" element={<MahaRERAVerification />} />
+                                    <Route path="/maharera-verification" element={<Navigate to="/verify-rera" replace />} />
                                     <Route path="/compare" element={<CompareProjects />} />
                                     <Route path="/shortlist" element={<Shortlist />} />
-                                    <Route path="/saved" element={<Shortlist />} />
+                                    <Route path="/saved" element={<Navigate to="/shortlist" replace />} />
                                     <Route path="/post-property" element={<PostProperty />} />
                                     <Route path="/about" element={<About />} />
                                     <Route path="/contact" element={<Contact />} />
                                     <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-                                    <Route path="/privacy" element={<PrivacyPolicy />} />
+                                    <Route path="/privacy" element={<Navigate to="/privacy-policy" replace />} />
                                     <Route path="/terms" element={<Terms />} />
-                                    <Route path="/terms-of-service" element={<Terms />} />
+                                    <Route path="/terms-of-service" element={<Navigate to="/terms" replace />} />
                                     <Route path="/disclaimer" element={<Disclaimer />} />
 
                                     {/* Public Admin Route */}

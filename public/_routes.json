@@ -8,19 +8,10 @@
     "/images/*",
     "/favicon.ico",
     "/favicon.svg",
-    "/robots.txt",
-    "/manifest.json",
-    "/sitemap.xml",
-    "/sitemap-main.xml",
-    "/sitemap-projects.xml",
-    "/sitemap-builders.xml",
-    "/sitemap-localities.xml",
-    "/sitemap-pseo-configurations.xml",
-    "/sitemap-pseo-status.xml",
-    "/sitemap-pseo-budget.xml",
-    "/sitemap-pseo-builders.xml",
-    "/feed.xml",
+    "/favicon-32x32.png",
+    "/favicon-48x48.png",
+    "/favicon-192x192.png",
     "/apple-touch-icon.png",
-    "/favicon-32x32.png"
+    "/manifest.json"
   ]
 }

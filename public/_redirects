@@ -27,6 +27,10 @@
 /builders/                 /directory?view=builders   301
 /developers                /directory?view=builders   301
 /developers/               /directory?view=builders   301
+/privacy                   /privacy-policy            301
+/terms-of-service          /terms                     301
+/saved                     /shortlist                 301
+/maharera-verification     /verify-rera               301
 
 # Legacy & Duplicate Builder Aliases
 /builder/kasturi-developers          /builder/kasturi-housing               301
@@ -35,6 +39,8 @@
 /builder/vilas-javdekar-developer/   /builder/vilas-javdekar-developers     301
 /builder/pride-group                 /builder/pride-purple-group            301
 /builder/pride-group/                /builder/pride-purple-group            301
+/builder/runwal-realty               /builder/runwal-group                  301
+/builder/hiranandani-communities     /builder/hiranandani-group             301
 /builder/the-renowned-architect-arco /directory?view=builders               301
 /builder/the-renowned-architect-arco/ /directory?view=builders              301
 /builder/architect-hafeez-contractor /directory?view=builders               301

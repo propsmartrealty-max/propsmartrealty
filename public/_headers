@@ -3,14 +3,27 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   X-XSS-Protection: 1; mode=block
-  Referrer-Policy: no-referrer-when-downgrade
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Referrer-Policy: strict-origin-when-cross-origin
   Link: <https://propsmart.co.in/sitemap.xml>; rel="sitemap", <https://propsmart.co.in/llms.txt>; rel="alternate"; type="text/markdown", <https://propsmart.co.in/feed.xml>; rel="alternate"; type="application/rss+xml"
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://propsmart.co.in https://*.propsmart.co.in https://propsmartrealty.pages.dev https://challenges.cloudflare.com https://*.cloudflare.com https://*.cloudflareinsights.com https://cloudflareinsights.com https://api.web3forms.com https://api.indexnow.org https://www.bing.com; frame-src 'self' https://challenges.cloudflare.com https://maps.google.com https://www.google.com https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com;
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://propsmart.co.in https://propsmartrealty-5dt.pages.dev https://challenges.cloudflare.com https://*.cloudflare.com https://*.cloudflareinsights.com https://cloudflareinsights.com https://api.web3forms.com https://api.indexnow.org https://www.bing.com; frame-src 'self' https://challenges.cloudflare.com https://maps.google.com https://www.google.com https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com;
   Cross-Origin-Embedder-Policy: unsafe-none
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: cross-origin
+
+/admin*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/login
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/verify_db.html
+  X-Robots-Tag: noindex, nofollow
+
+/404.html
+  X-Robots-Tag: noindex, nofollow
 
 /api/projects*
   Access-Control-Allow-Origin: *
@@ -39,6 +52,7 @@
   Access-Control-Allow-Headers: Content-Type, Authorization, cf-turnstile-token
   Access-Control-Max-Age: 86400
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store, no-cache, must-revalidate
 
 /robots.txt
@@ -96,4 +110,5 @@
 
 /sw.js
   Content-Type: application/javascript
+  X-Robots-Tag: noindex, nofollow
   Cache-Control: public, max-age=0, must-revalidate

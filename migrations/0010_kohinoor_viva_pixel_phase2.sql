@@ -1,0 +1,48 @@
+-- Migration 0010: Kohinoor Viva Pixel Phase II & Official Website Sync
+
+INSERT INTO projects (
+    id, title, slug, builder_id, location, city, price_range, exact_price,
+    configurations, status, type, possession_date, image, hero_image, images,
+    rera_id, description, amenities, configuration_details, lat, lng, is_verified
+) VALUES (
+    'p-kohinoor-viva-pixel-phase-2',
+    'Kohinoor Viva Pixel Phase II',
+    'kohinoor-viva-pixel-phase-2',
+    'b-kohinoor',
+    'Dhanori',
+    'Pune',
+    '₹72.00 L - ₹1.45 Cr',
+    '₹72.00 L',
+    '["2 BHK", "3 BHK", "4 BHK"]',
+    'Under Construction',
+    'Residential',
+    'Dec 2028',
+    'https://iamkohinoor.com//media/68565eb51b49b_frame1100377337.webp',
+    'https://iamkohinoor.com//media/68565eb51b49b_frame1100377337.webp',
+    '["https://iamkohinoor.com//media/68565eb51b49b_frame1100377337.webp", "https://iamkohinoor.com//media/6870a96dbcd7b_pixel-2-overview.webp", "https://iamkohinoor.com//media/685fddacbec14_rectangle10447.webp", "https://iamkohinoor.com//media/685fddbb2b42f_rectangle10448.webp", "https://iamkohinoor.com//media/685fddc79be2d_rectangle10449.webp", "https://iamkohinoor.com//media/685fddd28ad3e_rectangle10450.webp"]',
+    'P52100053030',
+    'Kohinoor Viva Pixel Phase II by Kohinoor Group offers premium 2, 3 & 4 Bed homes in Dhanori, Pune. Designed with Sada Sukhi Raho engineering, spacious layouts, and 50%+ open recreational spaces near Viman Nagar & Pune Airport.',
+    '["Swimming Pool", "Clubhouse", "Gymnasium", "Kids Play Area", "Jogging Track", "Landscaped Gardens", "Multipurpose Hall"]',
+    '[{"type": "2 BHK", "carpetArea": "750 - 820 sq.ft.", "priceRange": "₹72.00 L - ₹82.00 L"}, {"type": "3 BHK", "carpetArea": "1,020 - 1,120 sq.ft.", "priceRange": "₹98.00 L - ₹1.12 Cr"}, {"type": "4 BHK", "carpetArea": "1,380 - 1,450 sq.ft.", "priceRange": "₹1.35 Cr - ₹1.45 Cr"}]',
+    18.5978,
+    73.9022,
+    1
+) ON CONFLICT(id) DO UPDATE SET
+    title = excluded.title,
+    slug = excluded.slug,
+    location = excluded.location,
+    price_range = excluded.price_range,
+    exact_price = excluded.exact_price,
+    configurations = excluded.configurations,
+    status = excluded.status,
+    possession_date = excluded.possession_date,
+    image = excluded.image,
+    hero_image = excluded.hero_image,
+    images = excluded.images,
+    rera_id = excluded.rera_id,
+    description = excluded.description,
+    amenities = excluded.amenities,
+    configuration_details = excluded.configuration_details,
+    lat = excluded.lat,
+    lng = excluded.lng,
+    is_verified = 1;

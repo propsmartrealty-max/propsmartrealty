@@ -153,6 +153,8 @@ export interface Locality {
   appreciation_rate?: number;
   tagline?: string;
   description?: string;
+  microMarkets?: string[];
+  seoKeywords?: string[];
   last_updated?: string;
 }
 

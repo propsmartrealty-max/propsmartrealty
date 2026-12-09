@@ -1,4 +1,4 @@
-import { Locality, Builder, Project } from '../types';
+import { Builder } from '../types';
 
 export const BUILDERS: Builder[] = [
   {
@@ -93,7 +93,7 @@ export const BUILDERS: Builder[] = [
     "slug": "vtp-realty",
     "logo": "/images/builders/vtp-official.webp",
     "heroImage": "https://keystoneliv.com/public/uploads/property/eu7ZJIm7DagLiWWVFPW2msrtCyUQdEIcLf4u8CPr.webp",
-    "description": "VTP Realty is Pune\u2019s leading real estate brand celebrated for Maximum Livable Area (MLA) homes, township developments, and high construction velocity across Kharadi, Hinjewadi, and Mahalunge.",
+    "description": "VTP Realty is Pune’s leading real estate brand celebrated for Maximum Livable Area (MLA) homes, township developments, and high construction velocity across Kharadi, Hinjewadi, and Mahalunge.",
     "establishedYear": 2011,
     "totalProjects": 26,
     "ongoingProjects": 5,
@@ -113,7 +113,7 @@ export const BUILDERS: Builder[] = [
     "slug": "lodha-group",
     "logo": "/images/builders/lodha-official.svg",
     "heroImage": "https://www.lodhagroup.com/sites/default/files/projects/banner/Spotlight_Lodha-Belmondo_1903X800_0.jpg",
-    "description": "Lodha Group (Macrotech Developers) is one of India\u2019s largest real estate developers delivering world-class residences, luxury amenities, and grand master-planned developments in Pune.",
+    "description": "Lodha Group (Macrotech Developers) is one of India’s largest real estate developers delivering world-class residences, luxury amenities, and grand master-planned developments in Pune.",
     "establishedYear": 1980,
     "totalProjects": 25,
     "ongoingProjects": 5,
@@ -133,7 +133,7 @@ export const BUILDERS: Builder[] = [
     "slug": "panchshil-realty",
     "logo": "/images/builders/panchshil-official.webp",
     "heroImage": "https://keystoneliv.com/public/uploads/property/WQDgrXOUlEW3lrJuTVXdijlc3HUZMVKaA76af70F.webp",
-    "description": "Panchshil Realty is Pune\u2019s pinnacle of luxury real estate, introducing world brands including Trump Towers, YOO Pune, World Trade Center Pune, and EON Free Zone.",
+    "description": "Panchshil Realty is Pune’s pinnacle of luxury real estate, introducing world brands including Trump Towers, YOO Pune, World Trade Center Pune, and EON Free Zone.",
     "establishedYear": 2002,
     "totalProjects": 4,
     "ongoingProjects": 5,
@@ -151,7 +151,7 @@ export const BUILDERS: Builder[] = [
     "slug": "rohan-builders",
     "logo": "/images/builders/rohan-official.webp",
     "heroImage": "https://keystoneliv.com/public/uploads/property/3IXVm0CGbGygZ1umE9EqC4B0hP5Box6NNUOWrnMR.webp",
-    "description": "Rohan Builders is celebrated for pioneering the PLUS Home concept in Pune \u2014 focusing on Perfect Ventilation, Lively Light, Utmost Privacy, and Smart Space design.",
+    "description": "Rohan Builders is celebrated for pioneering the PLUS Home concept in Pune — focusing on Perfect Ventilation, Lively Light, Utmost Privacy, and Smart Space design.",
     "establishedYear": 1993,
     "totalProjects": 18,
     "ongoingProjects": 5,
@@ -190,7 +190,7 @@ export const BUILDERS: Builder[] = [
     "slug": "pride-purple-group",
     "logo": "/images/builders/pride-purple-official.webp",
     "heroImage": "https://keystoneliv.com/public/uploads/property/pyfCcZQGbXLGoumWmHpNJZu7lOdvBE2m8hqD7GBs.webp",
-    "description": "Pride Purple Group has shaped Pune\u2019s skyline across Hinjewadi, Wakad, and Baner with over two decades of customer trust, commercial IT towers, and premium lifestyle communities.",
+    "description": "Pride Purple Group has shaped Pune’s skyline across Hinjewadi, Wakad, and Baner with over two decades of customer trust, commercial IT towers, and premium lifestyle communities.",
     "establishedYear": 2001,
     "totalProjects": 21,
     "ongoingProjects": 5,
@@ -230,7 +230,7 @@ export const BUILDERS: Builder[] = [
     "slug": "gera-developments",
     "logo": "/images/builders/gera-official.webp",
     "heroImage": "https://keystoneliv.com/public/uploads/property/Clv6QVczOiJD0bNhVQSdUoYvHCzVM92HasWLD3ET.webp",
-    "description": "Gera Developments is India\u2019s pioneer of ChildCentric\u00ae Homes with an unprecedented 7-Year Warranty, delivering landmark projects across Kharadi and Hinjewadi.",
+    "description": "Gera Developments is India’s pioneer of ChildCentric® Homes with an unprecedented 7-Year Warranty, delivering landmark projects across Kharadi and Hinjewadi.",
     "establishedYear": 1970,
     "totalProjects": 7,
     "ongoingProjects": 5,
@@ -248,19 +248,22 @@ export const BUILDERS: Builder[] = [
     "name": "Kasturi Housing",
     "slug": "kasturi-housing",
     "logo": "/images/builders/kasturi.svg",
-    "heroImage": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
-    "description": "Kasturi Housing is Pune\u2019s premier bespoke luxury developer, famed for The Balmoral collection and minimalist architecture with global engineering standards.",
+    "heroImage": "https://kasturi.com/images/projects-balmoral-hillside/Project-page-banner_1.jpg",
+    "description": "Kasturi Housing is Pune's leading boutique luxury developer since 1999, renowned for architectural precision and iconic developments including The Balmoral Towers, The Balmoral Hillside, The Balmoral Riverside, Eon Homes, Apostrophe Hinjawadi, and Lord's Estate.",
     "establishedYear": 1999,
-    "totalProjects": 11,
-    "ongoingProjects": 5,
+    "totalProjects": 12,
+    "ongoingProjects": 6,
     "trustScore": 9.7,
     "isVerified": true,
     "locations": [
       "Hinjewadi",
-      "Balewadi"
+      "Baner",
+      "Balewadi",
+      "Shivaji Nagar",
+      "Wakad"
     ],
     "experience": 27,
-    "website": "https://kasturi.com"
+    "website": "https://kasturi.com/"
   },
   {
     "id": "b-mahindra",
@@ -268,7 +271,7 @@ export const BUILDERS: Builder[] = [
     "slug": "mahindra-lifespaces",
     "logo": "/images/builders/mahindra-lifespaces-official.webp",
     "heroImage": "https://keystoneliv.com/public/uploads/property/7R1KntHtZGpJcf1ID73ZhW6Bmbi6t69x1dDPXrCk.webp",
-    "description": "Mahindra Lifespace Developers brings Mahindra Group\u2019s trust and green building expertise to Pune with IGBC Net-Zero energy and sustainable homes.",
+    "description": "Mahindra Lifespace Developers brings Mahindra Group’s trust and green building expertise to Pune with IGBC Net-Zero energy and sustainable homes.",
     "establishedYear": 1994,
     "totalProjects": 20,
     "ongoingProjects": 5,
@@ -308,7 +311,7 @@ export const BUILDERS: Builder[] = [
     "slug": "bramhacorp",
     "logo": "/images/builders/bramhacorp-official.webp",
     "heroImage": "https://keystoneliv.com/public/uploads/property/e1Yisy3QN19cU13poeL9foZvCwjxU3tEAiuqtDxW.webp",
-    "description": "BramhaCorp is Pune\u2019s pioneer in bringing world hospitality and branded residences, including Sheraton Grand, Le Meridien, and F-Residences.",
+    "description": "BramhaCorp is Pune’s pioneer in bringing world hospitality and branded residences, including Sheraton Grand, Le Meridien, and F-Residences.",
     "establishedYear": 1982,
     "totalProjects": 4,
     "ongoingProjects": 5,
@@ -328,7 +331,7 @@ export const BUILDERS: Builder[] = [
     "slug": "amanora-park-town",
     "logo": "/images/builders/amanora.svg",
     "heroImage": "https://keystoneliv.com/public/uploads/property/OdEtAJGuBRZ8wWA1HACcHXBrWsP2uqZofPBtjreG.webp",
-    "description": "Amanora Park Town by City Corporation is Maharashtra\u2019s first accredited 400-acre smart township in Hadapsar Pune, featuring Gateway Towers and Future Towers.",
+    "description": "Amanora Park Town by City Corporation is Maharashtra’s first accredited 400-acre smart township in Hadapsar Pune, featuring Gateway Towers and Future Towers.",
     "establishedYear": 2007,
     "totalProjects": 2,
     "ongoingProjects": 5,
@@ -394,7 +397,7 @@ export const BUILDERS: Builder[] = [
     "slug": "kalpataru",
     "logo": "/images/builders/kalpataru-official.svg",
     "heroImage": "https://keystoneliv.com/public/uploads/property/Tma48Vkc54lmiZ0fVKe7BOE9Mekbtpx5PgEUl8pW.webp",
-    "description": "Kalpataru is one of India\u2019s most awarded real estate companies, creating luxury landmark gated estates in Baner and Bavdhan Pune.",
+    "description": "Kalpataru is one of India’s most awarded real estate companies, creating luxury landmark gated estates in Baner and Bavdhan Pune.",
     "establishedYear": 1969,
     "totalProjects": 5,
     "ongoingProjects": 5,
@@ -413,7 +416,7 @@ export const BUILDERS: Builder[] = [
     "slug": "sobha-limited",
     "logo": "/images/builders/sobha-official.svg",
     "heroImage": "https://keystoneliv.com/public/uploads/property/udgWlmoH6ofCgYL184zKnPq8Zexr2l7fEoztyewT.webp",
-    "description": "Sobha Limited is India\u2019s only backward integrated real estate giant, renowned for unparalleled German-standard build quality in Kothrud Pune.",
+    "description": "Sobha Limited is India’s only backward integrated real estate giant, renowned for unparalleled German-standard build quality in Kothrud Pune.",
     "establishedYear": 1995,
     "totalProjects": 3,
     "ongoingProjects": 5,
@@ -5675,5 +5678,26 @@ export const BUILDERS: Builder[] = [
       "Kothrud",
       "Pune"
     ]
+  },
+  {
+    "id": "b-abil-group",
+    "name": "ABIL Group",
+    "slug": "abil-group",
+    "logo": "/images/builders/abil-group.svg",
+    "heroImage": "https://castelroyalet9.abilgroup.com/media/images/banner/banner1-xl-15-1-25.webp",
+    "description": "ABIL Group (Avinash Bhosale Group) is a premier Pune luxury real estate and hospitality developer known for landmark ultra-luxury residential estates like Castel Royalé in Range Hills, Bhosale Nagar Extension.",
+    "establishedYear": 1979,
+    "totalProjects": 15,
+    "ongoingProjects": 3,
+    "locations": [
+      "Shivaji Nagar",
+      "Bhosale Nagar",
+      "Koregaon Park"
+    ],
+    "experience": 45,
+    "trustScore": 9.4,
+    "isVerified": true,
+    "mobile": "+91 9011 388 889",
+    "website": "https://castelroyalet9.abilgroup.com/"
   }
 ];

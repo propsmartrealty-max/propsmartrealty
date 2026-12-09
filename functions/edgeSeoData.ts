@@ -23,6 +23,7 @@ export interface EdgeLocalityInfo {
     n: string; // name
     c: string; // city
     p?: number; // avgPriceSqft
+    kw?: string; // micro-market keywords
 }
 
 export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
@@ -646,9 +647,9 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
     "l": "Hinjewadi",
     "c": "Pune",
     "p": "\u20b988.00 L",
-    "r": "P52100031595",
-    "i": "https://keystoneliv.com/public/uploads/property/Kc9WrFfiUHLEzOWKPwF0yAt4AFwu6yogpoLOfgi1.webp",
-    "d": "Kasturi Apostrophe by Kasturi Housing represents modern residential excellence in Hinjewadi, Pune. Strategically located with direct access to Pune's prime business parks, tech hubs, and reputed educational institutions, this premium development offe",
+    "r": "P52100080628",
+    "i": "https://kasturi.com/images/projects-apostrophe-hinjawadi/hero-render.jpg",
+    "d": "Quintessential. Modern. Yours. Apostrophe Hinjawadi by Kasturi Housing offers contemporary 2 BHK residences in Hinjawadi Phase 3, Pune. Designed around modern routines with polished porcelain flooring, centrally air-conditioned spaces, elegant false",
     "cf": [
       "2 BHK"
     ]
@@ -658,13 +659,12 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
     "b": "Kasturi Housing",
     "l": "Hinjewadi",
     "c": "Pune",
-    "p": "\u20b91.07 Cr",
-    "r": "P52100026429",
-    "i": "https://keystoneliv.com/public/uploads/property/hktier2sHXP4K72r1KJuALKWEkO0q8C2EMl3ZeVO.webp",
-    "d": "Kasturi Eon Homes by Kasturi Housing represents modern residential excellence in Hinjewadi, Pune. Strategically located with direct access to Pune's prime business parks, tech hubs, and reputed educational institutions, this premium development offer",
+    "p": "\u20b91.15 Cr",
+    "r": "P52100055358",
+    "i": "https://kasturi.com/images/projects-eon-homes/Eon-banner-page.jpg",
+    "d": "Modern Living, Perfected. Eon Homes by Kasturi Housing spans 22 acres with 12 contemporary towers and Club EON in Hinjawadi Phase 3, Pune.  Offering 2 BHK Comfort (839 sq.ft. from \u20b91.15 Cr*), 3 BHK Mini Comfort (973 sq.ft. from \u20b91.42 Cr*), and 3 BHK",
     "cf": [
       "2 BHK",
-      "2.5 BHK",
       "3 BHK"
     ]
   },
@@ -673,14 +673,13 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
     "b": "Kasturi Housing",
     "l": "Balewadi",
     "c": "Pune",
-    "p": "\u20b92.13 Cr",
+    "p": "\u20b92.37 Cr",
     "r": "P52100047008",
-    "i": "https://keystoneliv.com/public/uploads/property/uWtUJyzOstqZeclQtHvZOYivrkFxSlpcBtUzkk5j.webp",
-    "d": "The Balmoral Towers by Kasturi Housing is a benchmark of ultra-luxury living on Balewadi High Street, Pune. Featuring international concierge services, German engineered fixtures, and sprawling 3 & 4 BHK residences starting from \u20b92.13 Cr up to \u20b96.11",
+    "i": "https://kasturi.com/images/projects-balmoral-tower/tower-banner.png",
+    "d": "At the pinnacle of the High Life. The Balmoral Towers by Kasturi Housing offers limited-edition 3 & 4-bed luxury residences in Balewadi, minutes from Balewadi High Street.  3 BHK residences span 1,377 sq.ft. (starting from \u20b92.37 Cr*) and 4 BHK reside",
     "cf": [
       "3 BHK",
-      "4 BHK",
-      "5.5 BHK"
+      "4 BHK"
     ]
   },
   "mahindra-happinest": {
@@ -9746,15 +9745,15 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
       "4 BHK"
     ]
   },
-  "the-balmoral-riverside-balewadi-pune": {
+  "the-balmoral-riverside": {
     "t": "The Balmoral Riverside",
     "b": "Kasturi Housing",
     "l": "Balewadi",
     "c": "Pune",
-    "p": "\u20b92.45 Cr",
-    "r": "P52100028914",
-    "i": "https://keystoneliv.com/public/uploads/property/jbCsemSHSujdq78L1M4Y9Z2T5X8V1P7Q3A9S6K2L.webp",
-    "d": "The Balmoral Riverside by Kasturi Housing is a boutique riverfront ultra-luxury sanctuary in Balewadi. Overlooking the Mula River with German Poggenpohl kitchens, floor-to-ceiling glass facades, and bespoke single-tower privacy.",
+    "p": "\u20b92.77 Cr",
+    "r": "P52100052436",
+    "i": "https://kasturi.com/images/projects-balmoral-riverside/riverside-banner.jpg",
+    "d": "A Riverside Fortress in Balewadi. The Balmoral Riverside by Kasturi Housing offers limited-edition 3 & 4 BHK residences minutes away from Balewadi High Street's fine dining, business hubs, and lifestyle destinations.  3 BHK residences span 1,377 sq.f",
     "cf": [
       "3 BHK",
       "4 BHK"
@@ -9915,19 +9914,18 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
       "3 BHK"
     ]
   },
-  "the-balmoral-hillside-baner-pune": {
+  "the-balmoral-hillside": {
     "t": "The Balmoral Hillside",
     "b": "Kasturi Housing",
     "l": "Baner",
     "c": "Pune",
-    "p": "\u20b93.10 Cr",
-    "r": "P52100034189",
-    "i": "https://www.koltepatil.com/assets/images/life-republic/lr-banner.jpg",
-    "d": "The Balmoral Hillside by Kasturi Housing is an ultra-luxury hillside enclave nestled against the Baner hills bio-reserve. Featuring floor-to-ceiling glass, Italian marble, and bespoke private sky terraces with zero buyer brokerage.",
+    "p": "\u20b95.84 Cr",
+    "r": "P52100052022",
+    "i": "https://kasturi.com/images/projects-balmoral-hillside/Project-page-banner_1.jpg",
+    "d": "Your Palace by the Hills. The Balmoral Hillside by Kasturi Housing offers limited-edition 4.5 & 5.5-bed ultra-luxury residences in one of Baner's most prestigious stretches, featuring private decks with sweeping verdant hill views.  4.5 BHK (King) re",
     "cf": [
-      "3 BHK",
-      "4 BHK",
-      "5 BHK"
+      "4.5 BHK",
+      "5.5 BHK"
     ]
   },
   "the-balmoral-estate-baner-pune": {
@@ -13663,6 +13661,50 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
       "2 BHK",
       "3 BHK"
     ]
+  },
+  "kasturi-lords-estate": {
+    "t": "Kasturi Lord's Estate",
+    "b": "Kasturi Housing",
+    "l": "Shivaji Nagar",
+    "c": "Pune",
+    "p": "On Request",
+    "r": "A031262401295",
+    "i": "https://kasturi.com/images/projects-lords-estate/lordbannerimg.jpg",
+    "d": "An Address of Lordship in Modibaug, Shivaji Nagar, Pune. Rising 13 storeys above Shivaji Nagar, Lord's Estate by Kasturi Housing is an ultra-private enclave of just 9 residences with 3 penthouse levels and one residence per floor.  Spanning nearly 3,",
+    "cf": [
+      "4 BHK",
+      "Penthouse"
+    ]
+  },
+  "castel-royale-tower-nine": {
+    "t": "Castel Royal\u00e9 Tower Nine",
+    "b": "ABIL Group",
+    "l": "Shivaji Nagar",
+    "c": "Pune",
+    "p": "\u20b910.50 Cr",
+    "r": "P52100052260",
+    "i": "https://castelroyalet9.abilgroup.com/media/images/banner/banner1-xl-15-1-25.webp",
+    "d": "Nestled in a lush, green natural setting spread over 15 acres at Range Hills, Bhosale Nagar Extension (near Pune University & Khadki), Castel Royal\u00e9 Tower Nine by ABIL Group delivers ultra-luxury residential living at its highest level of refinement.",
+    "cf": [
+      "3 BHK",
+      "4 BHK",
+      "5 BHK"
+    ]
+  },
+  "kohinoor-viva-pixel-phase-2": {
+    "t": "Kohinoor Viva Pixel Phase II",
+    "b": "Kohinoor Group",
+    "l": "Dhanori",
+    "c": "Pune",
+    "p": "\u20b972.00 L",
+    "r": "P52100053030",
+    "i": "https://iamkohinoor.com//media/68565eb51b49b_frame1100377337.webp",
+    "d": "Kohinoor Viva Pixel Phase II by Kohinoor Group offers premium 2, 3 & 4 Bed homes in Dhanori, Pune. Designed with Sada Sukhi Raho engineering, spacious layouts, and 50%+ open recreational spaces near Viman Nagar & Pune Airport.",
+    "cf": [
+      "2 BHK",
+      "3 BHK",
+      "4 BHK"
+    ]
   }
 };
 
@@ -13730,7 +13772,7 @@ export const EDGE_BUILDERS: Record<string, EdgeBuilderInfo> = {
   "kasturi-housing": {
     "n": "Kasturi Housing",
     "l": "/images/builders/kasturi.svg",
-    "d": "Kasturi Housing is Pune\u2019s premier bespoke luxury developer, famed for The Balmoral collection and minimalist architecture with global engineering standards."
+    "d": "Kasturi Housing is Pune's leading boutique luxury developer since 1999, renowned for architectural precision and iconic developments including The Balmoral Towers, The Balmoral Hillside, The Balmoral Riverside, Eon Homes, Apostrophe Hinjawadi, and Lo"
   },
   "mahindra-lifespaces": {
     "n": "Mahindra Lifespaces",
@@ -15251,6 +15293,11 @@ export const EDGE_BUILDERS: Record<string, EdgeBuilderInfo> = {
     "n": "Alibaug Luxury Estates",
     "l": "/images/builders/alibaug-developers.svg",
     "d": "Alibaug Luxury Estates develops gated residential enclaves, boutique apartments, and coastal plots in Alibaug Town and Varsoli."
+  },
+  "abil-group": {
+    "n": "ABIL Group",
+    "l": "/images/builders/abil-group.svg",
+    "d": "ABIL Group (Avinash Bhosale Group) is a premier Pune luxury real estate and hospitality developer known for landmark ultra-luxury residential estates like Castel Royal\u00e9 in Range Hills, Bhosale Nagar Extension."
   }
 };
 
@@ -15258,761 +15305,913 @@ export const EDGE_LOCALITIES: Record<string, EdgeLocalityInfo> = {
   "hinjewadi": {
     "n": "Hinjewadi",
     "c": "Pune",
-    "p": 7800
+    "p": 7800,
+    "kw": "flats in Hinjewadi, flats in Hinjewadi Pune, apartments in Hinjewadi Pune, properties in Hinjewadi Pune, new launch projects in Hinjewadi, ready to move flats in Hinjewadi, under construction projects in Hinjewadi, 1 BHK flats in Hinjewadi, 2 BHK flats in Hinjewadi Pune, 3 BHK flats in Hinjewadi Pune, 4 BHK luxury flats in Hinjewadi, Hinjewadi real estate price per sq ft"
   },
   "baner": {
     "n": "Baner",
     "c": "Pune",
-    "p": 10500
+    "p": 10500,
+    "kw": "flats in Baner, flats in Baner Pune, apartments in Baner Pune, properties in Baner Pune, new launch projects in Baner, ready to move flats in Baner, under construction projects in Baner, 1 BHK flats in Baner, 2 BHK flats in Baner Pune, 3 BHK flats in Baner Pune, 4 BHK luxury flats in Baner, Baner real estate price per sq ft"
   },
   "balewadi": {
     "n": "Balewadi",
     "c": "Pune",
-    "p": 9800
+    "p": 9800,
+    "kw": "flats in Balewadi, flats in Balewadi Pune, apartments in Balewadi Pune, properties in Balewadi Pune, new launch projects in Balewadi, ready to move flats in Balewadi, under construction projects in Balewadi, 1 BHK flats in Balewadi, 2 BHK flats in Balewadi Pune, 3 BHK flats in Balewadi Pune, 4 BHK luxury flats in Balewadi, Balewadi real estate price per sq ft"
   },
   "wakad": {
     "n": "Wakad",
     "c": "Pune",
-    "p": 8200
+    "p": 8200,
+    "kw": "flats in Wakad, flats in Wakad Pune, apartments in Wakad Pune, properties in Wakad Pune, new launch projects in Wakad, ready to move flats in Wakad, under construction projects in Wakad, 1 BHK flats in Wakad, 2 BHK flats in Wakad Pune, 3 BHK flats in Wakad Pune, 4 BHK luxury flats in Wakad, Wakad real estate price per sq ft"
   },
   "punawale": {
     "n": "Punawale",
     "c": "Pune",
-    "p": 6900
+    "p": 6900,
+    "kw": "flats in Punawale, flats in Punawale Pune, apartments in Punawale Pune, properties in Punawale Pune, new launch projects in Punawale, ready to move flats in Punawale, under construction projects in Punawale, 1 BHK flats in Punawale, 2 BHK flats in Punawale Pune, 3 BHK flats in Punawale Pune, 4 BHK luxury flats in Punawale, Punawale real estate price per sq ft"
   },
   "tathawade": {
     "n": "Tathawade",
     "c": "Pune",
-    "p": 7500
+    "p": 7500,
+    "kw": "flats in Tathawade, flats in Tathawade Pune, apartments in Tathawade Pune, properties in Tathawade Pune, new launch projects in Tathawade, ready to move flats in Tathawade, under construction projects in Tathawade, 1 BHK flats in Tathawade, 2 BHK flats in Tathawade Pune, 3 BHK flats in Tathawade Pune, 4 BHK luxury flats in Tathawade, Tathawade real estate price per sq ft"
   },
   "aundh": {
     "n": "Aundh",
     "c": "Pune",
-    "p": 12800
+    "p": 12800,
+    "kw": "flats in Aundh, flats in Aundh Pune, apartments in Aundh Pune, properties in Aundh Pune, new launch projects in Aundh, ready to move flats in Aundh, under construction projects in Aundh, 1 BHK flats in Aundh, 2 BHK flats in Aundh Pune, 3 BHK flats in Aundh Pune, 4 BHK luxury flats in Aundh, Aundh real estate price per sq ft"
   },
   "pashan": {
     "n": "Pashan",
     "c": "Pune",
-    "p": 9400
+    "p": 9400,
+    "kw": "flats in Pashan, flats in Pashan Pune, apartments in Pashan Pune, properties in Pashan Pune, new launch projects in Pashan, ready to move flats in Pashan, under construction projects in Pashan, 1 BHK flats in Pashan, 2 BHK flats in Pashan Pune, 3 BHK flats in Pashan Pune, 4 BHK luxury flats in Pashan, Pashan real estate price per sq ft"
   },
   "bavdhan": {
     "n": "Bavdhan",
     "c": "Pune",
-    "p": 8900
+    "p": 8900,
+    "kw": "flats in Bavdhan, flats in Bavdhan Pune, apartments in Bavdhan Pune, properties in Bavdhan Pune, new launch projects in Bavdhan, ready to move flats in Bavdhan, under construction projects in Bavdhan, 1 BHK flats in Bavdhan, 2 BHK flats in Bavdhan Pune, 3 BHK flats in Bavdhan Pune, 4 BHK luxury flats in Bavdhan, Bavdhan real estate price per sq ft"
   },
   "mahalunge": {
     "n": "Mahalunge",
     "c": "Pune",
-    "p": 7200
+    "p": 7200,
+    "kw": "flats in Mahalunge, flats in Mahalunge Pune, apartments in Mahalunge Pune, properties in Mahalunge Pune, new launch projects in Mahalunge, ready to move flats in Mahalunge, under construction projects in Mahalunge, 1 BHK flats in Mahalunge, 2 BHK flats in Mahalunge Pune, 3 BHK flats in Mahalunge Pune, 4 BHK luxury flats in Mahalunge, Mahalunge real estate price per sq ft"
   },
   "bhugaon": {
     "n": "Bhugaon",
     "c": "Pune",
-    "p": 7600
+    "p": 7600,
+    "kw": "flats in Bhugaon, flats in Bhugaon Pune, apartments in Bhugaon Pune, properties in Bhugaon Pune, new launch projects in Bhugaon, ready to move flats in Bhugaon, under construction projects in Bhugaon, 1 BHK flats in Bhugaon, 2 BHK flats in Bhugaon Pune, 3 BHK flats in Bhugaon Pune, 4 BHK luxury flats in Bhugaon, Bhugaon real estate price per sq ft"
   },
   "ravet": {
     "n": "Ravet",
     "c": "Pune",
-    "p": 7300
+    "p": 7300,
+    "kw": "flats in Ravet, flats in Ravet Pune, apartments in Ravet Pune, properties in Ravet Pune, new launch projects in Ravet, ready to move flats in Ravet, under construction projects in Ravet, 1 BHK flats in Ravet, 2 BHK flats in Ravet Pune, 3 BHK flats in Ravet Pune, 4 BHK luxury flats in Ravet, Ravet real estate price per sq ft"
   },
   "mamurdi": {
     "n": "Mamurdi",
     "c": "Pune",
-    "p": 6800
+    "p": 6800,
+    "kw": "flats in Mamurdi, flats in Mamurdi Pune, apartments in Mamurdi Pune, properties in Mamurdi Pune, new launch projects in Mamurdi, ready to move flats in Mamurdi, under construction projects in Mamurdi, 1 BHK flats in Mamurdi, 2 BHK flats in Mamurdi Pune, 3 BHK flats in Mamurdi Pune, 4 BHK luxury flats in Mamurdi, Mamurdi real estate price per sq ft"
   },
   "kiwale": {
     "n": "Kiwale",
     "c": "Pune",
-    "p": 6500
+    "p": 6500,
+    "kw": "flats in Kiwale, flats in Kiwale Pune, apartments in Kiwale Pune, properties in Kiwale Pune, new launch projects in Kiwale, ready to move flats in Kiwale, under construction projects in Kiwale, 1 BHK flats in Kiwale, 2 BHK flats in Kiwale Pune, 3 BHK flats in Kiwale Pune, 4 BHK luxury flats in Kiwale, Kiwale real estate price per sq ft"
   },
   "pimple-nilakh": {
     "n": "Pimple Nilakh",
     "c": "Pune",
-    "p": 9200
+    "p": 9200,
+    "kw": "flats in Pimple Nilakh, flats in Pimple Nilakh Pune, apartments in Pimple Nilakh Pune, properties in Pimple Nilakh Pune, new launch projects in Pimple Nilakh, ready to move flats in Pimple Nilakh, under construction projects in Pimple Nilakh, 1 BHK flats in Pimple Nilakh, 2 BHK flats in Pimple Nilakh Pune, 3 BHK flats in Pimple Nilakh Pune, 4 BHK luxury flats in Pimple Nilakh, Pimple Nilakh real estate price per sq ft"
   },
   "pimple-saudagar": {
     "n": "Pimple Saudagar",
     "c": "Pune",
-    "p": 8400
+    "p": 8400,
+    "kw": "flats in Pimple Saudagar, flats in Pimple Saudagar Pune, apartments in Pimple Saudagar Pune, properties in Pimple Saudagar Pune, new launch projects in Pimple Saudagar, ready to move flats in Pimple Saudagar, under construction projects in Pimple Saudagar, 1 BHK flats in Pimple Saudagar, 2 BHK flats in Pimple Saudagar Pune, 3 BHK flats in Pimple Saudagar Pune, 4 BHK luxury flats in Pimple Saudagar, Pimple Saudagar real estate price per sq ft"
   },
   "sus": {
     "n": "Sus",
     "c": "Pune",
-    "p": 7100
+    "p": 7100,
+    "kw": "flats in Sus, flats in Sus Pune, apartments in Sus Pune, properties in Sus Pune, new launch projects in Sus, ready to move flats in Sus, under construction projects in Sus, 1 BHK flats in Sus, 2 BHK flats in Sus Pune, 3 BHK flats in Sus Pune, 4 BHK luxury flats in Sus, Sus real estate price per sq ft"
   },
   "pirangut": {
     "n": "Pirangut",
     "c": "Pune",
-    "p": 5400
+    "p": 5400,
+    "kw": "flats in Pirangut, flats in Pirangut Pune, apartments in Pirangut Pune, properties in Pirangut Pune, new launch projects in Pirangut, ready to move flats in Pirangut, under construction projects in Pirangut, 1 BHK flats in Pirangut, 2 BHK flats in Pirangut Pune, 3 BHK flats in Pirangut Pune, 4 BHK luxury flats in Pirangut, Pirangut real estate price per sq ft"
   },
   "lavale": {
     "n": "Lavale",
     "c": "Pune",
-    "p": 6800
+    "p": 6800,
+    "kw": "flats in Lavale, flats in Lavale Pune, apartments in Lavale Pune, properties in Lavale Pune, new launch projects in Lavale, ready to move flats in Lavale, under construction projects in Lavale, 1 BHK flats in Lavale, 2 BHK flats in Lavale Pune, 3 BHK flats in Lavale Pune, 4 BHK luxury flats in Lavale, Lavale real estate price per sq ft"
   },
   "nande": {
     "n": "Nande",
     "c": "Pune",
-    "p": 6500
+    "p": 6500,
+    "kw": "flats in Nande, flats in Nande Pune, apartments in Nande Pune, properties in Nande Pune, new launch projects in Nande, ready to move flats in Nande, under construction projects in Nande, 1 BHK flats in Nande, 2 BHK flats in Nande Pune, 3 BHK flats in Nande Pune, 4 BHK luxury flats in Nande, Nande real estate price per sq ft"
   },
   "maan": {
     "n": "Maan",
     "c": "Pune",
-    "p": 6900
+    "p": 6900,
+    "kw": "flats in Maan, flats in Maan Pune, apartments in Maan Pune, properties in Maan Pune, new launch projects in Maan, ready to move flats in Maan, under construction projects in Maan, 1 BHK flats in Maan, 2 BHK flats in Maan Pune, 3 BHK flats in Maan Pune, 4 BHK luxury flats in Maan, Maan real estate price per sq ft"
   },
   "jambe": {
     "n": "Jambe",
     "c": "Pune",
-    "p": 6400
+    "p": 6400,
+    "kw": "flats in Jambe, flats in Jambe Pune, apartments in Jambe Pune, properties in Jambe Pune, new launch projects in Jambe, ready to move flats in Jambe, under construction projects in Jambe, 1 BHK flats in Jambe, 2 BHK flats in Jambe Pune, 3 BHK flats in Jambe Pune, 4 BHK luxury flats in Jambe, Jambe real estate price per sq ft"
   },
   "sangavade": {
     "n": "Sangavade",
     "c": "Pune",
-    "p": 6200
+    "p": 6200,
+    "kw": "flats in Sangavade, flats in Sangavade Pune, apartments in Sangavade Pune, properties in Sangavade Pune, new launch projects in Sangavade, ready to move flats in Sangavade, under construction projects in Sangavade, 1 BHK flats in Sangavade, 2 BHK flats in Sangavade Pune, 3 BHK flats in Sangavade Pune, 4 BHK luxury flats in Sangavade, Sangavade real estate price per sq ft"
   },
   "somatane": {
     "n": "Somatane",
     "c": "Pune",
-    "p": 5900
+    "p": 5900,
+    "kw": "flats in Somatane, flats in Somatane Pune, apartments in Somatane Pune, properties in Somatane Pune, new launch projects in Somatane, ready to move flats in Somatane, under construction projects in Somatane, 1 BHK flats in Somatane, 2 BHK flats in Somatane Pune, 3 BHK flats in Somatane Pune, 4 BHK luxury flats in Somatane, Somatane real estate price per sq ft"
   },
   "kharadi": {
     "n": "Kharadi",
     "c": "Pune",
-    "p": 9600
+    "p": 9600,
+    "kw": "flats in Kharadi, flats in Kharadi Pune, apartments in Kharadi Pune, properties in Kharadi Pune, new launch projects in Kharadi, ready to move flats in Kharadi, under construction projects in Kharadi, 1 BHK flats in Kharadi, 2 BHK flats in Kharadi Pune, 3 BHK flats in Kharadi Pune, 4 BHK luxury flats in Kharadi, Kharadi real estate price per sq ft"
   },
   "viman-nagar": {
     "n": "Viman Nagar",
     "c": "Pune",
-    "p": 11800
+    "p": 11800,
+    "kw": "flats in Viman Nagar, flats in Viman Nagar Pune, apartments in Viman Nagar Pune, properties in Viman Nagar Pune, new launch projects in Viman Nagar, ready to move flats in Viman Nagar, under construction projects in Viman Nagar, 1 BHK flats in Viman Nagar, 2 BHK flats in Viman Nagar Pune, 3 BHK flats in Viman Nagar Pune, 4 BHK luxury flats in Viman Nagar, Viman Nagar real estate price per sq ft"
   },
   "kalyani-nagar": {
     "n": "Kalyani Nagar",
     "c": "Pune",
-    "p": 14200
+    "p": 14200,
+    "kw": "flats in Kalyani Nagar, flats in Kalyani Nagar Pune, apartments in Kalyani Nagar Pune, properties in Kalyani Nagar Pune, new launch projects in Kalyani Nagar, ready to move flats in Kalyani Nagar, under construction projects in Kalyani Nagar, 1 BHK flats in Kalyani Nagar, 2 BHK flats in Kalyani Nagar Pune, 3 BHK flats in Kalyani Nagar Pune, 4 BHK luxury flats in Kalyani Nagar, Kalyani Nagar real estate price per sq ft"
   },
   "koregaon-park": {
     "n": "Koregaon Park",
     "c": "Pune",
-    "p": 15800
+    "p": 15800,
+    "kw": "flats in Koregaon Park, flats in Koregaon Park Pune, apartments in Koregaon Park Pune, properties in Koregaon Park Pune, new launch projects in Koregaon Park, ready to move flats in Koregaon Park, under construction projects in Koregaon Park, 1 BHK flats in Koregaon Park, 2 BHK flats in Koregaon Park Pune, 3 BHK flats in Koregaon Park Pune, 4 BHK luxury flats in Koregaon Park, Koregaon Park real estate price per sq ft"
   },
   "magarpatta-city": {
     "n": "Magarpatta City",
     "c": "Pune",
-    "p": 9400
+    "p": 9400,
+    "kw": "flats in Magarpatta City, flats in Magarpatta City Pune, apartments in Magarpatta City Pune, properties in Magarpatta City Pune, new launch projects in Magarpatta City, ready to move flats in Magarpatta City, under construction projects in Magarpatta City, 1 BHK flats in Magarpatta City, 2 BHK flats in Magarpatta City Pune, 3 BHK flats in Magarpatta City Pune, 4 BHK luxury flats in Magarpatta City, Magarpatta City real estate price per sq ft"
   },
   "hadapsar": {
     "n": "Hadapsar",
     "c": "Pune",
-    "p": 8400
+    "p": 8400,
+    "kw": "flats in Hadapsar, flats in Hadapsar Pune, apartments in Hadapsar Pune, properties in Hadapsar Pune, new launch projects in Hadapsar, ready to move flats in Hadapsar, under construction projects in Hadapsar, 1 BHK flats in Hadapsar, 2 BHK flats in Hadapsar Pune, 3 BHK flats in Hadapsar Pune, 4 BHK luxury flats in Hadapsar, Hadapsar real estate price per sq ft"
   },
   "wagholi": {
     "n": "Wagholi",
     "c": "Pune",
-    "p": 6400
+    "p": 6400,
+    "kw": "flats in Wagholi, flats in Wagholi Pune, apartments in Wagholi Pune, properties in Wagholi Pune, new launch projects in Wagholi, ready to move flats in Wagholi, under construction projects in Wagholi, 1 BHK flats in Wagholi, 2 BHK flats in Wagholi Pune, 3 BHK flats in Wagholi Pune, 4 BHK luxury flats in Wagholi, Wagholi real estate price per sq ft"
   },
   "keshavnagar": {
     "n": "Keshav Nagar",
     "c": "Pune",
-    "p": 7900
+    "p": 7900,
+    "kw": "flats in Keshav Nagar, flats in Keshav Nagar Pune, apartments in Keshav Nagar Pune, properties in Keshav Nagar Pune, new launch projects in Keshav Nagar, ready to move flats in Keshav Nagar, under construction projects in Keshav Nagar, 1 BHK flats in Keshav Nagar, 2 BHK flats in Keshav Nagar Pune, 3 BHK flats in Keshav Nagar Pune, 4 BHK luxury flats in Keshav Nagar, Keshav Nagar real estate price per sq ft"
   },
   "mundhwa": {
     "n": "Mundhwa",
     "c": "Pune",
-    "p": 9100
+    "p": 9100,
+    "kw": "flats in Mundhwa, flats in Mundhwa Pune, apartments in Mundhwa Pune, properties in Mundhwa Pune, new launch projects in Mundhwa, ready to move flats in Mundhwa, under construction projects in Mundhwa, 1 BHK flats in Mundhwa, 2 BHK flats in Mundhwa Pune, 3 BHK flats in Mundhwa Pune, 4 BHK luxury flats in Mundhwa, Mundhwa real estate price per sq ft"
   },
   "dhanori": {
     "n": "Dhanori",
     "c": "Pune",
-    "p": 6800
+    "p": 6800,
+    "kw": "flats in Dhanori, flats in Dhanori Pune, apartments in Dhanori Pune, properties in Dhanori Pune, new launch projects in Dhanori, ready to move flats in Dhanori, under construction projects in Dhanori, 1 BHK flats in Dhanori, 2 BHK flats in Dhanori Pune, 3 BHK flats in Dhanori Pune, 4 BHK luxury flats in Dhanori, Dhanori real estate price per sq ft"
   },
   "lohegaon": {
     "n": "Lohegaon",
     "c": "Pune",
-    "p": 6100
+    "p": 6100,
+    "kw": "flats in Lohegaon, flats in Lohegaon Pune, apartments in Lohegaon Pune, properties in Lohegaon Pune, new launch projects in Lohegaon, ready to move flats in Lohegaon, under construction projects in Lohegaon, 1 BHK flats in Lohegaon, 2 BHK flats in Lohegaon Pune, 3 BHK flats in Lohegaon Pune, 4 BHK luxury flats in Lohegaon, Lohegaon real estate price per sq ft"
   },
   "wadgaon-sheri": {
     "n": "Wadgaon Sheri",
     "c": "Pune",
-    "p": 8700
+    "p": 8700,
+    "kw": "flats in Wadgaon Sheri, flats in Wadgaon Sheri Pune, apartments in Wadgaon Sheri Pune, properties in Wadgaon Sheri Pune, new launch projects in Wadgaon Sheri, ready to move flats in Wadgaon Sheri, under construction projects in Wadgaon Sheri, 1 BHK flats in Wadgaon Sheri, 2 BHK flats in Wadgaon Sheri Pune, 3 BHK flats in Wadgaon Sheri Pune, 4 BHK luxury flats in Wadgaon Sheri, Wadgaon Sheri real estate price per sq ft"
   },
   "shewalewadi": {
     "n": "Shewalewadi",
     "c": "Pune",
-    "p": 6700
+    "p": 6700,
+    "kw": "flats in Shewalewadi, flats in Shewalewadi Pune, apartments in Shewalewadi Pune, properties in Shewalewadi Pune, new launch projects in Shewalewadi, ready to move flats in Shewalewadi, under construction projects in Shewalewadi, 1 BHK flats in Shewalewadi, 2 BHK flats in Shewalewadi Pune, 3 BHK flats in Shewalewadi Pune, 4 BHK luxury flats in Shewalewadi, Shewalewadi real estate price per sq ft"
   },
   "manjri": {
     "n": "Manjri",
     "c": "Pune",
-    "p": 6300
+    "p": 6300,
+    "kw": "flats in Manjri, flats in Manjri Pune, apartments in Manjri Pune, properties in Manjri Pune, new launch projects in Manjri, ready to move flats in Manjri, under construction projects in Manjri, 1 BHK flats in Manjri, 2 BHK flats in Manjri Pune, 3 BHK flats in Manjri Pune, 4 BHK luxury flats in Manjri, Manjri real estate price per sq ft"
   },
   "manjari-khurd": {
     "n": "Manjari Khurd",
     "c": "Pune",
-    "p": 6400
+    "p": 6400,
+    "kw": "flats in Manjari Khurd, flats in Manjari Khurd Pune, apartments in Manjari Khurd Pune, properties in Manjari Khurd Pune, new launch projects in Manjari Khurd, ready to move flats in Manjari Khurd, under construction projects in Manjari Khurd, 1 BHK flats in Manjari Khurd, 2 BHK flats in Manjari Khurd Pune, 3 BHK flats in Manjari Khurd Pune, 4 BHK luxury flats in Manjari Khurd, Manjari Khurd real estate price per sq ft"
   },
   "yerwada": {
     "n": "Yerwada",
     "c": "Pune",
-    "p": 10200
+    "p": 10200,
+    "kw": "flats in Yerwada, flats in Yerwada Pune, apartments in Yerwada Pune, properties in Yerwada Pune, new launch projects in Yerwada, ready to move flats in Yerwada, under construction projects in Yerwada, 1 BHK flats in Yerwada, 2 BHK flats in Yerwada Pune, 3 BHK flats in Yerwada Pune, 4 BHK luxury flats in Yerwada, Yerwada real estate price per sq ft"
   },
   "ghorpadi": {
     "n": "Ghorpadi",
     "c": "Pune",
-    "p": 9800
+    "p": 9800,
+    "kw": "flats in Ghorpadi, flats in Ghorpadi Pune, apartments in Ghorpadi Pune, properties in Ghorpadi Pune, new launch projects in Ghorpadi, ready to move flats in Ghorpadi, under construction projects in Ghorpadi, 1 BHK flats in Ghorpadi, 2 BHK flats in Ghorpadi Pune, 3 BHK flats in Ghorpadi Pune, 4 BHK luxury flats in Ghorpadi, Ghorpadi real estate price per sq ft"
   },
   "phursungi": {
     "n": "Phursungi",
     "c": "Pune",
-    "p": 6200
+    "p": 6200,
+    "kw": "flats in Phursungi, flats in Phursungi Pune, apartments in Phursungi Pune, properties in Phursungi Pune, new launch projects in Phursungi, ready to move flats in Phursungi, under construction projects in Phursungi, 1 BHK flats in Phursungi, 2 BHK flats in Phursungi Pune, 3 BHK flats in Phursungi Pune, 4 BHK luxury flats in Phursungi, Phursungi real estate price per sq ft"
   },
   "kothrud": {
     "n": "Kothrud",
     "c": "Pune",
-    "p": 12800
+    "p": 12800,
+    "kw": "flats in Kothrud, flats in Kothrud Pune, apartments in Kothrud Pune, properties in Kothrud Pune, new launch projects in Kothrud, ready to move flats in Kothrud, under construction projects in Kothrud, 1 BHK flats in Kothrud, 2 BHK flats in Kothrud Pune, 3 BHK flats in Kothrud Pune, 4 BHK luxury flats in Kothrud, Kothrud real estate price per sq ft"
   },
   "senapati-bapat-road": {
     "n": "Senapati Bapat Road",
     "c": "Pune",
-    "p": 16500
+    "p": 16500,
+    "kw": "flats in Senapati Bapat Road, flats in Senapati Bapat Road Pune, apartments in Senapati Bapat Road Pune, properties in Senapati Bapat Road Pune, new launch projects in Senapati Bapat Road, ready to move flats in Senapati Bapat Road, under construction projects in Senapati Bapat Road, 1 BHK flats in Senapati Bapat Road, 2 BHK flats in Senapati Bapat Road Pune, 3 BHK flats in Senapati Bapat Road Pune, 4 BHK luxury flats in Senapati Bapat Road, Senapati Bapat Road real estate price per sq ft"
   },
   "deccan-gymkhana": {
     "n": "Deccan Gymkhana",
     "c": "Pune",
-    "p": 17500
+    "p": 17500,
+    "kw": "flats in Deccan Gymkhana, flats in Deccan Gymkhana Pune, apartments in Deccan Gymkhana Pune, properties in Deccan Gymkhana Pune, new launch projects in Deccan Gymkhana, ready to move flats in Deccan Gymkhana, under construction projects in Deccan Gymkhana, 1 BHK flats in Deccan Gymkhana, 2 BHK flats in Deccan Gymkhana Pune, 3 BHK flats in Deccan Gymkhana Pune, 4 BHK luxury flats in Deccan Gymkhana, Deccan Gymkhana real estate price per sq ft"
   },
   "shivaji-nagar": {
     "n": "Shivaji Nagar",
     "c": "Pune",
-    "p": 16500
+    "p": 16500,
+    "kw": "flats in Shivaji Nagar, flats in Shivaji Nagar Pune, apartments in Shivaji Nagar Pune, properties in Shivaji Nagar Pune, new launch projects in Shivaji Nagar, ready to move flats in Shivaji Nagar, under construction projects in Shivaji Nagar, 1 BHK flats in Shivaji Nagar, 2 BHK flats in Shivaji Nagar Pune, 3 BHK flats in Shivaji Nagar Pune, 4 BHK luxury flats in Shivaji Nagar, Shivaji Nagar real estate price per sq ft"
   },
   "erandwane": {
     "n": "Erandwane",
     "c": "Pune",
-    "p": 15500
+    "p": 15500,
+    "kw": "flats in Erandwane, flats in Erandwane Pune, apartments in Erandwane Pune, properties in Erandwane Pune, new launch projects in Erandwane, ready to move flats in Erandwane, under construction projects in Erandwane, 1 BHK flats in Erandwane, 2 BHK flats in Erandwane Pune, 3 BHK flats in Erandwane Pune, 4 BHK luxury flats in Erandwane, Erandwane real estate price per sq ft"
   },
   "karve-nagar": {
     "n": "Karve Nagar",
     "c": "Pune",
-    "p": 11500
+    "p": 11500,
+    "kw": "flats in Karve Nagar, flats in Karve Nagar Pune, apartments in Karve Nagar Pune, properties in Karve Nagar Pune, new launch projects in Karve Nagar, ready to move flats in Karve Nagar, under construction projects in Karve Nagar, 1 BHK flats in Karve Nagar, 2 BHK flats in Karve Nagar Pune, 3 BHK flats in Karve Nagar Pune, 4 BHK luxury flats in Karve Nagar, Karve Nagar real estate price per sq ft"
   },
   "karve-road": {
     "n": "Karve Road",
     "c": "Pune",
-    "p": 14000
+    "p": 14000,
+    "kw": "flats in Karve Road, flats in Karve Road Pune, apartments in Karve Road Pune, properties in Karve Road Pune, new launch projects in Karve Road, ready to move flats in Karve Road, under construction projects in Karve Road, 1 BHK flats in Karve Road, 2 BHK flats in Karve Road Pune, 3 BHK flats in Karve Road Pune, 4 BHK luxury flats in Karve Road, Karve Road real estate price per sq ft"
   },
   "sadashiv-peth": {
     "n": "Sadashiv Peth",
     "c": "Pune",
-    "p": 14500
+    "p": 14500,
+    "kw": "flats in Sadashiv Peth, flats in Sadashiv Peth Pune, apartments in Sadashiv Peth Pune, properties in Sadashiv Peth Pune, new launch projects in Sadashiv Peth, ready to move flats in Sadashiv Peth, under construction projects in Sadashiv Peth, 1 BHK flats in Sadashiv Peth, 2 BHK flats in Sadashiv Peth Pune, 3 BHK flats in Sadashiv Peth Pune, 4 BHK luxury flats in Sadashiv Peth, Sadashiv Peth real estate price per sq ft"
   },
   "parvati": {
     "n": "Parvati",
     "c": "Pune",
-    "p": 12800
+    "p": 12800,
+    "kw": "flats in Parvati, flats in Parvati Pune, apartments in Parvati Pune, properties in Parvati Pune, new launch projects in Parvati, ready to move flats in Parvati, under construction projects in Parvati, 1 BHK flats in Parvati, 2 BHK flats in Parvati Pune, 3 BHK flats in Parvati Pune, 4 BHK luxury flats in Parvati, Parvati real estate price per sq ft"
   },
   "camp": {
     "n": "Camp",
     "c": "Pune",
-    "p": 13500
+    "p": 13500,
+    "kw": "flats in Camp, flats in Camp Pune, apartments in Camp Pune, properties in Camp Pune, new launch projects in Camp, ready to move flats in Camp, under construction projects in Camp, 1 BHK flats in Camp, 2 BHK flats in Camp Pune, 3 BHK flats in Camp Pune, 4 BHK luxury flats in Camp, Camp real estate price per sq ft"
   },
   "sopan-baug": {
     "n": "Sopan Baug",
     "c": "Pune",
-    "p": 14800
+    "p": 14800,
+    "kw": "flats in Sopan Baug, flats in Sopan Baug Pune, apartments in Sopan Baug Pune, properties in Sopan Baug Pune, new launch projects in Sopan Baug, ready to move flats in Sopan Baug, under construction projects in Sopan Baug, 1 BHK flats in Sopan Baug, 2 BHK flats in Sopan Baug Pune, 3 BHK flats in Sopan Baug Pune, 4 BHK luxury flats in Sopan Baug, Sopan Baug real estate price per sq ft"
   },
   "bund-garden": {
     "n": "Bund Garden Road",
     "c": "Pune",
-    "p": 16200
+    "p": 16200,
+    "kw": "flats in Bund Garden Road, flats in Bund Garden Road Pune, apartments in Bund Garden Road Pune, properties in Bund Garden Road Pune, new launch projects in Bund Garden Road, ready to move flats in Bund Garden Road, under construction projects in Bund Garden Road, 1 BHK flats in Bund Garden Road, 2 BHK flats in Bund Garden Road Pune, 3 BHK flats in Bund Garden Road Pune, 4 BHK luxury flats in Bund Garden Road, Bund Garden Road real estate price per sq ft"
   },
   "nibm": {
     "n": "NIBM Road",
     "c": "Pune",
-    "p": 8900
+    "p": 8900,
+    "kw": "flats in NIBM Road, flats in NIBM Road Pune, apartments in NIBM Road Pune, properties in NIBM Road Pune, new launch projects in NIBM Road, ready to move flats in NIBM Road, under construction projects in NIBM Road, 1 BHK flats in NIBM Road, 2 BHK flats in NIBM Road Pune, 3 BHK flats in NIBM Road Pune, 4 BHK luxury flats in NIBM Road, NIBM Road real estate price per sq ft"
   },
   "mohammed-wadi": {
     "n": "Mohammed Wadi",
     "c": "Pune",
-    "p": 7400
+    "p": 7400,
+    "kw": "flats in Mohammed Wadi, flats in Mohammed Wadi Pune, apartments in Mohammed Wadi Pune, properties in Mohammed Wadi Pune, new launch projects in Mohammed Wadi, ready to move flats in Mohammed Wadi, under construction projects in Mohammed Wadi, 1 BHK flats in Mohammed Wadi, 2 BHK flats in Mohammed Wadi Pune, 3 BHK flats in Mohammed Wadi Pune, 4 BHK luxury flats in Mohammed Wadi, Mohammed Wadi real estate price per sq ft"
   },
   "undri": {
     "n": "Undri",
     "c": "Pune",
-    "p": 6600
+    "p": 6600,
+    "kw": "flats in Undri, flats in Undri Pune, apartments in Undri Pune, properties in Undri Pune, new launch projects in Undri, ready to move flats in Undri, under construction projects in Undri, 1 BHK flats in Undri, 2 BHK flats in Undri Pune, 3 BHK flats in Undri Pune, 4 BHK luxury flats in Undri, Undri real estate price per sq ft"
   },
   "kondhwa": {
     "n": "Kondhwa",
     "c": "Pune",
-    "p": 7100
+    "p": 7100,
+    "kw": "flats in Kondhwa, flats in Kondhwa Pune, apartments in Kondhwa Pune, properties in Kondhwa Pune, new launch projects in Kondhwa, ready to move flats in Kondhwa, under construction projects in Kondhwa, 1 BHK flats in Kondhwa, 2 BHK flats in Kondhwa Pune, 3 BHK flats in Kondhwa Pune, 4 BHK luxury flats in Kondhwa, Kondhwa real estate price per sq ft"
   },
   "wanowrie": {
     "n": "Wanowrie",
     "c": "Pune",
-    "p": 9300
+    "p": 9300,
+    "kw": "flats in Wanowrie, flats in Wanowrie Pune, apartments in Wanowrie Pune, properties in Wanowrie Pune, new launch projects in Wanowrie, ready to move flats in Wanowrie, under construction projects in Wanowrie, 1 BHK flats in Wanowrie, 2 BHK flats in Wanowrie Pune, 3 BHK flats in Wanowrie Pune, 4 BHK luxury flats in Wanowrie, Wanowrie real estate price per sq ft"
   },
   "katraj": {
     "n": "Katraj",
     "c": "Pune",
-    "p": 6900
+    "p": 6900,
+    "kw": "flats in Katraj, flats in Katraj Pune, apartments in Katraj Pune, properties in Katraj Pune, new launch projects in Katraj, ready to move flats in Katraj, under construction projects in Katraj, 1 BHK flats in Katraj, 2 BHK flats in Katraj Pune, 3 BHK flats in Katraj Pune, 4 BHK luxury flats in Katraj, Katraj real estate price per sq ft"
   },
   "dhayari": {
     "n": "Dhayari",
     "c": "Pune",
-    "p": 6400
+    "p": 6400,
+    "kw": "flats in Dhayari, flats in Dhayari Pune, apartments in Dhayari Pune, properties in Dhayari Pune, new launch projects in Dhayari, ready to move flats in Dhayari, under construction projects in Dhayari, 1 BHK flats in Dhayari, 2 BHK flats in Dhayari Pune, 3 BHK flats in Dhayari Pune, 4 BHK luxury flats in Dhayari, Dhayari real estate price per sq ft"
   },
   "sinhagad-road": {
     "n": "Sinhagad Road",
     "c": "Pune",
-    "p": 7800
+    "p": 7800,
+    "kw": "flats in Sinhagad Road, flats in Sinhagad Road Pune, apartments in Sinhagad Road Pune, properties in Sinhagad Road Pune, new launch projects in Sinhagad Road, ready to move flats in Sinhagad Road, under construction projects in Sinhagad Road, 1 BHK flats in Sinhagad Road, 2 BHK flats in Sinhagad Road Pune, 3 BHK flats in Sinhagad Road Pune, 4 BHK luxury flats in Sinhagad Road, Sinhagad Road real estate price per sq ft"
   },
   "bibwewadi": {
     "n": "Bibwewadi",
     "c": "Pune",
-    "p": 10500
+    "p": 10500,
+    "kw": "flats in Bibwewadi, flats in Bibwewadi Pune, apartments in Bibwewadi Pune, properties in Bibwewadi Pune, new launch projects in Bibwewadi, ready to move flats in Bibwewadi, under construction projects in Bibwewadi, 1 BHK flats in Bibwewadi, 2 BHK flats in Bibwewadi Pune, 3 BHK flats in Bibwewadi Pune, 4 BHK luxury flats in Bibwewadi, Bibwewadi real estate price per sq ft"
   },
   "ambegaon-budruk": {
     "n": "Ambegaon Budruk",
     "c": "Pune",
-    "p": 6500
+    "p": 6500,
+    "kw": "flats in Ambegaon Budruk, flats in Ambegaon Budruk Pune, apartments in Ambegaon Budruk Pune, properties in Ambegaon Budruk Pune, new launch projects in Ambegaon Budruk, ready to move flats in Ambegaon Budruk, under construction projects in Ambegaon Budruk, 1 BHK flats in Ambegaon Budruk, 2 BHK flats in Ambegaon Budruk Pune, 3 BHK flats in Ambegaon Budruk Pune, 4 BHK luxury flats in Ambegaon Budruk, Ambegaon Budruk real estate price per sq ft"
   },
   "anand-nagar": {
     "n": "Anand Nagar",
     "c": "Pune",
-    "p": 8200
+    "p": 8200,
+    "kw": "flats in Anand Nagar, flats in Anand Nagar Pune, apartments in Anand Nagar Pune, properties in Anand Nagar Pune, new launch projects in Anand Nagar, ready to move flats in Anand Nagar, under construction projects in Anand Nagar, 1 BHK flats in Anand Nagar, 2 BHK flats in Anand Nagar Pune, 3 BHK flats in Anand Nagar Pune, 4 BHK luxury flats in Anand Nagar, Anand Nagar real estate price per sq ft"
   },
   "warje": {
     "n": "Warje",
     "c": "Pune",
-    "p": 8400
+    "p": 8400,
+    "kw": "flats in Warje, flats in Warje Pune, apartments in Warje Pune, properties in Warje Pune, new launch projects in Warje, ready to move flats in Warje, under construction projects in Warje, 1 BHK flats in Warje, 2 BHK flats in Warje Pune, 3 BHK flats in Warje Pune, 4 BHK luxury flats in Warje, Warje real estate price per sq ft"
   },
   "khed-shivapur": {
     "n": "Khed Shivapur",
     "c": "Pune",
-    "p": 5800
+    "p": 5800,
+    "kw": "flats in Khed Shivapur, flats in Khed Shivapur Pune, apartments in Khed Shivapur Pune, properties in Khed Shivapur Pune, new launch projects in Khed Shivapur, ready to move flats in Khed Shivapur, under construction projects in Khed Shivapur, 1 BHK flats in Khed Shivapur, 2 BHK flats in Khed Shivapur Pune, 3 BHK flats in Khed Shivapur Pune, 4 BHK luxury flats in Khed Shivapur, Khed Shivapur real estate price per sq ft"
   },
   "pimpri-chinchwad": {
     "n": "Pimpri Chinchwad",
     "c": "Pune",
-    "p": 7800
+    "p": 7800,
+    "kw": "flats in Pimpri Chinchwad, flats in Pimpri Chinchwad Pune, apartments in Pimpri Chinchwad Pune, properties in Pimpri Chinchwad Pune, new launch projects in Pimpri Chinchwad, ready to move flats in Pimpri Chinchwad, under construction projects in Pimpri Chinchwad, 1 BHK flats in Pimpri Chinchwad, 2 BHK flats in Pimpri Chinchwad Pune, 3 BHK flats in Pimpri Chinchwad Pune, 4 BHK luxury flats in Pimpri Chinchwad, Pimpri Chinchwad real estate price per sq ft"
   },
   "pimpri": {
     "n": "Pimpri",
     "c": "Pune",
-    "p": 8200
+    "p": 8200,
+    "kw": "flats in Pimpri, flats in Pimpri Pune, apartments in Pimpri Pune, properties in Pimpri Pune, new launch projects in Pimpri, ready to move flats in Pimpri, under construction projects in Pimpri, 1 BHK flats in Pimpri, 2 BHK flats in Pimpri Pune, 3 BHK flats in Pimpri Pune, 4 BHK luxury flats in Pimpri, Pimpri real estate price per sq ft"
   },
   "chinchwad": {
     "n": "Chinchwad",
     "c": "Pune",
-    "p": 8400
+    "p": 8400,
+    "kw": "flats in Chinchwad, flats in Chinchwad Pune, apartments in Chinchwad Pune, properties in Chinchwad Pune, new launch projects in Chinchwad, ready to move flats in Chinchwad, under construction projects in Chinchwad, 1 BHK flats in Chinchwad, 2 BHK flats in Chinchwad Pune, 3 BHK flats in Chinchwad Pune, 4 BHK luxury flats in Chinchwad, Chinchwad real estate price per sq ft"
   },
   "moshi": {
     "n": "Moshi",
     "c": "Pune",
-    "p": 6200
+    "p": 6200,
+    "kw": "flats in Moshi, flats in Moshi Pune, apartments in Moshi Pune, properties in Moshi Pune, new launch projects in Moshi, ready to move flats in Moshi, under construction projects in Moshi, 1 BHK flats in Moshi, 2 BHK flats in Moshi Pune, 3 BHK flats in Moshi Pune, 4 BHK luxury flats in Moshi, Moshi real estate price per sq ft"
   },
   "charholi": {
     "n": "Charholi",
     "c": "Pune",
-    "p": 6000
+    "p": 6000,
+    "kw": "flats in Charholi, flats in Charholi Pune, apartments in Charholi Pune, properties in Charholi Pune, new launch projects in Charholi, ready to move flats in Charholi, under construction projects in Charholi, 1 BHK flats in Charholi, 2 BHK flats in Charholi Pune, 3 BHK flats in Charholi Pune, 4 BHK luxury flats in Charholi, Charholi real estate price per sq ft"
   },
   "charholi-budruk": {
     "n": "Charholi Budruk",
     "c": "Pune",
-    "p": 6200
+    "p": 6200,
+    "kw": "flats in Charholi Budruk, flats in Charholi Budruk Pune, apartments in Charholi Budruk Pune, properties in Charholi Budruk Pune, new launch projects in Charholi Budruk, ready to move flats in Charholi Budruk, under construction projects in Charholi Budruk, 1 BHK flats in Charholi Budruk, 2 BHK flats in Charholi Budruk Pune, 3 BHK flats in Charholi Budruk Pune, 4 BHK luxury flats in Charholi Budruk, Charholi Budruk real estate price per sq ft"
   },
   "chakan": {
     "n": "Chakan",
     "c": "Pune",
-    "p": 5200
+    "p": 5200,
+    "kw": "flats in Chakan, flats in Chakan Pune, apartments in Chakan Pune, properties in Chakan Pune, new launch projects in Chakan, ready to move flats in Chakan, under construction projects in Chakan, 1 BHK flats in Chakan, 2 BHK flats in Chakan Pune, 3 BHK flats in Chakan Pune, 4 BHK luxury flats in Chakan, Chakan real estate price per sq ft"
   },
   "bhosari": {
     "n": "Bhosari",
     "c": "Pune",
-    "p": 6500
+    "p": 6500,
+    "kw": "flats in Bhosari, flats in Bhosari Pune, apartments in Bhosari Pune, properties in Bhosari Pune, new launch projects in Bhosari, ready to move flats in Bhosari, under construction projects in Bhosari, 1 BHK flats in Bhosari, 2 BHK flats in Bhosari Pune, 3 BHK flats in Bhosari Pune, 4 BHK luxury flats in Bhosari, Bhosari real estate price per sq ft"
   },
   "talegaon-dabhade": {
     "n": "Talegaon Dabhade",
     "c": "Pune",
-    "p": 4900
+    "p": 4900,
+    "kw": "flats in Talegaon Dabhade, flats in Talegaon Dabhade Pune, apartments in Talegaon Dabhade Pune, properties in Talegaon Dabhade Pune, new launch projects in Talegaon Dabhade, ready to move flats in Talegaon Dabhade, under construction projects in Talegaon Dabhade, 1 BHK flats in Talegaon Dabhade, 2 BHK flats in Talegaon Dabhade Pune, 3 BHK flats in Talegaon Dabhade Pune, 4 BHK luxury flats in Talegaon Dabhade, Talegaon Dabhade real estate price per sq ft"
   },
   "akurdi": {
     "n": "Akurdi",
     "c": "Pune",
-    "p": 7600
+    "p": 7600,
+    "kw": "flats in Akurdi, flats in Akurdi Pune, apartments in Akurdi Pune, properties in Akurdi Pune, new launch projects in Akurdi, ready to move flats in Akurdi, under construction projects in Akurdi, 1 BHK flats in Akurdi, 2 BHK flats in Akurdi Pune, 3 BHK flats in Akurdi Pune, 4 BHK luxury flats in Akurdi, Akurdi real estate price per sq ft"
   },
   "nigdi": {
     "n": "Nigdi",
     "c": "Pune",
-    "p": 7900
+    "p": 7900,
+    "kw": "flats in Nigdi, flats in Nigdi Pune, apartments in Nigdi Pune, properties in Nigdi Pune, new launch projects in Nigdi, ready to move flats in Nigdi, under construction projects in Nigdi, 1 BHK flats in Nigdi, 2 BHK flats in Nigdi Pune, 3 BHK flats in Nigdi Pune, 4 BHK luxury flats in Nigdi, Nigdi real estate price per sq ft"
   },
   "thergaon": {
     "n": "Thergaon",
     "c": "Pune",
-    "p": 7500
+    "p": 7500,
+    "kw": "flats in Thergaon, flats in Thergaon Pune, apartments in Thergaon Pune, properties in Thergaon Pune, new launch projects in Thergaon, ready to move flats in Thergaon, under construction projects in Thergaon, 1 BHK flats in Thergaon, 2 BHK flats in Thergaon Pune, 3 BHK flats in Thergaon Pune, 4 BHK luxury flats in Thergaon, Thergaon real estate price per sq ft"
   },
   "rahatani": {
     "n": "Rahatani",
     "c": "Pune",
-    "p": 7900
+    "p": 7900,
+    "kw": "flats in Rahatani, flats in Rahatani Pune, apartments in Rahatani Pune, properties in Rahatani Pune, new launch projects in Rahatani, ready to move flats in Rahatani, under construction projects in Rahatani, 1 BHK flats in Rahatani, 2 BHK flats in Rahatani Pune, 3 BHK flats in Rahatani Pune, 4 BHK luxury flats in Rahatani, Rahatani real estate price per sq ft"
   },
   "pimple-gurav": {
     "n": "Pimple Gurav",
     "c": "Pune",
-    "p": 8100
+    "p": 8100,
+    "kw": "flats in Pimple Gurav, flats in Pimple Gurav Pune, apartments in Pimple Gurav Pune, properties in Pimple Gurav Pune, new launch projects in Pimple Gurav, ready to move flats in Pimple Gurav, under construction projects in Pimple Gurav, 1 BHK flats in Pimple Gurav, 2 BHK flats in Pimple Gurav Pune, 3 BHK flats in Pimple Gurav Pune, 4 BHK luxury flats in Pimple Gurav, Pimple Gurav real estate price per sq ft"
   },
   "walhekarwadi": {
     "n": "Walhekarwadi",
     "c": "Pune",
-    "p": 7100
+    "p": 7100,
+    "kw": "flats in Walhekarwadi, flats in Walhekarwadi Pune, apartments in Walhekarwadi Pune, properties in Walhekarwadi Pune, new launch projects in Walhekarwadi, ready to move flats in Walhekarwadi, under construction projects in Walhekarwadi, 1 BHK flats in Walhekarwadi, 2 BHK flats in Walhekarwadi Pune, 3 BHK flats in Walhekarwadi Pune, 4 BHK luxury flats in Walhekarwadi, Walhekarwadi real estate price per sq ft"
   },
   "chikhali": {
     "n": "Chikhali",
     "c": "Pune",
-    "p": 5800
+    "p": 5800,
+    "kw": "flats in Chikhali, flats in Chikhali Pune, apartments in Chikhali Pune, properties in Chikhali Pune, new launch projects in Chikhali, ready to move flats in Chikhali, under construction projects in Chikhali, 1 BHK flats in Chikhali, 2 BHK flats in Chikhali Pune, 3 BHK flats in Chikhali Pune, 4 BHK luxury flats in Chikhali, Chikhali real estate price per sq ft"
   },
   "dudulgaon": {
     "n": "Dudulgaon",
     "c": "Pune",
-    "p": 5800
+    "p": 5800,
+    "kw": "flats in Dudulgaon, flats in Dudulgaon Pune, apartments in Dudulgaon Pune, properties in Dudulgaon Pune, new launch projects in Dudulgaon, ready to move flats in Dudulgaon, under construction projects in Dudulgaon, 1 BHK flats in Dudulgaon, 2 BHK flats in Dudulgaon Pune, 3 BHK flats in Dudulgaon Pune, 4 BHK luxury flats in Dudulgaon, Dudulgaon real estate price per sq ft"
   },
   "darumbre": {
     "n": "Darumbre",
     "c": "Pune",
-    "p": 5700
+    "p": 5700,
+    "kw": "flats in Darumbre, flats in Darumbre Pune, apartments in Darumbre Pune, properties in Darumbre Pune, new launch projects in Darumbre, ready to move flats in Darumbre, under construction projects in Darumbre, 1 BHK flats in Darumbre, 2 BHK flats in Darumbre Pune, 3 BHK flats in Darumbre Pune, 4 BHK luxury flats in Darumbre, Darumbre real estate price per sq ft"
   },
   "bandra-west": {
     "n": "Bandra West",
     "c": "Mumbai",
-    "p": 55000
+    "p": 55000,
+    "kw": "flats in Bandra West, flats in Bandra West Mumbai, apartments in Bandra West Mumbai, properties in Bandra West Mumbai, new launch projects in Bandra West, ready to move flats in Bandra West, under construction projects in Bandra West, 1 BHK flats in Bandra West, 2 BHK flats in Bandra West Mumbai, 3 BHK flats in Bandra West Mumbai, 4 BHK luxury flats in Bandra West, Bandra West real estate price per sq ft"
   },
   "bandra-east": {
     "n": "Bandra East",
     "c": "Mumbai",
-    "p": 44000
+    "p": 44000,
+    "kw": "flats in Bandra East, flats in Bandra East Mumbai, apartments in Bandra East Mumbai, properties in Bandra East Mumbai, new launch projects in Bandra East, ready to move flats in Bandra East, under construction projects in Bandra East, 1 BHK flats in Bandra East, 2 BHK flats in Bandra East Mumbai, 3 BHK flats in Bandra East Mumbai, 4 BHK luxury flats in Bandra East, Bandra East real estate price per sq ft"
   },
   "andheri-west": {
     "n": "Andheri West",
     "c": "Mumbai",
-    "p": 34000
+    "p": 34000,
+    "kw": "flats in Andheri West, flats in Andheri West Mumbai, apartments in Andheri West Mumbai, properties in Andheri West Mumbai, new launch projects in Andheri West, ready to move flats in Andheri West, under construction projects in Andheri West, 1 BHK flats in Andheri West, 2 BHK flats in Andheri West Mumbai, 3 BHK flats in Andheri West Mumbai, 4 BHK luxury flats in Andheri West, Andheri West real estate price per sq ft"
   },
   "versova": {
     "n": "Versova",
     "c": "Mumbai",
-    "p": 32000
+    "p": 32000,
+    "kw": "flats in Versova, flats in Versova Mumbai, apartments in Versova Mumbai, properties in Versova Mumbai, new launch projects in Versova, ready to move flats in Versova, under construction projects in Versova, 1 BHK flats in Versova, 2 BHK flats in Versova Mumbai, 3 BHK flats in Versova Mumbai, 4 BHK luxury flats in Versova, Versova real estate price per sq ft"
   },
   "goregaon-west": {
     "n": "Goregaon West",
     "c": "Mumbai",
-    "p": 28500
+    "p": 28500,
+    "kw": "flats in Goregaon West, flats in Goregaon West Mumbai, apartments in Goregaon West Mumbai, properties in Goregaon West Mumbai, new launch projects in Goregaon West, ready to move flats in Goregaon West, under construction projects in Goregaon West, 1 BHK flats in Goregaon West, 2 BHK flats in Goregaon West Mumbai, 3 BHK flats in Goregaon West Mumbai, 4 BHK luxury flats in Goregaon West, Goregaon West real estate price per sq ft"
   },
   "goregaon-east": {
     "n": "Goregaon East",
     "c": "Mumbai",
-    "p": 27500
+    "p": 27500,
+    "kw": "flats in Goregaon East, flats in Goregaon East Mumbai, apartments in Goregaon East Mumbai, properties in Goregaon East Mumbai, new launch projects in Goregaon East, ready to move flats in Goregaon East, under construction projects in Goregaon East, 1 BHK flats in Goregaon East, 2 BHK flats in Goregaon East Mumbai, 3 BHK flats in Goregaon East Mumbai, 4 BHK luxury flats in Goregaon East, Goregaon East real estate price per sq ft"
   },
   "borivali-east": {
     "n": "Borivali East",
     "c": "Mumbai",
-    "p": 25000
+    "p": 25000,
+    "kw": "flats in Borivali East, flats in Borivali East Mumbai, apartments in Borivali East Mumbai, properties in Borivali East Mumbai, new launch projects in Borivali East, ready to move flats in Borivali East, under construction projects in Borivali East, 1 BHK flats in Borivali East, 2 BHK flats in Borivali East Mumbai, 3 BHK flats in Borivali East Mumbai, 4 BHK luxury flats in Borivali East, Borivali East real estate price per sq ft"
   },
   "kandivali-east": {
     "n": "Kandivali East",
     "c": "Mumbai",
-    "p": 24000
+    "p": 24000,
+    "kw": "flats in Kandivali East, flats in Kandivali East Mumbai, apartments in Kandivali East Mumbai, properties in Kandivali East Mumbai, new launch projects in Kandivali East, ready to move flats in Kandivali East, under construction projects in Kandivali East, 1 BHK flats in Kandivali East, 2 BHK flats in Kandivali East Mumbai, 3 BHK flats in Kandivali East Mumbai, 4 BHK luxury flats in Kandivali East, Kandivali East real estate price per sq ft"
   },
   "kandivali-west": {
     "n": "Kandivali West",
     "c": "Mumbai",
-    "p": 23500
+    "p": 23500,
+    "kw": "flats in Kandivali West, flats in Kandivali West Mumbai, apartments in Kandivali West Mumbai, properties in Kandivali West Mumbai, new launch projects in Kandivali West, ready to move flats in Kandivali West, under construction projects in Kandivali West, 1 BHK flats in Kandivali West, 2 BHK flats in Kandivali West Mumbai, 3 BHK flats in Kandivali West Mumbai, 4 BHK luxury flats in Kandivali West, Kandivali West real estate price per sq ft"
   },
   "santacruz-west": {
     "n": "Santacruz West",
     "c": "Mumbai",
-    "p": 42000
+    "p": 42000,
+    "kw": "flats in Santacruz West, flats in Santacruz West Mumbai, apartments in Santacruz West Mumbai, properties in Santacruz West Mumbai, new launch projects in Santacruz West, ready to move flats in Santacruz West, under construction projects in Santacruz West, 1 BHK flats in Santacruz West, 2 BHK flats in Santacruz West Mumbai, 3 BHK flats in Santacruz West Mumbai, 4 BHK luxury flats in Santacruz West, Santacruz West real estate price per sq ft"
   },
   "santacruz-east": {
     "n": "Santacruz East",
     "c": "Mumbai",
-    "p": 26000
+    "p": 26000,
+    "kw": "flats in Santacruz East, flats in Santacruz East Mumbai, apartments in Santacruz East Mumbai, properties in Santacruz East Mumbai, new launch projects in Santacruz East, ready to move flats in Santacruz East, under construction projects in Santacruz East, 1 BHK flats in Santacruz East, 2 BHK flats in Santacruz East Mumbai, 3 BHK flats in Santacruz East Mumbai, 4 BHK luxury flats in Santacruz East, Santacruz East real estate price per sq ft"
   },
   "virar-west": {
     "n": "Virar West",
     "c": "Mumbai",
-    "p": 6500
+    "p": 6500,
+    "kw": "flats in Virar West, flats in Virar West Mumbai, apartments in Virar West Mumbai, properties in Virar West Mumbai, new launch projects in Virar West, ready to move flats in Virar West, under construction projects in Virar West, 1 BHK flats in Virar West, 2 BHK flats in Virar West Mumbai, 3 BHK flats in Virar West Mumbai, 4 BHK luxury flats in Virar West, Virar West real estate price per sq ft"
   },
   "powai": {
     "n": "Powai",
     "c": "Mumbai",
-    "p": 27000
+    "p": 27000,
+    "kw": "flats in Powai, flats in Powai Mumbai, apartments in Powai Mumbai, properties in Powai Mumbai, new launch projects in Powai, ready to move flats in Powai, under construction projects in Powai, 1 BHK flats in Powai, 2 BHK flats in Powai Mumbai, 3 BHK flats in Powai Mumbai, 4 BHK luxury flats in Powai, Powai real estate price per sq ft"
   },
   "chandivali": {
     "n": "Chandivali",
     "c": "Mumbai",
-    "p": 24500
+    "p": 24500,
+    "kw": "flats in Chandivali, flats in Chandivali Mumbai, apartments in Chandivali Mumbai, properties in Chandivali Mumbai, new launch projects in Chandivali, ready to move flats in Chandivali, under construction projects in Chandivali, 1 BHK flats in Chandivali, 2 BHK flats in Chandivali Mumbai, 3 BHK flats in Chandivali Mumbai, 4 BHK luxury flats in Chandivali, Chandivali real estate price per sq ft"
   },
   "kanjurmarg": {
     "n": "Kanjurmarg",
     "c": "Mumbai",
-    "p": 21000
+    "p": 21000,
+    "kw": "flats in Kanjurmarg, flats in Kanjurmarg Mumbai, apartments in Kanjurmarg Mumbai, properties in Kanjurmarg Mumbai, new launch projects in Kanjurmarg, ready to move flats in Kanjurmarg, under construction projects in Kanjurmarg, 1 BHK flats in Kanjurmarg, 2 BHK flats in Kanjurmarg Mumbai, 3 BHK flats in Kanjurmarg Mumbai, 4 BHK luxury flats in Kanjurmarg, Kanjurmarg real estate price per sq ft"
   },
   "mulund-west": {
     "n": "Mulund West",
     "c": "Mumbai",
-    "p": 23500
+    "p": 23500,
+    "kw": "flats in Mulund West, flats in Mulund West Mumbai, apartments in Mulund West Mumbai, properties in Mulund West Mumbai, new launch projects in Mulund West, ready to move flats in Mulund West, under construction projects in Mulund West, 1 BHK flats in Mulund West, 2 BHK flats in Mulund West Mumbai, 3 BHK flats in Mulund West Mumbai, 4 BHK luxury flats in Mulund West, Mulund West real estate price per sq ft"
   },
   "vikhroli-east": {
     "n": "Vikhroli East",
     "c": "Mumbai",
-    "p": 25500
+    "p": 25500,
+    "kw": "flats in Vikhroli East, flats in Vikhroli East Mumbai, apartments in Vikhroli East Mumbai, properties in Vikhroli East Mumbai, new launch projects in Vikhroli East, ready to move flats in Vikhroli East, under construction projects in Vikhroli East, 1 BHK flats in Vikhroli East, 2 BHK flats in Vikhroli East Mumbai, 3 BHK flats in Vikhroli East Mumbai, 4 BHK luxury flats in Vikhroli East, Vikhroli East real estate price per sq ft"
   },
   "chembur": {
     "n": "Chembur",
     "c": "Mumbai",
-    "p": 26500
+    "p": 26500,
+    "kw": "flats in Chembur, flats in Chembur Mumbai, apartments in Chembur Mumbai, properties in Chembur Mumbai, new launch projects in Chembur, ready to move flats in Chembur, under construction projects in Chembur, 1 BHK flats in Chembur, 2 BHK flats in Chembur Mumbai, 3 BHK flats in Chembur Mumbai, 4 BHK luxury flats in Chembur, Chembur real estate price per sq ft"
   },
   "bhandup-west": {
     "n": "Bhandup West",
     "c": "Mumbai",
-    "p": 19500
+    "p": 19500,
+    "kw": "flats in Bhandup West, flats in Bhandup West Mumbai, apartments in Bhandup West Mumbai, properties in Bhandup West Mumbai, new launch projects in Bhandup West, ready to move flats in Bhandup West, under construction projects in Bhandup West, 1 BHK flats in Bhandup West, 2 BHK flats in Bhandup West Mumbai, 3 BHK flats in Bhandup West Mumbai, 4 BHK luxury flats in Bhandup West, Bhandup West real estate price per sq ft"
   },
   "worli": {
     "n": "Worli",
     "c": "Mumbai",
-    "p": 52000
+    "p": 52000,
+    "kw": "flats in Worli, flats in Worli Mumbai, apartments in Worli Mumbai, properties in Worli Mumbai, new launch projects in Worli, ready to move flats in Worli, under construction projects in Worli, 1 BHK flats in Worli, 2 BHK flats in Worli Mumbai, 3 BHK flats in Worli Mumbai, 4 BHK luxury flats in Worli, Worli real estate price per sq ft"
   },
   "mahalaxmi": {
     "n": "Mahalaxmi",
     "c": "Mumbai",
-    "p": 48000
+    "p": 48000,
+    "kw": "flats in Mahalaxmi, flats in Mahalaxmi Mumbai, apartments in Mahalaxmi Mumbai, properties in Mahalaxmi Mumbai, new launch projects in Mahalaxmi, ready to move flats in Mahalaxmi, under construction projects in Mahalaxmi, 1 BHK flats in Mahalaxmi, 2 BHK flats in Mahalaxmi Mumbai, 3 BHK flats in Mahalaxmi Mumbai, 4 BHK luxury flats in Mahalaxmi, Mahalaxmi real estate price per sq ft"
   },
   "wadala": {
     "n": "Wadala",
     "c": "Mumbai",
-    "p": 26000
+    "p": 26000,
+    "kw": "flats in Wadala, flats in Wadala Mumbai, apartments in Wadala Mumbai, properties in Wadala Mumbai, new launch projects in Wadala, ready to move flats in Wadala, under construction projects in Wadala, 1 BHK flats in Wadala, 2 BHK flats in Wadala Mumbai, 3 BHK flats in Wadala Mumbai, 4 BHK luxury flats in Wadala, Wadala real estate price per sq ft"
   },
   "sewri": {
     "n": "Sewri",
     "c": "Mumbai",
-    "p": 36000
+    "p": 36000,
+    "kw": "flats in Sewri, flats in Sewri Mumbai, apartments in Sewri Mumbai, properties in Sewri Mumbai, new launch projects in Sewri, ready to move flats in Sewri, under construction projects in Sewri, 1 BHK flats in Sewri, 2 BHK flats in Sewri Mumbai, 3 BHK flats in Sewri Mumbai, 4 BHK luxury flats in Sewri, Sewri real estate price per sq ft"
   },
   "marine-drive": {
     "n": "Marine Drive",
     "c": "Mumbai",
-    "p": 75000
+    "p": 75000,
+    "kw": "flats in Marine Drive, flats in Marine Drive Mumbai, apartments in Marine Drive Mumbai, properties in Marine Drive Mumbai, new launch projects in Marine Drive, ready to move flats in Marine Drive, under construction projects in Marine Drive, 1 BHK flats in Marine Drive, 2 BHK flats in Marine Drive Mumbai, 3 BHK flats in Marine Drive Mumbai, 4 BHK luxury flats in Marine Drive, Marine Drive real estate price per sq ft"
   },
   "altamount-road": {
     "n": "Altamount Road",
     "c": "Mumbai",
-    "p": 95000
+    "p": 95000,
+    "kw": "flats in Altamount Road, flats in Altamount Road Mumbai, apartments in Altamount Road Mumbai, properties in Altamount Road Mumbai, new launch projects in Altamount Road, ready to move flats in Altamount Road, under construction projects in Altamount Road, 1 BHK flats in Altamount Road, 2 BHK flats in Altamount Road Mumbai, 3 BHK flats in Altamount Road Mumbai, 4 BHK luxury flats in Altamount Road, Altamount Road real estate price per sq ft"
   },
   "kolshet-road": {
     "n": "Kolshet Road",
     "c": "Thane",
-    "p": 14500
+    "p": 14500,
+    "kw": "flats in Kolshet Road, flats in Kolshet Road Thane, apartments in Kolshet Road Thane, properties in Kolshet Road Thane, new launch projects in Kolshet Road, ready to move flats in Kolshet Road, under construction projects in Kolshet Road, 1 BHK flats in Kolshet Road, 2 BHK flats in Kolshet Road Thane, 3 BHK flats in Kolshet Road Thane, 4 BHK luxury flats in Kolshet Road, Kolshet Road real estate price per sq ft"
   },
   "pokhran-road": {
     "n": "Pokhran Road",
     "c": "Thane",
-    "p": 20500
+    "p": 20500,
+    "kw": "flats in Pokhran Road, flats in Pokhran Road Thane, apartments in Pokhran Road Thane, properties in Pokhran Road Thane, new launch projects in Pokhran Road, ready to move flats in Pokhran Road, under construction projects in Pokhran Road, 1 BHK flats in Pokhran Road, 2 BHK flats in Pokhran Road Thane, 3 BHK flats in Pokhran Road Thane, 4 BHK luxury flats in Pokhran Road, Pokhran Road real estate price per sq ft"
   },
   "ghodbunder-road": {
     "n": "Ghodbunder Road",
     "c": "Thane",
-    "p": 12800
+    "p": 12800,
+    "kw": "flats in Ghodbunder Road, flats in Ghodbunder Road Thane, apartments in Ghodbunder Road Thane, properties in Ghodbunder Road Thane, new launch projects in Ghodbunder Road, ready to move flats in Ghodbunder Road, under construction projects in Ghodbunder Road, 1 BHK flats in Ghodbunder Road, 2 BHK flats in Ghodbunder Road Thane, 3 BHK flats in Ghodbunder Road Thane, 4 BHK luxury flats in Ghodbunder Road, Ghodbunder Road real estate price per sq ft"
   },
   "majiwada": {
     "n": "Majiwada",
     "c": "Thane",
-    "p": 16200
+    "p": 16200,
+    "kw": "flats in Majiwada, flats in Majiwada Thane, apartments in Majiwada Thane, properties in Majiwada Thane, new launch projects in Majiwada, ready to move flats in Majiwada, under construction projects in Majiwada, 1 BHK flats in Majiwada, 2 BHK flats in Majiwada Thane, 3 BHK flats in Majiwada Thane, 4 BHK luxury flats in Majiwada, Majiwada real estate price per sq ft"
   },
   "balkum": {
     "n": "Balkum",
     "c": "Thane",
-    "p": 13200
+    "p": 13200,
+    "kw": "flats in Balkum, flats in Balkum Thane, apartments in Balkum Thane, properties in Balkum Thane, new launch projects in Balkum, ready to move flats in Balkum, under construction projects in Balkum, 1 BHK flats in Balkum, 2 BHK flats in Balkum Thane, 3 BHK flats in Balkum Thane, 4 BHK luxury flats in Balkum, Balkum real estate price per sq ft"
   },
   "manpada-thane": {
     "n": "Manpada",
     "c": "Thane",
-    "p": 15500
+    "p": 15500,
+    "kw": "flats in Manpada, flats in Manpada Thane, apartments in Manpada Thane, properties in Manpada Thane, new launch projects in Manpada, ready to move flats in Manpada, under construction projects in Manpada, 1 BHK flats in Manpada, 2 BHK flats in Manpada Thane, 3 BHK flats in Manpada Thane, 4 BHK luxury flats in Manpada, Manpada real estate price per sq ft"
   },
   "hiranandani-estate": {
     "n": "Hiranandani Estate",
     "c": "Thane",
-    "p": 17500
+    "p": 17500,
+    "kw": "flats in Hiranandani Estate, flats in Hiranandani Estate Thane, apartments in Hiranandani Estate Thane, properties in Hiranandani Estate Thane, new launch projects in Hiranandani Estate, ready to move flats in Hiranandani Estate, under construction projects in Hiranandani Estate, 1 BHK flats in Hiranandani Estate, 2 BHK flats in Hiranandani Estate Thane, 3 BHK flats in Hiranandani Estate Thane, 4 BHK luxury flats in Hiranandani Estate, Hiranandani Estate real estate price per sq ft"
   },
   "thane-west": {
     "n": "Thane West",
     "c": "Thane",
-    "p": 16500
+    "p": 16500,
+    "kw": "flats in Thane West, flats in Thane West Thane, apartments in Thane West Thane, properties in Thane West Thane, new launch projects in Thane West, ready to move flats in Thane West, under construction projects in Thane West, 1 BHK flats in Thane West, 2 BHK flats in Thane West Thane, 3 BHK flats in Thane West Thane, 4 BHK luxury flats in Thane West, Thane West real estate price per sq ft"
   },
   "upper-thane": {
     "n": "Upper Thane",
     "c": "Thane",
-    "p": 7500
+    "p": 7500,
+    "kw": "flats in Upper Thane, flats in Upper Thane Thane, apartments in Upper Thane Thane, properties in Upper Thane Thane, new launch projects in Upper Thane, ready to move flats in Upper Thane, under construction projects in Upper Thane, 1 BHK flats in Upper Thane, 2 BHK flats in Upper Thane Thane, 3 BHK flats in Upper Thane Thane, 4 BHK luxury flats in Upper Thane, Upper Thane real estate price per sq ft"
   },
   "kalyan-shilphata": {
     "n": "Kalyan-Shilphata",
     "c": "Thane",
-    "p": 6800
+    "p": 6800,
+    "kw": "flats in Kalyan-Shilphata, flats in Kalyan-Shilphata Thane, apartments in Kalyan-Shilphata Thane, properties in Kalyan-Shilphata Thane, new launch projects in Kalyan-Shilphata, ready to move flats in Kalyan-Shilphata, under construction projects in Kalyan-Shilphata, 1 BHK flats in Kalyan-Shilphata, 2 BHK flats in Kalyan-Shilphata Thane, 3 BHK flats in Kalyan-Shilphata Thane, 4 BHK luxury flats in Kalyan-Shilphata, Kalyan-Shilphata real estate price per sq ft"
   },
   "panvel": {
     "n": "Panvel",
     "c": "Navi Mumbai",
-    "p": 8200
+    "p": 8200,
+    "kw": "flats in Panvel, flats in Panvel Navi Mumbai, apartments in Panvel Navi Mumbai, properties in Panvel Navi Mumbai, new launch projects in Panvel, ready to move flats in Panvel, under construction projects in Panvel, 1 BHK flats in Panvel, 2 BHK flats in Panvel Navi Mumbai, 3 BHK flats in Panvel Navi Mumbai, 4 BHK luxury flats in Panvel, Panvel real estate price per sq ft"
   },
   "navi-mumbai": {
     "n": "Navi Mumbai",
     "c": "Navi Mumbai",
-    "p": 12500
+    "p": 12500,
+    "kw": "flats in Navi Mumbai, flats in Navi Mumbai Navi Mumbai, apartments in Navi Mumbai Navi Mumbai, properties in Navi Mumbai Navi Mumbai, new launch projects in Navi Mumbai, ready to move flats in Navi Mumbai, under construction projects in Navi Mumbai, 1 BHK flats in Navi Mumbai, 2 BHK flats in Navi Mumbai Navi Mumbai, 3 BHK flats in Navi Mumbai Navi Mumbai, 4 BHK luxury flats in Navi Mumbai, Navi Mumbai real estate price per sq ft"
   },
   "khandala": {
     "n": "Khandala",
     "c": "Lonavala",
-    "p": 12000
+    "p": 12000,
+    "kw": "flats in Khandala, flats in Khandala Lonavala, apartments in Khandala Lonavala, properties in Khandala Lonavala, new launch projects in Khandala, ready to move flats in Khandala, under construction projects in Khandala, 1 BHK flats in Khandala, 2 BHK flats in Khandala Lonavala, 3 BHK flats in Khandala Lonavala, 4 BHK luxury flats in Khandala, Khandala real estate price per sq ft"
   },
   "kunegaon": {
     "n": "Kunegaon",
     "c": "Lonavala",
-    "p": 13500
+    "p": 13500,
+    "kw": "flats in Kunegaon, flats in Kunegaon Lonavala, apartments in Kunegaon Lonavala, properties in Kunegaon Lonavala, new launch projects in Kunegaon, ready to move flats in Kunegaon, under construction projects in Kunegaon, 1 BHK flats in Kunegaon, 2 BHK flats in Kunegaon Lonavala, 3 BHK flats in Kunegaon Lonavala, 4 BHK luxury flats in Kunegaon, Kunegaon real estate price per sq ft"
   },
   "khalapur": {
     "n": "Khalapur",
     "c": "Lonavala",
-    "p": 5200
+    "p": 5200,
+    "kw": "flats in Khalapur, flats in Khalapur Lonavala, apartments in Khalapur Lonavala, properties in Khalapur Lonavala, new launch projects in Khalapur, ready to move flats in Khalapur, under construction projects in Khalapur, 1 BHK flats in Khalapur, 2 BHK flats in Khalapur Lonavala, 3 BHK flats in Khalapur Lonavala, 4 BHK luxury flats in Khalapur, Khalapur real estate price per sq ft"
   },
   "khopoli-foothills": {
     "n": "Khopoli Foothills",
     "c": "Lonavala",
-    "p": 5500
+    "p": 5500,
+    "kw": "flats in Khopoli Foothills, flats in Khopoli Foothills Lonavala, apartments in Khopoli Foothills Lonavala, properties in Khopoli Foothills Lonavala, new launch projects in Khopoli Foothills, ready to move flats in Khopoli Foothills, under construction projects in Khopoli Foothills, 1 BHK flats in Khopoli Foothills, 2 BHK flats in Khopoli Foothills Lonavala, 3 BHK flats in Khopoli Foothills Lonavala, 4 BHK luxury flats in Khopoli Foothills, Khopoli Foothills real estate price per sq ft"
   },
   "gahunje": {
     "n": "Gahunje",
     "c": "Lonavala",
-    "p": 6500
+    "p": 6500,
+    "kw": "flats in Gahunje, flats in Gahunje Lonavala, apartments in Gahunje Lonavala, properties in Gahunje Lonavala, new launch projects in Gahunje, ready to move flats in Gahunje, under construction projects in Gahunje, 1 BHK flats in Gahunje, 2 BHK flats in Gahunje Lonavala, 3 BHK flats in Gahunje Lonavala, 4 BHK luxury flats in Gahunje, Gahunje real estate price per sq ft"
   },
   "mandwa-jetty-corridor": {
     "n": "Mandwa Jetty Corridor",
     "c": "Alibaug",
-    "p": 18000
+    "p": 18000,
+    "kw": "flats in Mandwa Jetty Corridor, flats in Mandwa Jetty Corridor Alibaug, apartments in Mandwa Jetty Corridor Alibaug, properties in Mandwa Jetty Corridor Alibaug, new launch projects in Mandwa Jetty Corridor, ready to move flats in Mandwa Jetty Corridor, under construction projects in Mandwa Jetty Corridor, 1 BHK flats in Mandwa Jetty Corridor, 2 BHK flats in Mandwa Jetty Corridor Alibaug, 3 BHK flats in Mandwa Jetty Corridor Alibaug, 4 BHK luxury flats in Mandwa Jetty Corridor, Mandwa Jetty Corridor real estate price per sq ft"
   },
   "awas-beach": {
     "n": "Awas Beach",
     "c": "Alibaug",
-    "p": 16000
+    "p": 16000,
+    "kw": "flats in Awas Beach, flats in Awas Beach Alibaug, apartments in Awas Beach Alibaug, properties in Awas Beach Alibaug, new launch projects in Awas Beach, ready to move flats in Awas Beach, under construction projects in Awas Beach, 1 BHK flats in Awas Beach, 2 BHK flats in Awas Beach Alibaug, 3 BHK flats in Awas Beach Alibaug, 4 BHK luxury flats in Awas Beach, Awas Beach real estate price per sq ft"
   },
   "shrivardhan-diveagar": {
     "n": "Shrivardhan-Diveagar",
     "c": "Alibaug",
-    "p": 4200
+    "p": 4200,
+    "kw": "flats in Shrivardhan-Diveagar, flats in Shrivardhan-Diveagar Alibaug, apartments in Shrivardhan-Diveagar Alibaug, properties in Shrivardhan-Diveagar Alibaug, new launch projects in Shrivardhan-Diveagar, ready to move flats in Shrivardhan-Diveagar, under construction projects in Shrivardhan-Diveagar, 1 BHK flats in Shrivardhan-Diveagar, 2 BHK flats in Shrivardhan-Diveagar Alibaug, 3 BHK flats in Shrivardhan-Diveagar Alibaug, 4 BHK luxury flats in Shrivardhan-Diveagar, Shrivardhan-Diveagar real estate price per sq ft"
   },
   "kihim-beach": {
     "n": "Kihim Beach",
     "c": "Alibaug",
-    "p": 14500
+    "p": 14500,
+    "kw": "flats in Kihim Beach, flats in Kihim Beach Alibaug, apartments in Kihim Beach Alibaug, properties in Kihim Beach Alibaug, new launch projects in Kihim Beach, ready to move flats in Kihim Beach, under construction projects in Kihim Beach, 1 BHK flats in Kihim Beach, 2 BHK flats in Kihim Beach Alibaug, 3 BHK flats in Kihim Beach Alibaug, 4 BHK luxury flats in Kihim Beach, Kihim Beach real estate price per sq ft"
   },
   "alibaug-town": {
     "n": "Alibaug Town",
     "c": "Alibaug",
-    "p": 9800
+    "p": 9800,
+    "kw": "flats in Alibaug Town, flats in Alibaug Town Alibaug, apartments in Alibaug Town Alibaug, properties in Alibaug Town Alibaug, new launch projects in Alibaug Town, ready to move flats in Alibaug Town, under construction projects in Alibaug Town, 1 BHK flats in Alibaug Town, 2 BHK flats in Alibaug Town Alibaug, 3 BHK flats in Alibaug Town Alibaug, 4 BHK luxury flats in Alibaug Town, Alibaug Town real estate price per sq ft"
   },
   "sasawane-beach": {
     "n": "Sasawane Beach",
     "c": "Alibaug",
-    "p": 18500
+    "p": 18500,
+    "kw": "flats in Sasawane Beach, flats in Sasawane Beach Alibaug, apartments in Sasawane Beach Alibaug, properties in Sasawane Beach Alibaug, new launch projects in Sasawane Beach, ready to move flats in Sasawane Beach, under construction projects in Sasawane Beach, 1 BHK flats in Sasawane Beach, 2 BHK flats in Sasawane Beach Alibaug, 3 BHK flats in Sasawane Beach Alibaug, 4 BHK luxury flats in Sasawane Beach, Sasawane Beach real estate price per sq ft"
   },
   "zirad-chondi": {
     "n": "Zirad-Chondi",
     "c": "Alibaug",
-    "p": 12500
+    "p": 12500,
+    "kw": "flats in Zirad-Chondi, flats in Zirad-Chondi Alibaug, apartments in Zirad-Chondi Alibaug, properties in Zirad-Chondi Alibaug, new launch projects in Zirad-Chondi, ready to move flats in Zirad-Chondi, under construction projects in Zirad-Chondi, 1 BHK flats in Zirad-Chondi, 2 BHK flats in Zirad-Chondi Alibaug, 3 BHK flats in Zirad-Chondi Alibaug, 4 BHK luxury flats in Zirad-Chondi, Zirad-Chondi real estate price per sq ft"
   },
   "tungarli-valvan": {
     "n": "Tungarli-Valvan",
     "c": "Lonavala",
-    "p": 11500
+    "p": 11500,
+    "kw": "flats in Tungarli-Valvan, flats in Tungarli-Valvan Lonavala, apartments in Tungarli-Valvan Lonavala, properties in Tungarli-Valvan Lonavala, new launch projects in Tungarli-Valvan, ready to move flats in Tungarli-Valvan, under construction projects in Tungarli-Valvan, 1 BHK flats in Tungarli-Valvan, 2 BHK flats in Tungarli-Valvan Lonavala, 3 BHK flats in Tungarli-Valvan Lonavala, 4 BHK luxury flats in Tungarli-Valvan, Tungarli-Valvan real estate price per sq ft"
   },
   "lonavala-town": {
     "n": "Lonavala Town",
     "c": "Lonavala",
-    "p": 10200
+    "p": 10200,
+    "kw": "flats in Lonavala Town, flats in Lonavala Town Lonavala, apartments in Lonavala Town Lonavala, properties in Lonavala Town Lonavala, new launch projects in Lonavala Town, ready to move flats in Lonavala Town, under construction projects in Lonavala Town, 1 BHK flats in Lonavala Town, 2 BHK flats in Lonavala Town Lonavala, 3 BHK flats in Lonavala Town Lonavala, 4 BHK luxury flats in Lonavala Town, Lonavala Town real estate price per sq ft"
   },
   "kamshet-lakefront": {
     "n": "Kamshet Lakefront",
     "c": "Lonavala",
-    "p": 8500
+    "p": 8500,
+    "kw": "flats in Kamshet Lakefront, flats in Kamshet Lakefront Lonavala, apartments in Kamshet Lakefront Lonavala, properties in Kamshet Lakefront Lonavala, new launch projects in Kamshet Lakefront, ready to move flats in Kamshet Lakefront, under construction projects in Kamshet Lakefront, 1 BHK flats in Kamshet Lakefront, 2 BHK flats in Kamshet Lakefront Lonavala, 3 BHK flats in Kamshet Lakefront Lonavala, 4 BHK luxury flats in Kamshet Lakefront, Kamshet Lakefront real estate price per sq ft"
   },
   "karjat-central": {
     "n": "Karjat Central",
     "c": "Karjat",
-    "p": 5200
+    "p": 5200,
+    "kw": "flats in Karjat Central, flats in Karjat Central Karjat, apartments in Karjat Central Karjat, properties in Karjat Central Karjat, new launch projects in Karjat Central, ready to move flats in Karjat Central, under construction projects in Karjat Central, 1 BHK flats in Karjat Central, 2 BHK flats in Karjat Central Karjat, 3 BHK flats in Karjat Central Karjat, 4 BHK luxury flats in Karjat Central, Karjat Central real estate price per sq ft"
   },
   "karjat-neral-foothills": {
     "n": "Karjat-Neral Foothills",
     "c": "Karjat",
-    "p": 4800
+    "p": 4800,
+    "kw": "flats in Karjat-Neral Foothills, flats in Karjat-Neral Foothills Karjat, apartments in Karjat-Neral Foothills Karjat, properties in Karjat-Neral Foothills Karjat, new launch projects in Karjat-Neral Foothills, ready to move flats in Karjat-Neral Foothills, under construction projects in Karjat-Neral Foothills, 1 BHK flats in Karjat-Neral Foothills, 2 BHK flats in Karjat-Neral Foothills Karjat, 3 BHK flats in Karjat-Neral Foothills Karjat, 4 BHK luxury flats in Karjat-Neral Foothills, Karjat-Neral Foothills real estate price per sq ft"
   },
   "kashele": {
     "n": "Kashele",
     "c": "Karjat",
-    "p": 4200
+    "p": 4200,
+    "kw": "flats in Kashele, flats in Kashele Karjat, apartments in Kashele Karjat, properties in Kashele Karjat, new launch projects in Kashele, ready to move flats in Kashele, under construction projects in Kashele, 1 BHK flats in Kashele, 2 BHK flats in Kashele Karjat, 3 BHK flats in Kashele Karjat, 4 BHK luxury flats in Kashele, Kashele real estate price per sq ft"
   },
   "chowk": {
     "n": "Chowk",
     "c": "Karjat",
-    "p": 5900
+    "p": 5900,
+    "kw": "flats in Chowk, flats in Chowk Karjat, apartments in Chowk Karjat, properties in Chowk Karjat, new launch projects in Chowk, ready to move flats in Chowk, under construction projects in Chowk, 1 BHK flats in Chowk, 2 BHK flats in Chowk Karjat, 3 BHK flats in Chowk Karjat, 4 BHK luxury flats in Chowk, Chowk real estate price per sq ft"
   },
   "vavanje": {
     "n": "Vavanje",
     "c": "Karjat",
-    "p": 4500
+    "p": 4500,
+    "kw": "flats in Vavanje, flats in Vavanje Karjat, apartments in Vavanje Karjat, properties in Vavanje Karjat, new launch projects in Vavanje, ready to move flats in Vavanje, under construction projects in Vavanje, 1 BHK flats in Vavanje, 2 BHK flats in Vavanje Karjat, 3 BHK flats in Vavanje Karjat, 4 BHK luxury flats in Vavanje, Vavanje real estate price per sq ft"
   },
   "kalyan-bhiwandi-road": {
     "n": "Kalyan-Bhiwandi Road",
     "c": "Mumbai",
-    "p": 6800
+    "p": 6800,
+    "kw": "flats in Kalyan-Bhiwandi Road, flats in Kalyan-Bhiwandi Road Mumbai, apartments in Kalyan-Bhiwandi Road Mumbai, properties in Kalyan-Bhiwandi Road Mumbai, new launch projects in Kalyan-Bhiwandi Road, ready to move flats in Kalyan-Bhiwandi Road, under construction projects in Kalyan-Bhiwandi Road, 1 BHK flats in Kalyan-Bhiwandi Road, 2 BHK flats in Kalyan-Bhiwandi Road Mumbai, 3 BHK flats in Kalyan-Bhiwandi Road Mumbai, 4 BHK luxury flats in Kalyan-Bhiwandi Road, Kalyan-Bhiwandi Road real estate price per sq ft"
   },
   "boisar": {
     "n": "Boisar",
     "c": "Mumbai",
-    "p": 3800
+    "p": 3800,
+    "kw": "flats in Boisar, flats in Boisar Mumbai, apartments in Boisar Mumbai, properties in Boisar Mumbai, new launch projects in Boisar, ready to move flats in Boisar, under construction projects in Boisar, 1 BHK flats in Boisar, 2 BHK flats in Boisar Mumbai, 3 BHK flats in Boisar Mumbai, 4 BHK luxury flats in Boisar, Boisar real estate price per sq ft"
   },
   "palghar": {
     "n": "Palghar",
     "c": "Mumbai",
-    "p": 4200
+    "p": 4200,
+    "kw": "flats in Palghar, flats in Palghar Mumbai, apartments in Palghar Mumbai, properties in Palghar Mumbai, new launch projects in Palghar, ready to move flats in Palghar, under construction projects in Palghar, 1 BHK flats in Palghar, 2 BHK flats in Palghar Mumbai, 3 BHK flats in Palghar Mumbai, 4 BHK luxury flats in Palghar, Palghar real estate price per sq ft"
   },
   "byculla": {
     "n": "Byculla",
     "c": "Mumbai",
-    "p": 38000
+    "p": 38000,
+    "kw": "flats in Byculla, flats in Byculla Mumbai, apartments in Byculla Mumbai, properties in Byculla Mumbai, new launch projects in Byculla, ready to move flats in Byculla, under construction projects in Byculla, 1 BHK flats in Byculla, 2 BHK flats in Byculla Mumbai, 3 BHK flats in Byculla Mumbai, 4 BHK luxury flats in Byculla, Byculla real estate price per sq ft"
   },
   "parel": {
     "n": "Parel",
     "c": "Mumbai",
-    "p": 42000
+    "p": 42000,
+    "kw": "flats in Parel, flats in Parel Mumbai, apartments in Parel Mumbai, properties in Parel Mumbai, new launch projects in Parel, ready to move flats in Parel, under construction projects in Parel, 1 BHK flats in Parel, 2 BHK flats in Parel Mumbai, 3 BHK flats in Parel Mumbai, 4 BHK luxury flats in Parel, Parel real estate price per sq ft"
   },
   "lower-parel": {
     "n": "Lower Parel",
     "c": "Mumbai",
-    "p": 46000
+    "p": 46000,
+    "kw": "flats in Lower Parel, flats in Lower Parel Mumbai, apartments in Lower Parel Mumbai, properties in Lower Parel Mumbai, new launch projects in Lower Parel, ready to move flats in Lower Parel, under construction projects in Lower Parel, 1 BHK flats in Lower Parel, 2 BHK flats in Lower Parel Mumbai, 3 BHK flats in Lower Parel Mumbai, 4 BHK luxury flats in Lower Parel, Lower Parel real estate price per sq ft"
   },
   "kurla-west": {
     "n": "Kurla West",
     "c": "Mumbai",
-    "p": 21000
+    "p": 21000,
+    "kw": "flats in Kurla West, flats in Kurla West Mumbai, apartments in Kurla West Mumbai, properties in Kurla West Mumbai, new launch projects in Kurla West, ready to move flats in Kurla West, under construction projects in Kurla West, 1 BHK flats in Kurla West, 2 BHK flats in Kurla West Mumbai, 3 BHK flats in Kurla West Mumbai, 4 BHK luxury flats in Kurla West, Kurla West real estate price per sq ft"
   },
   "boat-club-road": {
     "n": "Boat Club Road",
     "c": "Pune",
-    "p": 18500
+    "p": 18500,
+    "kw": "flats in Boat Club Road, flats in Boat Club Road Pune, apartments in Boat Club Road Pune, properties in Boat Club Road Pune, new launch projects in Boat Club Road, ready to move flats in Boat Club Road, under construction projects in Boat Club Road, 1 BHK flats in Boat Club Road, 2 BHK flats in Boat Club Road Pune, 3 BHK flats in Boat Club Road Pune, 4 BHK luxury flats in Boat Club Road, Boat Club Road real estate price per sq ft"
   },
   "khar-west": {
     "n": "Khar West",
     "c": "Mumbai",
-    "p": 52000
+    "p": 52000,
+    "kw": "flats in Khar West, flats in Khar West Mumbai, apartments in Khar West Mumbai, properties in Khar West Mumbai, new launch projects in Khar West, ready to move flats in Khar West, under construction projects in Khar West, 1 BHK flats in Khar West, 2 BHK flats in Khar West Mumbai, 3 BHK flats in Khar West Mumbai, 4 BHK luxury flats in Khar West, Khar West real estate price per sq ft"
   },
   "dadar": {
     "n": "Dadar",
     "c": "Mumbai",
-    "p": 38000
+    "p": 38000,
+    "kw": "flats in Dadar, flats in Dadar Mumbai, apartments in Dadar Mumbai, properties in Dadar Mumbai, new launch projects in Dadar, ready to move flats in Dadar, under construction projects in Dadar, 1 BHK flats in Dadar, 2 BHK flats in Dadar Mumbai, 3 BHK flats in Dadar Mumbai, 4 BHK luxury flats in Dadar, Dadar real estate price per sq ft"
   }
 };

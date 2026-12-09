@@ -1,5 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import { CANONICAL_ORIGIN, buildCanonicalUrl } from '../utils/seoCanonical';
+import { DEFAULT_MARKET_KEYWORDS } from '../utils/seoKeywords';
 
 interface SEOProps {
     title: string;
@@ -14,25 +16,9 @@ interface SEOProps {
     noIndex?: boolean;
 }
 
-const DEFAULT_KEYWORDS = [
-    'Pune real estate',
-    'Mumbai real estate',
-    'Maharashtra properties',
-    'flats in Pune',
-    'apartments in Pune',
-    'luxury flats in Baner',
-    'flats in Hinjewadi',
-    'flats in Kharadi',
-    '100% brokerage free Pune',
-    'buy directly from builder Pune',
-    'MahaRERA verified projects',
-    'Godrej Hinjewadi',
-    'VTP Kharadi',
-    'Lodha Baner',
-    'Kolte Patil Pune'
-];
+const DEFAULT_KEYWORDS = DEFAULT_MARKET_KEYWORDS;
 
-const DEFAULT_OG_IMAGE = 'https://propsmart.co.in/images/propsmart-logo.png';
+const DEFAULT_OG_IMAGE = `${CANONICAL_ORIGIN}/images/propsmart-logo.png`;
 
 const SEO: React.FC<SEOProps> = ({ title, description, canonical, openGraph, jsonLd, keywords, noIndex }) => {
     const siteTitle = 'PROPSMART REALTY';
@@ -41,9 +27,9 @@ const SEO: React.FC<SEOProps> = ({ title, description, canonical, openGraph, jso
 
     const ogImage = openGraph?.image || DEFAULT_OG_IMAGE;
     const effectiveKeywords = keywords && keywords.length > 0 ? keywords : DEFAULT_KEYWORDS;
-    const effectiveCanonical = canonical || 'https://propsmart.co.in/';
+    const effectiveCanonical = noIndex ? undefined : buildCanonicalUrl(canonical);
     const robotsContent = noIndex
-        ? 'noindex, follow'
+        ? 'noindex, nofollow'
         : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 
     return (
@@ -52,7 +38,7 @@ const SEO: React.FC<SEOProps> = ({ title, description, canonical, openGraph, jso
             <title>{fullTitle}</title>
             <meta name="description" content={description} />
             <meta name="keywords" content={effectiveKeywords.join(', ')} />
-            <link rel="canonical" href={effectiveCanonical} />
+            {effectiveCanonical && <link rel="canonical" href={effectiveCanonical} />}
             <meta name="robots" content={robotsContent} />
             <meta name="googlebot" content={robotsContent} />
             <meta name="bingbot" content={robotsContent} />
@@ -68,7 +54,7 @@ const SEO: React.FC<SEOProps> = ({ title, description, canonical, openGraph, jso
             <meta property="og:description" content={description} />
             <meta property="og:type" content={openGraph?.type || 'website'} />
             <meta property="og:site_name" content={siteTitle} />
-            <meta property="og:url" content={effectiveCanonical} />
+            <meta property="og:url" content={effectiveCanonical || buildCanonicalUrl()} />
             <meta property="og:image" content={ogImage} />
             <meta property="og:image:width" content="1200" />
             <meta property="og:image:height" content="630" />

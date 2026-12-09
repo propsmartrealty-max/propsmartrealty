@@ -84,7 +84,6 @@ async function run() {
         { url: '/flats-in-mumbai', changefreq: 'daily', priority: '0.95' },
         { url: '/flats-in-thane', changefreq: 'daily', priority: '0.9' },
         { url: '/verify-rera', changefreq: 'daily', priority: '0.95' },
-        { url: '/maharera-verification', changefreq: 'daily', priority: '0.9' },
         { url: '/compare', changefreq: 'weekly', priority: '0.7' },
         { url: '/about', changefreq: 'monthly', priority: '0.6' },
         { url: '/contact', changefreq: 'monthly', priority: '0.6' },
@@ -194,7 +193,7 @@ async function run() {
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 `;
     for (const loc of locations) {
-        const locSlug = loc.name.toLowerCase().trim().replace(/\s+/g, '-');
+        const locSlug = loc.slug || loc.name.toLowerCase().trim().replace(/\s+/g, '-');
         const locUrl = `${BASE_URL}/flats-in-${escapeXml(locSlug)}`;
         sitemapLocalitiesXml += `  <url>
     <loc>${locUrl}</loc>
@@ -222,7 +221,7 @@ async function run() {
     // -------------------------------------------------------------
     // FILE 5: sitemap-pseo-configurations.xml (Programmatic Configurations Matrix)
     // -------------------------------------------------------------
-    const targetCities = ['pune', 'mumbai', 'thane', 'navi-mumbai', 'lonavala', 'alibaug'];
+    const targetCities = ['pune', 'mumbai', 'thane', 'navi-mumbai', 'lonavala', 'alibaug', 'karjat'];
     const configPrefixes = [
         '1-bhk-flats-in',
         '2-bhk-flats-in',
@@ -253,7 +252,7 @@ async function run() {
 
     // Configurations x Localities
     for (const loc of locations) {
-        const locSlug = loc.name.toLowerCase().trim().replace(/\s+/g, '-');
+        const locSlug = loc.slug || loc.name.toLowerCase().trim().replace(/\s+/g, '-');
         for (const prefix of ['1-bhk-flats-in', '2-bhk-flats-in', '3-bhk-flats-in', '4-bhk-flats-in', 'villas-in']) {
             configCount++;
             sitemapPseoConfigXml += `  <url>
@@ -293,7 +292,7 @@ async function run() {
 `;
         }
         for (const loc of locations) {
-            const locSlug = loc.name.toLowerCase().trim().replace(/\s+/g, '-');
+            const locSlug = loc.slug || loc.name.toLowerCase().trim().replace(/\s+/g, '-');
             statusCount++;
             sitemapPseoStatusXml += `  <url>
     <loc>${BASE_URL}/${prefix}-${escapeXml(locSlug)}</loc>
@@ -337,7 +336,7 @@ async function run() {
         }
         // Top 20 localities for budget
         for (const loc of locations.slice(0, 20)) {
-            const locSlug = loc.name.toLowerCase().trim().replace(/\s+/g, '-');
+            const locSlug = loc.slug || loc.name.toLowerCase().trim().replace(/\s+/g, '-');
             budgetCount++;
             sitemapPseoBudgetXml += `  <url>
     <loc>${BASE_URL}/${prefix}-${escapeXml(locSlug)}</loc>
@@ -359,7 +358,7 @@ async function run() {
         'hiranandani-group',
         'della-townships',
         'vtp-realty',
-        'kolte-patil',
+        'kolte-patil-developers',
         'lodha-group',
         'panchshil-realty',
         'rohan-builders',
@@ -489,6 +488,62 @@ ${pImg ? `      <enclosure url="${escapeXml(pImg)}" type="image/webp" />` : ''}
 </rss>`;
     writeFileSync(resolve('./public/feed.xml'), feedXml.trim());
 
+    // -------------------------------------------------------------
+    // FILE 7: google-products.xml (Google Merchant / Shopping / Real Estate Feed)
+    // -------------------------------------------------------------
+    function parseInr(raw) {
+        if (!raw) return 6500000;
+        const s = String(raw).replace(/,/g, '').toLowerCase();
+        const m = s.match(/([0-9]+(?:\.[0-9]+)?)\s*(cr|crore|l|lac|lakh|k)/);
+        if (m) {
+            const num = parseFloat(m[1]);
+            if (m[2].startsWith('cr')) return Math.round(num * 10000000);
+            if (m[2].startsWith('l')) return Math.round(num * 100000);
+            if (m[2] === 'k') return Math.round(num * 1000);
+        }
+        const plain = s.match(/([0-9]{6,10})/);
+        return plain ? parseInt(plain[1], 10) : 6500000;
+    }
+
+    const builderNameById = Object.fromEntries(builders.map(b => [b.id, b.name]));
+    let merchantXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>PROPSMART REALTY - Google Real Estate &amp; Property Feed</title>
+    <link>${BASE_URL}</link>
+    <description>Verified MahaRERA residential and commercial properties across Pune, Mumbai, Thane, and Navi Mumbai with 0% brokerage.</description>
+`;
+    for (const p of projects) {
+        const pUrl = `${BASE_URL}/project/${escapeXml(p.slug)}`;
+        const pImg = p.heroImage || p.image || `${BASE_URL}/images/propsmart-logo.png`;
+        const bName = builderNameById[p.builderId] || 'PROPSMART REALTY';
+        const priceInr = parseInr(p.exactPrice || p.priceRange);
+        const city = p.city || 'Pune';
+        const cfgs = (p.configurations || []).join(', ');
+        const descText = `${p.title} by ${bName} in ${p.location}, ${city}. ${cfgs ? `Configurations: ${cfgs}. ` : ''}Starting ${p.exactPrice || p.priceRange || 'On Request'}. 100% Zero Brokerage. MahaRERA: ${p.reraId || 'A031262401295'}.`;
+        merchantXml += `    <item>
+      <g:id>${escapeXml(p.id)}</g:id>
+      <g:title>${escapeXml(p.title)} in ${escapeXml(p.location)}, ${escapeXml(city)}</g:title>
+      <g:description>${escapeXml(descText)}</g:description>
+      <g:link>${pUrl}</g:link>
+      <g:image_link>${escapeXml(pImg)}</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>${priceInr}.00 INR</g:price>
+      <g:brand>${escapeXml(bName)}</g:brand>
+      <g:condition>new</g:condition>
+      <g:mpn>${escapeXml(p.reraId || p.id)}</g:mpn>
+      <g:product_type>${escapeXml(`Real Estate > ${p.type || 'Residential'} > ${city} > ${p.location}`)}</g:product_type>
+      <g:custom_label_0>${escapeXml(city)}</g:custom_label_0>
+      <g:custom_label_1>${escapeXml(p.location || city)}</g:custom_label_1>
+      <g:custom_label_2>${escapeXml(p.reraId || 'A031262401295')}</g:custom_label_2>
+      <g:custom_label_3>0% Brokerage</g:custom_label_3>
+    </item>
+`;
+    }
+    merchantXml += `  </channel>
+</rss>`;
+    writeFileSync(resolve('./public/google-products.xml'), merchantXml.trim());
+
     console.log(`✅ Multi-Engine Sitemaps & Feed successfully generated:`);
     console.log(`   - Root Index:       public/sitemap.xml`);
     console.log(`   - Main Pages:       public/sitemap-main.xml (${staticPages.length} URLs)`);
@@ -500,6 +555,7 @@ ${pImg ? `      <enclosure url="${escapeXml(pImg)}" type="image/webp" />` : ''}
     console.log(`   - pSEO Budget:      public/sitemap-pseo-budget.xml (${budgetCount} URLs)`);
     console.log(`   - pSEO Builders:    public/sitemap-pseo-builders.xml (${builderPseoCount} URLs)`);
     console.log(`   - Property RSS:     public/feed.xml (30 fresh projects)`);
+    console.log(`   - Google Products:  public/google-products.xml (${projects.length} properties)`);
     console.log(`   Total URLs Indexed: ${staticPages.length + projects.length + builders.length + locations.length + configCount + statusCount + budgetCount + builderPseoCount}`);
 }
 

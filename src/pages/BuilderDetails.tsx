@@ -15,6 +15,8 @@ const LEGACY_BUILDER_REDIRECTS: Record<string, string> = {
     'kasturi-developers': '/builder/kasturi-housing',
     'vilas-javdekar-developer': '/builder/vilas-javdekar-developers',
     'pride-group': '/builder/pride-purple-group',
+    'runwal-realty': '/builder/runwal-group',
+    'hiranandani-communities': '/builder/hiranandani-group',
     'the-renowned-architect-arco': '/directory?view=builders',
     'architect-hafeez-contractor': '/directory?view=builders'
 };
@@ -46,6 +48,11 @@ const BuilderDetails = () => {
     if (!builder) {
         return (
             <div className="min-h-screen flex items-center justify-center">
+                <SEO
+                    title="Builder Not Found | PROPSMART REALTY"
+                    description="The requested real estate developer profile could not be found on PROPSMART REALTY."
+                    noIndex={true}
+                />
                 <div className="text-center">
                     <h2 className="text-2xl font-bold mb-2">Builder Not Found</h2>
                     <Link to="/" className="text-blue-600 hover:underline">Return Home</Link>
