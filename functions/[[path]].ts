@@ -249,7 +249,7 @@ export async function onRequest(context: {
     let metaKeywords = '';
     let metaImage = DEFAULT_IMAGE;
     let semanticBodyHtml = '';
-    let edgeJsonLdList: any[] = [];
+    const edgeJsonLdList: any[] = [];
     let canonicalUrl = `${BASE_URL}${pathname}`;
     let isNoIndex = isPreviewPages;
     let httpStatus = 200;

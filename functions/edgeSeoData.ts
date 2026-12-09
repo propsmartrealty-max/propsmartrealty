@@ -13436,7 +13436,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "ag-landmark-studios-wakad": {
     "t": "AG Landmark Studios Wakad",
-    "b": "",
+    "b": "AG Landmarks",
     "l": "Wakad",
     "c": "Pune",
     "p": "\u20b923 Lakhs",
@@ -13449,7 +13449,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "ag-highgrove-studios-punawale": {
     "t": "AG Highgrove Studios Punawale",
-    "b": "",
+    "b": "AG Landmarks",
     "l": "Punawale",
     "c": "Pune",
     "p": "\u20b925 Lakhs",
@@ -13488,7 +13488,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-nest-studio-hinjewadi": {
     "t": "Menlo Nest Studio Hinjewadi",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Hinjewadi",
     "c": "Pune",
     "p": "\u20b924.14 Lakhs",
@@ -13501,7 +13501,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-sky-suites-ravet": {
     "t": "Menlo Sky Suites Ravet",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Ravet",
     "c": "Pune",
     "p": "\u20b929.90 Lakhs",
@@ -13514,7 +13514,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "one-suites-kharadi": {
     "t": "One Suites Kharadi",
-    "b": "",
+    "b": "One Suites",
     "l": "Kharadi",
     "c": "Pune",
     "p": "\u20b945 Lakhs",
@@ -13527,7 +13527,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "meridian-studios-hinjewadi": {
     "t": "Meridian Studios Hinjewadi",
-    "b": "",
+    "b": "Amegh Realty",
     "l": "Hinjewadi",
     "c": "Pune",
     "p": "\u20b926 Lakhs",
@@ -13540,7 +13540,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "unite-runal-studios-ravet": {
     "t": "Unite Runal Studios Ravet",
-    "b": "",
+    "b": "Runal Developers",
     "l": "Ravet",
     "c": "Pune",
     "p": "\u20b928 Lakhs",
@@ -13553,7 +13553,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "ambrosia-studios-bavdhan": {
     "t": "Ambrosia Studios Bavdhan",
-    "b": "",
+    "b": "Ambrosia Group",
     "l": "Bavdhan",
     "c": "Pune",
     "p": "\u20b932 Lakhs",
@@ -13566,7 +13566,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-homes-hinjewadi": {
     "t": "Menlo Homes Hinjewadi",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Hinjewadi",
     "c": "Pune",
     "p": "\u20b942 Lakhs",
@@ -13580,7 +13580,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-joywood-bavdhan": {
     "t": "Menlo Joywood Bavdhan",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Bavdhan",
     "c": "Pune",
     "p": "\u20b975 Lakhs",
@@ -13594,7 +13594,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-skyora-bavdhan": {
     "t": "Menlo Skyora Bavdhan",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Bavdhan",
     "c": "Pune",
     "p": "\u20b978 Lakhs",
@@ -13608,7 +13608,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-tathastu-chakan": {
     "t": "Menlo Tathastu Chakan",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Chakan",
     "c": "Pune",
     "p": "\u20b921 Lakhs",
@@ -13622,7 +13622,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-delicia-mundhwa": {
     "t": "Menlo Delicia Mundhwa",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Mundhwa",
     "c": "Pune",
     "p": "\u20b988 Lakhs",
@@ -13636,7 +13636,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-homes-kharadi-next": {
     "t": "Menlo Homes Kharadi Next",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Kharadi",
     "c": "Pune",
     "p": "\u20b968 Lakhs",
@@ -13650,7 +13650,7 @@ export const EDGE_PROJECTS: Record<string, EdgeProjectInfo> = {
   },
   "menlo-zircon-lohegaon": {
     "t": "Menlo Zircon Lohegaon",
-    "b": "",
+    "b": "Menlo Realty",
     "l": "Lohegaon",
     "c": "Pune",
     "p": "\u20b958 Lakhs",
@@ -15298,6 +15298,36 @@ export const EDGE_BUILDERS: Record<string, EdgeBuilderInfo> = {
     "n": "ABIL Group",
     "l": "/images/builders/abil-group.svg",
     "d": "ABIL Group (Avinash Bhosale Group) is a premier Pune luxury real estate and hospitality developer known for landmark ultra-luxury residential estates like Castel Royal\u00e9 in Range Hills, Bhosale Nagar Extension."
+  },
+  "ag-landmarks": {
+    "n": "AG Landmarks",
+    "l": "/images/propsmart-logo.png",
+    "d": "AG Landmarks is an accredited real estate developer in Pune delivering MahaRERA verified residential and commercial projects with 0% brokerage via PROPSMART REALTY."
+  },
+  "menlo-realty": {
+    "n": "Menlo Realty",
+    "l": "/images/propsmart-logo.png",
+    "d": "Menlo Realty is an accredited real estate developer in Pune delivering MahaRERA verified residential and commercial projects with 0% brokerage via PROPSMART REALTY."
+  },
+  "one-suites": {
+    "n": "One Suites",
+    "l": "/images/propsmart-logo.png",
+    "d": "One Suites is an accredited real estate developer in Pune delivering MahaRERA verified residential and commercial projects with 0% brokerage via PROPSMART REALTY."
+  },
+  "amegh-realty": {
+    "n": "Amegh Realty",
+    "l": "/images/propsmart-logo.png",
+    "d": "Amegh Realty is an accredited real estate developer in Pune delivering MahaRERA verified residential and commercial projects with 0% brokerage via PROPSMART REALTY."
+  },
+  "runal-developers": {
+    "n": "Runal Developers",
+    "l": "/images/propsmart-logo.png",
+    "d": "Runal Developers is an accredited real estate developer in Pune delivering MahaRERA verified residential and commercial projects with 0% brokerage via PROPSMART REALTY."
+  },
+  "ambrosia-group": {
+    "n": "Ambrosia Group",
+    "l": "/images/propsmart-logo.png",
+    "d": "Ambrosia Group is an accredited real estate developer in Pune delivering MahaRERA verified residential and commercial projects with 0% brokerage via PROPSMART REALTY."
   }
 };
 

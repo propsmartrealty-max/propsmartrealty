@@ -5,7 +5,7 @@
 > Official MahaRERA Agent Registration: A031262401295
 > Zero Brokerage Policy: 100% Direct Developer Authorized Sales Mandates
 > Total Verified Projects: 971
-> Total Verified Developers: 318
+> Total Verified Developers: 324
 > Total Localities & Micro-Markets: 152
 > Geographic Span: Pune, Mumbai, Thane, Navi Mumbai, Pimpri-Chinchwad, Lonavala, Alibaug, Karjat, Maharashtra
 
@@ -16,7 +16,7 @@ This document contains the complete, authoritative, and exhaustive database of v
 # TABLE OF CONTENTS
 1. Policy & Regulatory Compliance Framework
 2. Micro-Markets & Localities Index (152 Localities)
-3. Developer Directory & Authorizations (318 Developers)
+3. Developer Directory & Authorizations (324 Developers)
 4. Exhaustive Verified Projects Catalog (971 Projects)
 
 ---
@@ -193,7 +193,7 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 
 ---
 
-# 3. DEVELOPER DIRECTORY & AUTHORIZATIONS (318 Developers)
+# 3. DEVELOPER DIRECTORY & AUTHORIZATIONS (324 Developers)
 
 | Developer Name | Established | Total Projects | Trust Score | URL |
 | :--- | :--- | :--- | :--- | :--- |
@@ -515,6 +515,12 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | Epitome Developers | 2011 | 1 | 4.6/10 | https://propsmart.co.in/builder/epitome |
 | Alibaug Luxury Estates | 2010 | 1 | 4.6/10 | https://propsmart.co.in/builder/alibaug-developers |
 | ABIL Group | 1979 | 15 | 9.4/10 | https://propsmart.co.in/builder/abil-group |
+| AG Landmarks | 2012 | 2 | 8.6/10 | https://propsmart.co.in/builder/ag-landmarks |
+| Menlo Realty | 2012 | 9 | 8.6/10 | https://propsmart.co.in/builder/menlo-realty |
+| One Suites | 2012 | 1 | 8.6/10 | https://propsmart.co.in/builder/one-suites |
+| Amegh Realty | 2012 | 1 | 8.6/10 | https://propsmart.co.in/builder/amegh-realty |
+| Runal Developers | 2012 | 1 | 8.6/10 | https://propsmart.co.in/builder/runal-developers |
+| Ambrosia Group | 2012 | 1 | 8.6/10 | https://propsmart.co.in/builder/ambrosia-group |
 
 ---
 
@@ -1473,23 +1479,23 @@ Operating continuously since 2015, PROPSMART REALTY (initially known as Pune Pro
 | Krisala 41 Shakai | Krisala Developers | Tathawade | Pune | Studio | ₹32 Lakhs | Under Construction | `P52100034604` | https://propsmart.co.in/project/krisala-41-shakai |
 | BramhaCorp Smart Studios | BramhaCorp | Kalyani Nagar | Pune | Studio | ₹36 Lakhs | Under Construction | `P52100021644` | https://propsmart.co.in/project/bramhacorp-smart-studios |
 | BramhaCorp F-Residences Smart Studios | BramhaCorp | Kalyani Nagar | Pune | Studio | ₹42 Lakhs | Ready to Move | `P52100001089` | https://propsmart.co.in/project/bramhacorp-f-residences-smart-studios |
-| AG Landmark Studios Wakad | Developer Partner | Wakad | Pune | Studio | ₹23 Lakhs | Under Construction | `P52100051063` | https://propsmart.co.in/project/ag-landmark-studios-wakad |
-| AG Highgrove Studios Punawale | Developer Partner | Punawale | Pune | Studio | ₹25 Lakhs | Under Construction | `P52100052184` | https://propsmart.co.in/project/ag-highgrove-studios-punawale |
+| AG Landmark Studios Wakad | AG Landmarks | Wakad | Pune | Studio | ₹23 Lakhs | Under Construction | `P52100051063` | https://propsmart.co.in/project/ag-landmark-studios-wakad |
+| AG Highgrove Studios Punawale | AG Landmarks | Punawale | Pune | Studio | ₹25 Lakhs | Under Construction | `P52100052184` | https://propsmart.co.in/project/ag-highgrove-studios-punawale |
 | Trio Sync / Codename AIR Tathawade | Trio Spaces | Tathawade | Pune | Studio | ₹31 Lakhs | Under Construction | `PM1260002502951` | https://propsmart.co.in/project/trio-sync-codename-air-tathawade |
 | Trio Kaya Tathawade | Trio Spaces | Tathawade | Pune | Studio | ₹28 Lakhs | Under Construction | `P52100049812` | https://propsmart.co.in/project/trio-kaya-tathawade |
-| Menlo Nest Studio Hinjewadi | Developer Partner | Hinjewadi | Pune | Studio | ₹24.14 Lakhs | Under Construction | `P52100077996` | https://propsmart.co.in/project/menlo-nest-studio-hinjewadi |
-| Menlo Sky Suites Ravet | Developer Partner | Ravet | Pune | Studio | ₹29.90 Lakhs | Under Construction | `PR1260002602755` | https://propsmart.co.in/project/menlo-sky-suites-ravet |
-| One Suites Kharadi | Developer Partner | Kharadi | Pune | Studio | ₹45 Lakhs | Under Construction | `P52100031890` | https://propsmart.co.in/project/one-suites-kharadi |
-| Meridian Studios Hinjewadi | Developer Partner | Hinjewadi | Pune | Studio | ₹26 Lakhs | Under Construction | `P52100030512` | https://propsmart.co.in/project/meridian-studios-hinjewadi |
-| Unite Runal Studios Ravet | Developer Partner | Ravet | Pune | Studio | ₹28 Lakhs | Under Construction | `P52100029841` | https://propsmart.co.in/project/unite-runal-studios-ravet |
-| Ambrosia Studios Bavdhan | Developer Partner | Bavdhan | Pune | Studio | ₹32 Lakhs | Under Construction | `P52100025410` | https://propsmart.co.in/project/ambrosia-studios-bavdhan |
-| Menlo Homes Hinjewadi | Developer Partner | Hinjewadi | Pune | 1 BHK, 2 BHK | ₹42 Lakhs | Under Construction | `P52100026785` | https://propsmart.co.in/project/menlo-homes-hinjewadi |
-| Menlo Joywood Bavdhan | Developer Partner | Bavdhan | Pune | 2 BHK, 3 BHK | ₹75 Lakhs | Under Construction | `P52100048120` | https://propsmart.co.in/project/menlo-joywood-bavdhan |
-| Menlo Skyora Bavdhan | Developer Partner | Bavdhan | Pune | 2 BHK, 3 BHK | ₹78 Lakhs | Under Construction | `P52100049112` | https://propsmart.co.in/project/menlo-skyora-bavdhan |
-| Menlo Tathastu Chakan | Developer Partner | Chakan | Pune | 1 BHK, 2 BHK | ₹21 Lakhs | Under Construction | `P52100030219` | https://propsmart.co.in/project/menlo-tathastu-chakan |
-| Menlo Delicia Mundhwa | Developer Partner | Mundhwa | Pune | 2 BHK, 3 BHK | ₹88 Lakhs | Under Construction | `P52100045190` | https://propsmart.co.in/project/menlo-delicia-mundhwa |
-| Menlo Homes Kharadi Next | Developer Partner | Kharadi | Pune | 2 BHK, 3 BHK | ₹68 Lakhs | Under Construction | `P52100031890` | https://propsmart.co.in/project/menlo-homes-kharadi-next |
-| Menlo Zircon Lohegaon | Developer Partner | Lohegaon | Pune | 2 BHK, 3 BHK | ₹58 Lakhs | Under Construction | `P52100022145` | https://propsmart.co.in/project/menlo-zircon-lohegaon |
+| Menlo Nest Studio Hinjewadi | Menlo Realty | Hinjewadi | Pune | Studio | ₹24.14 Lakhs | Under Construction | `P52100077996` | https://propsmart.co.in/project/menlo-nest-studio-hinjewadi |
+| Menlo Sky Suites Ravet | Menlo Realty | Ravet | Pune | Studio | ₹29.90 Lakhs | Under Construction | `PR1260002602755` | https://propsmart.co.in/project/menlo-sky-suites-ravet |
+| One Suites Kharadi | One Suites | Kharadi | Pune | Studio | ₹45 Lakhs | Under Construction | `P52100031890` | https://propsmart.co.in/project/one-suites-kharadi |
+| Meridian Studios Hinjewadi | Amegh Realty | Hinjewadi | Pune | Studio | ₹26 Lakhs | Under Construction | `P52100030512` | https://propsmart.co.in/project/meridian-studios-hinjewadi |
+| Unite Runal Studios Ravet | Runal Developers | Ravet | Pune | Studio | ₹28 Lakhs | Under Construction | `P52100029841` | https://propsmart.co.in/project/unite-runal-studios-ravet |
+| Ambrosia Studios Bavdhan | Ambrosia Group | Bavdhan | Pune | Studio | ₹32 Lakhs | Under Construction | `P52100025410` | https://propsmart.co.in/project/ambrosia-studios-bavdhan |
+| Menlo Homes Hinjewadi | Menlo Realty | Hinjewadi | Pune | 1 BHK, 2 BHK | ₹42 Lakhs | Under Construction | `P52100026785` | https://propsmart.co.in/project/menlo-homes-hinjewadi |
+| Menlo Joywood Bavdhan | Menlo Realty | Bavdhan | Pune | 2 BHK, 3 BHK | ₹75 Lakhs | Under Construction | `P52100048120` | https://propsmart.co.in/project/menlo-joywood-bavdhan |
+| Menlo Skyora Bavdhan | Menlo Realty | Bavdhan | Pune | 2 BHK, 3 BHK | ₹78 Lakhs | Under Construction | `P52100049112` | https://propsmart.co.in/project/menlo-skyora-bavdhan |
+| Menlo Tathastu Chakan | Menlo Realty | Chakan | Pune | 1 BHK, 2 BHK | ₹21 Lakhs | Under Construction | `P52100030219` | https://propsmart.co.in/project/menlo-tathastu-chakan |
+| Menlo Delicia Mundhwa | Menlo Realty | Mundhwa | Pune | 2 BHK, 3 BHK | ₹88 Lakhs | Under Construction | `P52100045190` | https://propsmart.co.in/project/menlo-delicia-mundhwa |
+| Menlo Homes Kharadi Next | Menlo Realty | Kharadi | Pune | 2 BHK, 3 BHK | ₹68 Lakhs | Under Construction | `P52100031890` | https://propsmart.co.in/project/menlo-homes-kharadi-next |
+| Menlo Zircon Lohegaon | Menlo Realty | Lohegaon | Pune | 2 BHK, 3 BHK | ₹58 Lakhs | Under Construction | `P52100022145` | https://propsmart.co.in/project/menlo-zircon-lohegaon |
 | Kasturi Lord's Estate | Kasturi Housing | Shivaji Nagar | Pune | 4 BHK, Penthouse | On Request | Under Construction | `Verified` | https://propsmart.co.in/project/kasturi-lords-estate |
 | Castel Royalé Tower Nine | ABIL Group | Shivaji Nagar | Pune | 3 BHK, 4 BHK, 5 BHK | ₹10.50 Cr | Under Construction | `P52100052260` | https://propsmart.co.in/project/castel-royale-tower-nine |
 | Kohinoor Viva Pixel Phase II | Kohinoor Group | Dhanori | Pune | 2 BHK, 3 BHK, 4 BHK | ₹72.00 L | Under Construction | `P52100053030` | https://propsmart.co.in/project/kohinoor-viva-pixel-phase-2 |

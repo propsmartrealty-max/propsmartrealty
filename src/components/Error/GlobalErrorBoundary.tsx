@@ -54,7 +54,9 @@ class GlobalErrorBoundary extends Component<Props, State> {
                                         localStorage.removeItem('propsmart_compare');
                                         localStorage.removeItem('propsmart_favorites');
                                         sessionStorage.clear();
-                                    } catch {}
+                                    } catch (e) {
+                                        console.warn('Cache clear warning:', e);
+                                    }
                                     window.location.href = '/';
                                 }}
                                 className="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-3 px-6 rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer"

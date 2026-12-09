@@ -111,11 +111,7 @@ const HeroSearch = () => {
     const [cityDropdownOpen, setCityDropdownOpen] = useState(false);
     const [searchQuery, setSearchQuery] = useState('');
     const [showSuggestions, setShowSuggestions] = useState(false);
-    const [recentSearches, setRecentSearches] = useState<string[]>([]);
-
-    useEffect(() => {
-        setRecentSearches(getRecentSearches());
-    }, []);
+    const [recentSearches, setRecentSearches] = useState<string[]>(() => getRecentSearches());
 
     // Auto-rotate background only on desktop screens after 15s to keep mobile LCP pinned at <1.2s
     useEffect(() => {
