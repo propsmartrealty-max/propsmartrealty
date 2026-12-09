@@ -622,6 +622,27 @@ export async function onRequest(context: {
 
             metaTitle = `Luxury ${isVilla ? 'Villas & Row Houses' : 'Penthouses'} in ${targetName} - 100% Brokerage Free`;
             metaDesc = `Experience ultra-luxury ${isVilla ? 'villas and row houses' : 'penthouse suites'} in ${targetName}, Maharashtra. Direct developer mandates, private estates, zero brokerage.`;
+            metaKeywords = `luxury ${isVilla ? 'villas' : 'penthouses'} in ${targetName}, ${targetName} luxury real estate, 0% brokerage ${targetName}`;
+        }
+
+        // MATCH G2: Commercial & Office Spaces (/commercial-projects-in-*, /office-spaces-in-*)
+        else if (/^\/(?:commercial-projects|office-spaces)-in-([a-z0-9-]+)$/.test(pathname)) {
+            const slug = pathname.replace(/^\/(?:commercial-projects|office-spaces)-in-/, '');
+            const loc = (EDGE_LOCALITIES as Record<string, any>)[slug];
+            const targetName = loc ? loc.n : (CITY_NAME_MAP[slug] || formatSlug(slug));
+            const city = loc ? loc.c : (CITY_NAME_MAP[slug] ? '' : 'Pune');
+
+            metaTitle = `Commercial Projects & Office Spaces in ${targetName}${city ? `, ${city}` : ''} | 0% Brokerage`;
+            metaDesc = `Explore Grade-A commercial offices, IT parks, and retail spaces in ${targetName}${city ? `, ${city}` : ''}. Direct builder inventory, MahaRERA verified & 0% brokerage.`;
+            metaKeywords = `commercial projects in ${targetName}, office spaces in ${targetName}, retail shops in ${targetName}, IT park commercial ${targetName}, 0% brokerage commercial ${targetName}`;
+
+            edgeJsonLdList.push({
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "name": `Commercial Projects in ${targetName}`,
+                "url": canonicalUrl,
+                "description": metaDesc
+            });
         }
 
         // MATCH H: Builder x City/Locality pSEO (/:builderSlug-projects-in-:slug)

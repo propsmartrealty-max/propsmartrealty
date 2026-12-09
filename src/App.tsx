@@ -195,6 +195,20 @@ const DynamicLocalityOrNotFound = () => {
         );
     }
 
+    // 4b. Programmatic SEO: Commercial & Office Spaces (/commercial-projects-in-:slug, /office-spaces-in-:slug)
+    const commercialMatch = pathname.match(/^\/(?:commercial-projects|office-spaces)-in-([a-z0-9-]+)$/);
+    if (commercialMatch) {
+        const target = resolveTarget(commercialMatch[1]);
+        return (
+            <SearchResults
+                forcedType="Commercial"
+                forcedCity={target.city}
+                forcedLocationSlug={target.locationSlug}
+                canonicalPath={pathname}
+            />
+        );
+    }
+
     // 5. Programmatic SEO: Status x Locality/City (/ready-to-move-flats-in-*, /new-launch-projects-in-*, etc.)
     const statusMatch = pathname.match(/^\/(ready-to-move-flats|ready-possession-flats|new-launch-projects|upcoming-projects|under-construction-projects)-in-([a-z0-9-]+)$/);
     if (statusMatch) {

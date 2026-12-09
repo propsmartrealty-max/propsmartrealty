@@ -209,6 +209,30 @@ const PSeoMarketGuide: React.FC<PSeoMarketGuideProps> = ({
                         >
                             New Launches in {targetName}
                         </Link>
+                        <Link 
+                            to={`/commercial-projects-in-${targetSlug}`} 
+                            className="text-xs font-bold px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 transition-colors"
+                        >
+                            Commercial in {targetName}
+                        </Link>
+                        <Link 
+                            to={`/flats-under-75-lakhs-in-${targetSlug}`} 
+                            className="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-sky-100 hover:text-sky-800 text-slate-700 transition-colors"
+                        >
+                            Under ₹75 Lakhs in {targetName}
+                        </Link>
+                        <Link 
+                            to={`/flats-under-1-crore-in-${targetSlug}`} 
+                            className="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-sky-100 hover:text-sky-800 text-slate-700 transition-colors"
+                        >
+                            Under ₹1 Crore in {targetName}
+                        </Link>
+                        <Link 
+                            to={`/luxury-flats-in-${targetSlug}`} 
+                            className="text-xs font-bold px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition-colors"
+                        >
+                            Luxury Flats in {targetName}
+                        </Link>
                     </div>
 
                     {/* Nearby Micro-Markets Link Cloud */}

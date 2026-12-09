@@ -253,7 +253,7 @@ async function run() {
     // Configurations x Localities
     for (const loc of locations) {
         const locSlug = loc.slug || loc.name.toLowerCase().trim().replace(/\s+/g, '-');
-        for (const prefix of ['1-bhk-flats-in', '2-bhk-flats-in', '3-bhk-flats-in', '4-bhk-flats-in', 'villas-in']) {
+        for (const prefix of ['1-bhk-flats-in', '2-bhk-flats-in', '3-bhk-flats-in', '4-bhk-flats-in', '5-bhk-flats-in', 'studio-apartments-in', 'penthouses-in', 'villas-in']) {
             configCount++;
             sitemapPseoConfigXml += `  <url>
     <loc>${BASE_URL}/${prefix}-${escapeXml(locSlug)}</loc>
@@ -273,7 +273,8 @@ async function run() {
     const statusPrefixes = [
         'ready-to-move-flats-in',
         'new-launch-projects-in',
-        'under-construction-projects-in'
+        'under-construction-projects-in',
+        'commercial-projects-in'
     ];
 
     let sitemapPseoStatusXml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -334,8 +335,8 @@ async function run() {
   </url>
 `;
         }
-        // Top 20 localities for budget
-        for (const loc of locations.slice(0, 20)) {
+        // All 152 Pune & Mumbai/MMR localities for budget matrix
+        for (const loc of locations) {
             const locSlug = loc.slug || loc.name.toLowerCase().trim().replace(/\s+/g, '-');
             budgetCount++;
             sitemapPseoBudgetXml += `  <url>
@@ -381,8 +382,24 @@ async function run() {
         'rama-group',
         'magarpatta',
         'kundan-spaces',
-        'paranjape-schemes'
+        'paranjape-schemes',
+        'abil-group'
     ];
+
+    const builderMicroMarkets = {
+        'kolte-patil-developers': ['hinjewadi', 'wakad', 'baner', 'kharadi', 'wagholi', 'pimple-nilakh'],
+        'godrej-properties': ['hinjewadi', 'mahalunge', 'mamurdi', 'keshavnagar', 'kharadi', 'thane-west', 'panvel'],
+        'vtp-realty': ['kharadi', 'mahalunge', 'hinjewadi', 'wagholi', 'undri'],
+        'kasturi-housing': ['baner', 'balewadi', 'hinjewadi', 'shivaji-nagar', 'wakad'],
+        'abil-group': ['shivaji-nagar', 'koregaon-park'],
+        'kohinoor-group': ['hinjewadi', 'kharadi', 'dhanori', 'wakad', 'punawale', 'bhugaon', 'mahalunge'],
+        'lodha-group': ['baner', 'kharadi', 'gahunje', 'worli', 'lower-parel', 'thane-west'],
+        'hiranandani-group': ['powai', 'hinjewadi', 'thane-west', 'panvel'],
+        'paranjape-schemes': ['kothrud', 'bavdhan', 'hinjewadi', 'andheri-west'],
+        'rohan-builders': ['bavdhan', 'wakad', 'hinjewadi', 'kharadi'],
+        'panchshil-realty': ['kharadi', 'kalyani-nagar', 'koregaon-park'],
+        'shapoorji-pallonji-real-estate': ['hinjewadi', 'bavdhan', 'manjri', 'hadapsar']
+    };
 
     let sitemapPseoBuildersXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -390,13 +407,24 @@ async function run() {
     let builderPseoCount = 0;
     for (const bSlug of topBuilderSlugs) {
         // Builder x Cities
-        for (const city of ['pune', 'mumbai', 'thane', 'lonavala']) {
+        for (const city of ['pune', 'mumbai', 'thane', 'navi-mumbai', 'lonavala']) {
             builderPseoCount++;
             sitemapPseoBuildersXml += `  <url>
     <loc>${BASE_URL}/${bSlug}-projects-in-${city}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+`;
+        }
+        // Builder x Micro-Markets
+        for (const mSlug of (builderMicroMarkets[bSlug] || [])) {
+            builderPseoCount++;
+            sitemapPseoBuildersXml += `  <url>
+    <loc>${BASE_URL}/${bSlug}-projects-in-${mSlug}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.88</priority>
   </url>
 `;
         }
