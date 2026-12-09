@@ -260,6 +260,8 @@ const HeroSearch = () => {
                             {TABS.map((tab) => (
                                 <button
                                     key={tab.id}
+                                    type="button"
+                                    aria-pressed={activeTab === tab.id}
                                     onClick={() => setActiveTab(tab.id)}
                                     className={`flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-6 py-2.5 sm:py-3.5 text-xs sm:text-sm font-bold transition-all relative whitespace-nowrap rounded-t-2xl shrink-0 min-h-[48px] ${
                                         activeTab === tab.id
@@ -331,7 +333,15 @@ const HeroSearch = () => {
                                     id="hero-search-input"
                                     type="text"
                                     aria-label="Search Location, Project or Builder"
-                                    placeholder={`Try "3 BHK in Baner" or "VTP Realty"`}
+                                    placeholder={
+                                        activeTab === 'rent'
+                                            ? `Search rental flats in ${selectedCity}, e.g. "2 BHK in Baner"`
+                                            : activeTab === 'commercial'
+                                                ? `Search offices & retail in ${selectedCity}, e.g. "Kharadi"`
+                                                : activeTab === 'projects'
+                                                    ? `Search new launches in ${selectedCity}, e.g. "Life Republic"`
+                                                    : `Try "3 BHK in Baner" or "VTP Realty"`
+                                    }
                                     className="w-full text-slate-800 text-base sm:text-lg font-semibold placeholder:text-slate-500 outline-none bg-transparent"
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
@@ -370,7 +380,7 @@ const HeroSearch = () => {
                                                             type="button"
                                                             onMouseDown={() => {
                                                                 setSearchQuery(term);
-                                                                navigate(`/search?q=${encodeURIComponent(term)}`);
+                                                                navigate(`/search?q=${encodeURIComponent(term)}&type=${encodeURIComponent(activeTab)}`);
                                                             }}
                                                             className="px-3 py-1.5 min-h-[44px] rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-850 text-xs font-bold transition-colors flex items-center gap-1"
                                                         >
@@ -393,7 +403,7 @@ const HeroSearch = () => {
                                                     onMouseDown={() => {
                                                         setSearchQuery(loc);
                                                         saveRecentSearch(loc);
-                                                        navigate(`/search?city=${encodeURIComponent(selectedCity)}&location=${encodeURIComponent(loc)}`);
+                                                        navigate(`/search?city=${encodeURIComponent(selectedCity)}&location=${encodeURIComponent(loc)}&type=${encodeURIComponent(activeTab)}`);
                                                     }}
                                                 >
                                                     <img

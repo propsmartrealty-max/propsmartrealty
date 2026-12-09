@@ -70,6 +70,8 @@ const SearchResults: React.FC<SearchResultsProps> = ({
     const filterLoc = derivedLocation;
     const filterQuery = aiParsed.query || (aiParsed.location ? '' : rawQuery);
     const filterType = forcedType || queryParams.get('type') || aiParsed.type || '';
+    const configParam = queryParams.get('configuration') || '';
+    const intentParam = queryParams.get('intent') || (filterType.toLowerCase() === 'rent' ? 'rent' : 'buy');
 
     // Phase 5: Get Locality Data for Market Intelligence
     const { localities, projects: fallbackProjects } = useData();
@@ -91,19 +93,43 @@ const SearchResults: React.FC<SearchResultsProps> = ({
     const [viewMode, setViewMode] = React.useState<'grid' | 'list' | 'map'>('grid');
     const [sortBy, setSortBy] = React.useState<'featured' | 'price-asc' | 'price-desc' | 'newest'>('featured');
 
-    // Sync selectedCity when URL city param or forcedCity changes
+    // Sync URL-driven filters (city, type, configuration, page) on Buy/Rent/tab navigation
     React.useEffect(() => {
         if (forcedCity) {
             setSelectedCity(forcedCity);
         } else if (rawCityParam) {
             setSelectedCity(rawCityParam);
+        } else {
+            setSelectedCity('All');
         }
     }, [forcedCity, rawCityParam]);
 
-    // Reset page to 1 when search or location changes
+    React.useEffect(() => {
+        if (forcedType) {
+            setSelectedTypes([forcedType]);
+        } else {
+            const ft = filterType.toLowerCase();
+            if (ft === 'commercial') setSelectedTypes(['Commercial']);
+            else if (ft === 'plot' || ft === 'plots') setSelectedTypes(['Plot']);
+            else if (ft === 'residential' || ft === 'buy' || ft === 'rent') setSelectedTypes(['Residential']);
+            else setSelectedTypes([]);
+        }
+    }, [forcedType, filterType]);
+
+    React.useEffect(() => {
+        if (forcedConfig) {
+            setSelectedConfigs([forcedConfig]);
+        } else if (configParam) {
+            setSelectedConfigs([configParam]);
+        } else {
+            setSelectedConfigs([]);
+        }
+    }, [forcedConfig, configParam]);
+
+    // Reset page to 1 when search, location, type, or intent changes
     React.useEffect(() => {
         setPage(1);
-    }, [filterLoc, filterQuery, filterType]);
+    }, [filterLoc, filterQuery, filterType, intentParam, configParam]);
 
     // Lazy load map
     const ProjectMap = React.useMemo(() => React.lazy(() => import('../components/Map/ProjectMap')), []);
@@ -111,9 +137,9 @@ const SearchResults: React.FC<SearchResultsProps> = ({
     // Calculate derived filters
     const typeFilter = selectedTypes.length > 0
         ? selectedTypes.join(',')
-        : filterType === 'commercial' ? 'Commercial'
-            : filterType === 'plots' ? 'Plot'
-                : (filterType === 'buy' || filterType === 'rent') ? 'Residential'
+        : filterType.toLowerCase() === 'commercial' ? 'Commercial'
+            : (filterType.toLowerCase() === 'plots' || filterType.toLowerCase() === 'plot') ? 'Plot'
+                : (filterType.toLowerCase() === 'buy' || filterType.toLowerCase() === 'rent' || filterType.toLowerCase() === 'residential') ? 'Residential'
                     : '';
 
     const effectiveStatus = forcedStatus || aiParsed.status || (filterType === 'new-launch' ? 'New Launch' : '');

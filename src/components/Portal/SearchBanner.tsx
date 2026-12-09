@@ -13,9 +13,13 @@ const SearchBanner = () => {
 
     const handleSearch = (e: React.FormEvent) => {
         e.preventDefault();
+        const params = new URLSearchParams();
         if (searchQuery.trim()) {
-            navigate(`/search?q=${encodeURIComponent(searchQuery)}`);
+            params.set('q', searchQuery.trim());
         }
+        params.set('type', activeTab);
+        params.set('intent', activeTab);
+        navigate(`/search?${params.toString()}`);
     };
 
     return (
@@ -73,7 +77,9 @@ const SearchBanner = () => {
                             {['buy', 'rent'].map((tab) => (
                                 <button
                                     key={tab}
-                                    onClick={() => setActiveTab(tab as any)}
+                                    type="button"
+                                    aria-pressed={activeTab === tab}
+                                    onClick={() => setActiveTab(tab as 'buy' | 'rent')}
                                     className={`px-8 py-2.5 rounded-full text-sm font-bold transition-all duration-300 transform ${activeTab === tab
                                         ? 'bg-gradient-to-r from-blue-500 to-blue-600 text-white shadow-lg shadow-blue-500/30 scale-105'
                                         : 'text-white/80 hover:bg-white/10 hover:text-white'
