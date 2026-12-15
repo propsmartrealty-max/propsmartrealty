@@ -254,6 +254,75 @@ export async function onRequest(context: {
         });
     }
 
+    // 4c. A2A Protocol Agent Card Discovery (/.well-known/agent-card.json)
+    if (pathname === '/.well-known/agent-card.json') {
+        const agentCard = {
+            name: 'PROPSMART REALTY Property Advisor',
+            description:
+                'MahaRERA-verified real estate discovery and direct-builder advisory agent for Pune, Mumbai, Thane, and Maharashtra with 0% buyer brokerage.',
+            version: '1.0.0',
+            provider: {
+                organization: 'PROPSMART REALTY',
+                url: BASE_URL
+            },
+            documentationUrl: `${BASE_URL}/llms.txt`,
+            supportedInterfaces: [
+                {
+                    url: `${BASE_URL}/api/ai/ask`,
+                    protocolBinding: 'HTTP+JSON',
+                    protocolVersion: '1.0'
+                },
+                {
+                    url: `${BASE_URL}/api/ai/search`,
+                    protocolBinding: 'HTTP+JSON',
+                    protocolVersion: '1.0'
+                }
+            ],
+            defaultInputModes: ['application/json', 'text/plain'],
+            defaultOutputModes: ['application/json', 'text/markdown', 'text/plain'],
+            capabilities: {
+                streaming: false,
+                pushNotifications: false,
+                stateTransitionHistory: false
+            },
+            skills: [
+                {
+                    id: 'search-properties',
+                    name: 'Search Verified Properties',
+                    description:
+                        'Semantic and filtered search across MahaRERA-verified residential and commercial projects in Pune, Mumbai, and Maharashtra.',
+                    tags: ['real-estate', 'search', 'maharera', 'pune', 'mumbai'],
+                    examples: ['Find 3 BHK flats in Hinjewadi under 1.5 Cr']
+                },
+                {
+                    id: 'property-advisory',
+                    name: 'Direct Builder Property Q&A',
+                    description:
+                        'Answer buyer questions on pricing, floor plans, carpet area, MahaRERA registration, and builder mandates with 0% brokerage.',
+                    tags: ['advisory', 'pricing', 'rera', 'floor-plans'],
+                    examples: ['What is the MahaRERA number and starting price of Godrej Elanor?']
+                },
+                {
+                    id: 'verify-rera',
+                    name: 'MahaRERA Verification Lookup',
+                    description:
+                        'Look up project registration details, builder credentials, and locality micro-market benchmarks.',
+                    tags: ['maharera', 'verification', 'compliance'],
+                    examples: ['Verify MahaRERA registration for Kolte-Patil Life Republic']
+                }
+            ]
+        };
+
+        return new Response(JSON.stringify(agentCard, null, 2), {
+            status: 200,
+            headers: {
+                'Content-Type': 'application/json; charset=utf-8',
+                'Access-Control-Allow-Origin': '*',
+                'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400'
+            }
+        });
+    }
+
     // 5. Serve static assets (.svg, .png, .jpg, .webp, .css, .js, .xml, .txt, .json, etc.)
     if (pathname !== '/' && STATIC_EXT_RE.test(pathname)) {
         const assetResponse = await env.ASSETS.fetch(request);
