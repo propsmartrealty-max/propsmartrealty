@@ -1,6 +1,14 @@
 // Cloudflare Pages Single Page Application (SPA) Router
 // With Canonical Host/Protocol 301 Enforcement, Edge SSR Dynamic SEO, Social Meta & Schema.org Rewriter
 import { EDGE_PROJECTS, EDGE_BUILDERS, EDGE_LOCALITIES } from './edgeSeoData';
+import {
+    prefersMarkdown,
+    appendVaryAccept,
+    estimateMarkdownTokens,
+    renderMarkdownDocument,
+    type MarkdownProjectSummary,
+    type MarkdownFaqItem
+} from './markdownNegotiation';
 
 const BASE_URL = 'https://propsmart.co.in';
 const DEFAULT_IMAGE = `${BASE_URL}/images/propsmart-logo.png`;
@@ -242,6 +250,7 @@ export async function onRequest(context: {
     headers.set('content-type', 'text/html; charset=utf-8');
     headers.set('cache-control', 'public, max-age=0, must-revalidate');
     headers.delete('location');
+    appendVaryAccept(headers);
 
     // 7. Edge Dynamic SEO, Canonical, NoIndex & Structured Data Generation
     let metaTitle = '';
@@ -253,6 +262,11 @@ export async function onRequest(context: {
     let canonicalUrl = `${BASE_URL}${pathname}`;
     let isNoIndex = isPreviewPages;
     let httpStatus = 200;
+    let mdProject: MarkdownProjectSummary | undefined;
+    let mdBuilderName: string | undefined;
+    let mdLocationFilter: string | undefined;
+    let mdCityFilter: string | undefined;
+    let mdFaqs: MarkdownFaqItem[] | undefined;
 
     try {
         // MATCH 0: Homepage (/)
@@ -350,6 +364,28 @@ export async function onRequest(context: {
                 const lowInr = parseInrPrice(p.p);
                 const highInr = Math.round(lowInr * 1.45);
 
+                mdProject = {
+                    slug,
+                    title: p.t,
+                    builder: p.b,
+                    location: p.l,
+                    city: p.c,
+                    price: p.p,
+                    rera: p.r,
+                    description: p.d || metaDesc,
+                    configs: Array.isArray(p.cf) ? p.cf : []
+                };
+                mdFaqs = [
+                    {
+                        question: `What is the starting price of ${p.t} in ${p.l}, ${p.c}?`,
+                        answer: `${p.t} in ${p.l}, ${p.c} starts from ${p.p} with 100% zero brokerage via PROPSMART REALTY (MahaRERA ${AGENT_RERA}).`
+                    },
+                    {
+                        question: `What is the MahaRERA registration number of ${p.t}?`,
+                        answer: `${p.t} is registered under MahaRERA number ${p.r}.`
+                    }
+                ];
+
                 edgeJsonLdList.push({
                     "@context": "https://schema.org",
                     "@type": ["ApartmentComplex", "RealEstateListing", "Product"],
@@ -402,24 +438,14 @@ export async function onRequest(context: {
                 edgeJsonLdList.push({
                     "@context": "https://schema.org",
                     "@type": "FAQPage",
-                    "mainEntity": [
-                        {
-                            "@type": "Question",
-                            "name": `What is the starting price of ${p.t} in ${p.l}, ${p.c}?`,
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": `${p.t} in ${p.l}, ${p.c} starts from ${p.p} with 100% zero brokerage via PROPSMART REALTY (MahaRERA ${AGENT_RERA}).`
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": `What is the MahaRERA registration number of ${p.t}?`,
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": `${p.t} is registered under MahaRERA number ${p.r}.`
-                            }
+                    "mainEntity": mdFaqs.map(faq => ({
+                        "@type": "Question",
+                        "name": faq.question,
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": faq.answer
                         }
-                    ]
+                    }))
                 });
 
                 edgeJsonLdList.push({
@@ -464,6 +490,7 @@ export async function onRequest(context: {
             const slug = pathname.replace('/builder/', '');
             const b = (EDGE_BUILDERS as Record<string, any>)[slug];
             const builderName = b ? b.n : formatSlug(slug);
+            mdBuilderName = builderName;
 
             metaTitle = `${builderName} Projects in Pune & Mumbai - Ongoing & New Launches | 0% Brokerage`;
             metaDesc = `Explore all MahaRERA verified residential and commercial developments by ${builderName}. Direct developer inventory, zero buyer commission, verified floor plans & prices.`;
@@ -510,6 +537,11 @@ export async function onRequest(context: {
             const isCityOnly = Boolean(CITY_NAME_MAP[rawSlug]);
             const targetName = loc ? loc.n : (CITY_NAME_MAP[rawSlug] || formatSlug(rawSlug));
             const city = loc ? loc.c : (isCityOnly ? '' : 'Pune');
+            if (isCityOnly) {
+                mdCityFilter = targetName;
+            } else {
+                mdLocationFilter = targetName;
+            }
 
             metaTitle = isCityOnly
                 ? `Properties in ${targetName} | Luxury Flats & Apartments - 100% Brokerage Free | PROPSMART REALTY`
@@ -739,6 +771,33 @@ export async function onRequest(context: {
 
     headers.set('Link', '<https://propsmart.co.in/llms.txt>; rel="alternate"; type="text/markdown", <https://propsmart.co.in/sitemap.xml>; rel="sitemap"');
     headers.set('X-Robots-Tag', robotsValue);
+
+    // 7b. Content Negotiation: serve clean Markdown when client prefers text/markdown
+    if (prefersMarkdown(request.headers.get('Accept'))) {
+        const markdown = renderMarkdownDocument({
+            pathname,
+            canonicalUrl,
+            baseUrl: BASE_URL,
+            agentRera: AGENT_RERA,
+            metaTitle,
+            metaDesc,
+            httpStatus,
+            project: mdProject,
+            builderName: mdBuilderName,
+            locationFilter: mdLocationFilter,
+            cityFilter: mdCityFilter,
+            faqs: mdFaqs
+        });
+        headers.set('content-type', 'text/markdown; charset=utf-8');
+        headers.set('x-markdown-tokens', String(estimateMarkdownTokens(markdown)));
+        headers.set('content-signal', isNoIndex ? 'ai-train=no, search=no, ai-input=no' : 'ai-train=yes, search=yes, ai-input=yes');
+
+        return new Response(markdown, {
+            status: httpStatus,
+            statusText: httpStatus === 404 ? 'Not Found' : 'OK',
+            headers
+        });
+    }
 
     // 8. HTMLRewriter Edge Streaming Transformation
     if (typeof HTMLRewriter !== 'undefined') {
