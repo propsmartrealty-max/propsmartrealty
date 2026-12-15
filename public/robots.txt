@@ -171,6 +171,7 @@ Disallow: /api/
 # ------------------------------------------------------------------------------
 
 User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Allow: /assets/
 Allow: /images/
