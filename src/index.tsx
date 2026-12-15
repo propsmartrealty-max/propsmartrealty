@@ -5,9 +5,11 @@ import './index.css';
 
 import ErrorBoundary from './components/ErrorBoundary';
 import { initWebVitalsTelemetry } from './utils/telemetry';
+import { registerWebMcpTools } from './utils/webMcp';
 
 const init = () => {
   initWebVitalsTelemetry();
+  registerWebMcpTools();
   const container = document.getElementById('root');
   if (!container) {
     console.error("Failed to find root element");
