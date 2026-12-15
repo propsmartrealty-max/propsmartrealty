@@ -323,6 +323,169 @@ export async function onRequest(context: {
         });
     }
 
+    // 4d. RFC 9727 API Catalog (/.well-known/api-catalog) & OpenAPI Specification (/openapi.json)
+    if (pathname === '/.well-known/api-catalog') {
+        const apiCatalog = {
+            linkset: [
+                {
+                    anchor: `${BASE_URL}/api/projects`,
+                    'service-desc': [
+                        {
+                            href: `${BASE_URL}/openapi.json`,
+                            type: 'application/openapi+json'
+                        }
+                    ],
+                    'service-doc': [
+                        {
+                            href: `${BASE_URL}/llms.txt`,
+                            type: 'text/markdown'
+                        }
+                    ],
+                    status: [
+                        {
+                            href: `${BASE_URL}/api/health`,
+                            type: 'application/json'
+                        }
+                    ]
+                },
+                {
+                    anchor: `${BASE_URL}/api/builders`,
+                    'service-desc': [
+                        {
+                            href: `${BASE_URL}/openapi.json`,
+                            type: 'application/openapi+json'
+                        }
+                    ],
+                    'service-doc': [
+                        {
+                            href: `${BASE_URL}/llms.txt`,
+                            type: 'text/markdown'
+                        }
+                    ],
+                    status: [
+                        {
+                            href: `${BASE_URL}/api/health`,
+                            type: 'application/json'
+                        }
+                    ]
+                },
+                {
+                    anchor: `${BASE_URL}/api/localities`,
+                    'service-desc': [
+                        {
+                            href: `${BASE_URL}/openapi.json`,
+                            type: 'application/openapi+json'
+                        }
+                    ],
+                    'service-doc': [
+                        {
+                            href: `${BASE_URL}/llms.txt`,
+                            type: 'text/markdown'
+                        }
+                    ],
+                    status: [
+                        {
+                            href: `${BASE_URL}/api/health`,
+                            type: 'application/json'
+                        }
+                    ]
+                },
+                {
+                    anchor: `${BASE_URL}/api/ai/search`,
+                    'service-desc': [
+                        {
+                            href: `${BASE_URL}/openapi.json`,
+                            type: 'application/openapi+json'
+                        }
+                    ],
+                    'service-doc': [
+                        {
+                            href: `${BASE_URL}/llms.txt`,
+                            type: 'text/markdown'
+                        }
+                    ],
+                    status: [
+                        {
+                            href: `${BASE_URL}/api/health`,
+                            type: 'application/json'
+                        }
+                    ]
+                }
+            ]
+        };
+
+        return new Response(JSON.stringify(apiCatalog, null, 2), {
+            status: 200,
+            headers: {
+                'Content-Type': 'application/linkset+json; charset=utf-8',
+                'Access-Control-Allow-Origin': '*',
+                'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400'
+            }
+        });
+    }
+
+    if (pathname === '/openapi.json') {
+        const openApiSpec = {
+            openapi: '3.1.0',
+            info: {
+                title: 'PROPSMART REALTY API',
+                version: '1.0.0',
+                description:
+                    'Public read-only real estate discovery API for MahaRERA-verified projects, builders, localities, and semantic property search in Pune, Mumbai, Thane, and Maharashtra.'
+            },
+            servers: [{ url: BASE_URL }],
+            paths: {
+                '/api/projects': {
+                    get: {
+                        summary: 'List verified real estate projects',
+                        responses: { '200': { description: 'Array of verified projects' } }
+                    }
+                },
+                '/api/projects/{id}': {
+                    get: {
+                        summary: 'Get project details by ID or slug',
+                        parameters: [{ name: 'id', in: 'path', required: true, schema: { type: 'string' } }],
+                        responses: { '200': { description: 'Project details' }, '404': { description: 'Not found' } }
+                    }
+                },
+                '/api/builders': {
+                    get: {
+                        summary: 'List accredited builders',
+                        responses: { '200': { description: 'Array of builders' } }
+                    }
+                },
+                '/api/localities': {
+                    get: {
+                        summary: 'List micro-market localities',
+                        responses: { '200': { description: 'Array of localities' } }
+                    }
+                },
+                '/api/ai/search': {
+                    get: {
+                        summary: 'Semantic property search',
+                        parameters: [{ name: 'q', in: 'query', required: false, schema: { type: 'string' } }],
+                        responses: { '200': { description: 'Matching properties' } }
+                    }
+                },
+                '/api/health': {
+                    get: {
+                        summary: 'API & Edge database health status',
+                        responses: { '200': { description: 'Health status JSON' } }
+                    }
+                }
+            }
+        };
+
+        return new Response(JSON.stringify(openApiSpec, null, 2), {
+            status: 200,
+            headers: {
+                'Content-Type': 'application/openapi+json; charset=utf-8',
+                'Access-Control-Allow-Origin': '*',
+                'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400'
+            }
+        });
+    }
+
     // 5. Serve static assets (.svg, .png, .jpg, .webp, .css, .js, .xml, .txt, .json, etc.)
     if (pathname !== '/' && STATIC_EXT_RE.test(pathname)) {
         const assetResponse = await env.ASSETS.fetch(request);
