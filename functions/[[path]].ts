@@ -212,6 +212,48 @@ export async function onRequest(context: {
         return redirect301(`${BASE_URL}/api/projects`);
     }
 
+    // 4b. OAuth 2.0 / OpenID Connect Discovery & JWKS Metadata
+    if (
+        pathname === '/.well-known/openid-configuration' ||
+        pathname === '/.well-known/oauth-authorization-server'
+    ) {
+        const discoveryMetadata = {
+            issuer: BASE_URL,
+            authorization_endpoint: `${BASE_URL}/login`,
+            token_endpoint: `${BASE_URL}/api/auth/login`,
+            userinfo_endpoint: `${BASE_URL}/api/auth/verify`,
+            jwks_uri: `${BASE_URL}/.well-known/jwks.json`,
+            grant_types_supported: ['authorization_code', 'client_credentials', 'refresh_token'],
+            response_types_supported: ['code', 'token'],
+            subject_types_supported: ['public'],
+            id_token_signing_alg_values_supported: ['RS256', 'HS256'],
+            scopes_supported: ['openid', 'profile', 'email', 'read:projects', 'read:builders', 'read:localities'],
+            token_endpoint_auth_methods_supported: ['client_secret_post', 'client_secret_basic'],
+            code_challenge_methods_supported: ['S256'],
+            service_documentation: `${BASE_URL}/llms.txt`
+        };
+
+        return new Response(JSON.stringify(discoveryMetadata, null, 2), {
+            status: 200,
+            headers: {
+                'Content-Type': 'application/json; charset=utf-8',
+                'Access-Control-Allow-Origin': '*',
+                'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400'
+            }
+        });
+    }
+
+    if (pathname === '/.well-known/jwks.json') {
+        return new Response(JSON.stringify({ keys: [] }, null, 2), {
+            status: 200,
+            headers: {
+                'Content-Type': 'application/json; charset=utf-8',
+                'Access-Control-Allow-Origin': '*',
+                'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400'
+            }
+        });
+    }
+
     // 5. Serve static assets (.svg, .png, .jpg, .webp, .css, .js, .xml, .txt, .json, etc.)
     if (pathname !== '/' && STATIC_EXT_RE.test(pathname)) {
         const assetResponse = await env.ASSETS.fetch(request);
