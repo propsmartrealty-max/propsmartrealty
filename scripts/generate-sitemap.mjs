@@ -71,6 +71,7 @@ async function run() {
     // -------------------------------------------------------------
     const staticPages = [
         { url: '/', changefreq: 'daily', priority: '1.0' },
+        { url: '/jhamtani-gateway-of-europe-charholi', changefreq: 'daily', priority: '0.95' },
         { url: '/directory', changefreq: 'daily', priority: '0.95' },
         { url: '/search', changefreq: 'daily', priority: '0.9' },
         { url: '/pune', changefreq: 'daily', priority: '0.95' },

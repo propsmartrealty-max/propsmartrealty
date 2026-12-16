@@ -38,6 +38,7 @@ const AdminRERAIntelligence = React.lazy(() => import('./pages/admin/RERAIntelli
 const CompareProjects = React.lazy(() => import('./pages/CompareProjects'));
 const MahaRERAVerification = React.lazy(() => import('./pages/MahaRERAVerification'));
 const Shortlist = React.lazy(() => import('./pages/Shortlist'));
+const JhamtaniGatewayOfEurope = React.lazy(() => import('./pages/JhamtaniGatewayOfEurope'));
 
 const LoadingFallback = () => (
     <div className="h-screen w-full flex items-center justify-center">
@@ -350,6 +351,8 @@ function App() {
                                     <Route path="/terms" element={<Terms />} />
                                     <Route path="/terms-of-service" element={<Navigate to="/terms" replace />} />
                                     <Route path="/disclaimer" element={<Disclaimer />} />
+                                    <Route path="/jhamtani-gateway-of-europe-charholi" element={<JhamtaniGatewayOfEurope />} />
+                                    <Route path="/jhamtani-gateway-of-europe" element={<Navigate to="/jhamtani-gateway-of-europe-charholi" replace />} />
 
                                     {/* Public Admin Route */}
                                     <Route path="/admin" element={<AdminLogin />} />

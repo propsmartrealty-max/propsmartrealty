@@ -151,7 +151,8 @@ export async function onRequest(context: {
         '/sitemap_index.xml': '/sitemap.xml',
         '/sitemap.gz': '/sitemap.xml',
         '/sitemap1.xml': '/sitemap.xml',
-        '/.well-known/llms.txt': '/llms.txt'
+        '/.well-known/llms.txt': '/llms.txt',
+        '/jhamtani-gateway-of-europe': '/jhamtani-gateway-of-europe-charholi'
     };
     if (exactRedirects[pathname]) {
         return redirect301(`${BASE_URL}${exactRedirects[pathname]}`);
@@ -1022,6 +1023,116 @@ export async function onRequest(context: {
         else if (pathname === '/disclaimer') {
             metaTitle = 'MahaRERA Regulatory Disclaimer | PROPSMART REALTY';
             metaDesc = 'Official MahaRERA statutory disclaimer and transparency disclosure for PROPSMART REALTY (Agent Reg: A031262401295).';
+        }
+        else if (pathname === '/jhamtani-gateway-of-europe-charholi') {
+            canonicalUrl = `${BASE_URL}/jhamtani-gateway-of-europe-charholi`;
+            metaTitle = 'Jhamtani Gateway of Europe, Charholi, Pune | 2 & 3 BHK Price, Carpet Area & Floor Plans (0% Brokerage)';
+            metaDesc = 'Explore Jhamtani Gateway of Europe at Pathare Chowk, Charholi Budruk, Pune by Jhamtani Group. 8–10 acre European-themed township with 2 & 3 BHK residences starting ₹60 Lakh*, 20–40+ amenities, and 0% buyer brokerage.';
+            metaKeywords = 'Jhamtani Gateway of Europe, Jhamtani Gateway of Europe Charholi, Jhamtani Gateway of Europe Pune price, 2 BHK flats in Charholi Pune, 3 BHK flats in Charholi Pune, Jhamtani Group Charholi, 0% brokerage flats Charholi';
+
+            mdProject = {
+                slug: 'jhamtani-gateway-of-europe-charholi',
+                title: 'Jhamtani Gateway of Europe',
+                builder: 'Jhamtani Group',
+                location: 'Charholi Budruk (Pathare Chowk)',
+                city: 'Pune',
+                price: '₹60 Lakh* Onwards',
+                rera: 'Verify on maharera.maharashtra.gov.in',
+                description: metaDesc,
+                configs: ['2 BHK (566–714 sq. ft.)', '3 BHK (892–1,100 sq. ft.)']
+            };
+            mdFaqs = [
+                {
+                    question: 'What configurations and carpet areas are available at Jhamtani Gateway of Europe, Charholi?',
+                    answer: '2 BHK Compact (~566–570 sq. ft.), 2 BHK Large (~714 sq. ft.), 3 BHK Compact (~892–900 sq. ft.), 3 BHK Medium (~1,003 sq. ft.), and 3 BHK Large (~1,098–1,100 sq. ft.).'
+                },
+                {
+                    question: 'What is the starting price of Jhamtani Gateway of Europe in Charholi, Pune?',
+                    answer: 'Indicative launch pricing starts around ₹60 Lakh – ₹61 Lakh for 2 BHK Compact up to ₹1.17 Cr for 3 BHK Large with 0% brokerage via PROPSMART REALTY.'
+                }
+            ];
+
+            edgeJsonLdList.push(
+                {
+                    '@context': 'https://schema.org',
+                    '@type': ['ApartmentComplex', 'RealEstateListing', 'Product'],
+                    name: 'Jhamtani Gateway of Europe, Charholi',
+                    sku: 'jhamtani-gateway-of-europe-charholi',
+                    category: 'Real Estate > Residential > Pune > Charholi',
+                    brand: { '@type': 'Brand', name: 'Jhamtani Group' },
+                    description: metaDesc,
+                    url: canonicalUrl,
+                    address: {
+                        '@type': 'PostalAddress',
+                        streetAddress: 'Pathare Chowk, Charholi Budruk',
+                        addressLocality: 'Charholi, Pune',
+                        addressRegion: 'Maharashtra',
+                        postalCode: '412105',
+                        addressCountry: 'IN'
+                    },
+                    geo: {
+                        '@type': 'GeoCoordinates',
+                        latitude: 18.6298,
+                        longitude: 73.9045
+                    },
+                    offers: {
+                        '@type': 'AggregateOffer',
+                        priceCurrency: 'INR',
+                        lowPrice: 6000000,
+                        highPrice: 11700000,
+                        offerCount: 5,
+                        priceValidUntil: '2027-12-31',
+                        availability: 'https://schema.org/InStock',
+                        url: canonicalUrl
+                    },
+                    provider: {
+                        '@type': 'RealEstateAgent',
+                        '@id': `${BASE_URL}/#organization`,
+                        name: 'PROPSMART REALTY',
+                        url: BASE_URL,
+                        license: AGENT_RERA,
+                        telephone: '+91-7744009295'
+                    }
+                },
+                {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: mdFaqs.map((faq) => ({
+                        '@type': 'Question',
+                        name: faq.question,
+                        acceptedAnswer: { '@type': 'Answer', text: faq.answer }
+                    }))
+                },
+                {
+                    '@context': 'https://schema.org',
+                    '@type': 'BreadcrumbList',
+                    itemListElement: [
+                        { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
+                        { '@type': 'ListItem', position: 2, name: 'Pune', item: `${BASE_URL}/properties-in-pune` },
+                        { '@type': 'ListItem', position: 3, name: 'Charholi', item: `${BASE_URL}/flats-in-charholi` },
+                        { '@type': 'ListItem', position: 4, name: 'Jhamtani Gateway of Europe', item: canonicalUrl }
+                    ]
+                }
+            );
+
+            semanticBodyHtml = `
+<article class="ai-knowledge-entry" style="padding:24px;max-width:900px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;line-height:1.6;color:#1e293b;">
+    <header>
+        <span style="color:#0284c7;font-weight:bold;text-transform:uppercase;font-size:12px;letter-spacing:1px;">Direct Builder Desk • 0% Brokerage</span>
+        <h1 style="font-size:28px;font-weight:900;color:#0f172a;margin:8px 0 12px;">Jhamtani Gateway of Europe, Charholi, Pune</h1>
+        <p style="font-size:16px;color:#475569;margin-bottom:16px;">${metaDesc}</p>
+    </header>
+    <section>
+        <h2>Configurations &amp; Indicative Pricing</h2>
+        <ul>
+            <li>2 BHK Compact (~566–570 sq. ft.): ₹60 Lakh – ₹61 Lakh*</li>
+            <li>2 BHK Large (~714 sq. ft.): ₹76 Lakh*</li>
+            <li>3 BHK Compact (~892–900 sq. ft.): ₹95 Lakh*</li>
+            <li>3 BHK Medium (~1,003 sq. ft.): ₹1.07 Cr*</li>
+            <li>3 BHK Large (~1,098–1,100 sq. ft.): ₹1.17 Cr*</li>
+        </ul>
+    </section>
+</article>`;
         }
         else if (pathname === '/admin' || pathname.startsWith('/admin/') || pathname === '/login') {
             isNoIndex = true;
